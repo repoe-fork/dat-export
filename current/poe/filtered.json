@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "createdAt": 1795638139,
+  "createdAt": 1795950938,
   "tables": [
     {
       "validFor": 1,
@@ -104455,7 +104455,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "AuguryTier",
           "description": null,
           "array": false,
           "type": "i32",
