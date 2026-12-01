@@ -7,4 +7,5 @@ type EndgamePlayerHideoutRewards {
   _: string @localized
   _: bool
   Rarity: ClientStrings2
+  _: bool
 }
