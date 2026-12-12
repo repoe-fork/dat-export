@@ -18,7 +18,7 @@
     "name": "",
     "offset": 16,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,
@@ -108,7 +108,7 @@
     "name": "",
     "offset": 52,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,
@@ -219,7 +219,7 @@
     "name": "",
     "offset": 94,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,

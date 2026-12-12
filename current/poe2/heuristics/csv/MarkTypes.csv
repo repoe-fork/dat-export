@@ -1,7 +1,8 @@
 "rownum","Id","BuffDefinition","ActionType"
-0,"SnipersMark",2281,584
-1,"FreezingMark",2440,667
-2,"VoltaicMark",2442,668
-3,"WitchHunterMark",2856,837
-4,"BloodhoundMark",2668,744
-5,"WolfMark",2766,782
+0,"SnipersMark",2268,577
+1,"FreezingMark",2431,664
+2,"VoltaicMark",2433,665
+3,"WitchHunterMark",2870,836
+4,"BloodhoundMark",2671,742
+5,"WolfMark",2777,780
+6,"AssassinsMark",3630,1130

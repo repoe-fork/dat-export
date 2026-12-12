@@ -1,0 +1,4 @@
+type FilterSearchCategory {
+  Id: string @unique
+  Name: string @localized
+}

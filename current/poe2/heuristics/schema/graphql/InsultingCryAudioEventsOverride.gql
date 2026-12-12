@@ -1,0 +1,5 @@
+type InsultingCryAudioEventsOverride {
+  MonsterVariety: MonsterVarieties
+  CharacterAudioEvents: [CharacterAudioEvents]
+  NPCTextAudio: [NPCTextAudio]
+}

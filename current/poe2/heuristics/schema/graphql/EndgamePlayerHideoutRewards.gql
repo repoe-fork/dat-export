@@ -4,7 +4,7 @@ type EndgamePlayerHideoutRewards {
   _: i16
   _: rid
   _: i32
-  _: string
+  _: string @localized
   _: bool
   Rarity: ClientStrings2
   _: BaseItemTypes

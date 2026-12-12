@@ -1,0 +1,8 @@
+type NPCPromptObjects {
+  Id: string @unique
+  MiscAnimated1: MiscAnimated
+  MiscAnimated2: MiscAnimated
+  MiscAnimated3: MiscAnimated
+  _: i32
+  MinimapIcon: MinimapIcons
+}

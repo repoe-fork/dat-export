@@ -1,0 +1,16 @@
+type ConquerorsUnitTypes {
+  _: string
+  MonsterVariety: MonsterVarieties
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32 # All rows empty
+  _: i32
+  _: u16 # All rows empty
+  _: bool
+}

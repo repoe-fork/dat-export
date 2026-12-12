@@ -1063,7 +1063,7 @@
     "size": 1
   },
   {
-    "name": "",
+    "name": "NotSpectre",
     "offset": 675,
     "unknownArray": false,
     "unique": false,
@@ -1527,10 +1527,13 @@
   {
     "type": {
       "array": true,
-      "string": {}
+      "key": {
+        "foreign": true
+      }
     },
     "offset": 835,
     "size": 16,
+    "unknownArray": true,
     "unique": false
   },
   {
@@ -1797,5 +1800,19 @@
       "string": {}
     },
     "size": 8
+  },
+  {
+    "name": "",
+    "offset": 1030,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true
+      }
+    },
+    "size": 16
   }
 ]

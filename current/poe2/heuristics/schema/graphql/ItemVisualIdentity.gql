@@ -90,6 +90,11 @@ type ItemVisualIdentity {
   ShieldHeldAnimatedObject: string @file(ext: ".ao")
   SheathAnimatedObject: string @file(ext: ".ao")
   _: bool
+  _: bool
+  _: CharacterAudioEvents
+  _: string
+  _: string
+  _: string
   _: string
   _: string
   _: string

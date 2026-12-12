@@ -169,7 +169,7 @@
     "size": 16
   },
   {
-    "name": "",
+    "name": "CannotGrantToMinion",
     "offset": 70,
     "unknownArray": false,
     "unique": false,

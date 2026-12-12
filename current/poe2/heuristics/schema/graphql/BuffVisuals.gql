@@ -31,4 +31,5 @@ type BuffVisuals {
   _: [i32]
   FadeOutEffect: MiscEffectPacks
   _: rid
+  _: bool
 }

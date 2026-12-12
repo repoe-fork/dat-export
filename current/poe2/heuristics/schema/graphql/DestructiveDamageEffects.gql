@@ -8,4 +8,8 @@ type DestructiveDamageEffects {
   StatKey3Value: f32
   StatKeys4: [Stats]
   _: bool
+  _: [BuffDefinitions]
+  _: Stats
+  _: Stats
+  _: MiscEffectPacks
 }

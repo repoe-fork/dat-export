@@ -4,4 +4,7 @@ type KillstreakThresholds {
   "Monster that plays the effect, i.e. the 'nova' etc."
   MonsterVarietiesKey: MonsterVarieties
   AchievementItemsKey: AchievementItems
+  Stats: [Stats]
+  StatValues: [i32]
+  _: [BuffTemplates]
 }

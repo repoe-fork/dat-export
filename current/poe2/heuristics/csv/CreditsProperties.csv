@@ -1,0 +1,5 @@
+"rownum","Id","i16_8"
+0,"ContentPixelsPerSecond",132
+1,"FastContentPixelsPerSecond",6000
+2,"BackgroundSlideDuration",33
+3,"ImageVerticalPadding",40

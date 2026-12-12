@@ -67,4 +67,5 @@ type GeometryAttack {
   _: i32
   _: i32
   MonsterVariety: [MonsterVarieties]
+  _: i32
 }

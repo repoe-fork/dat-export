@@ -1,0 +1,8 @@
+type PlacementLocationDialogue {
+  ConquerorsTroopType: ConquerorsTroopTypes
+  _: i32
+  _: rid
+  NPCTextAudio: [NPCTextAudio]
+  SoundEffect: SoundEffects
+  _: i32
+}

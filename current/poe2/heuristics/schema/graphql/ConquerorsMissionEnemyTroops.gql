@@ -1,0 +1,7 @@
+type ConquerorsMissionEnemyTroops {
+  ConquerorsMission: ConquerorsMissions
+  _: bool
+  _: rid
+  _: bool
+  _: i32
+}

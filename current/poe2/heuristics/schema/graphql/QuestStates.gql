@@ -21,4 +21,6 @@ type QuestStates {
   QuestItem: [BaseItemTypes]
   _: bool
   _: bool
+  _: bool
+  _: EndgameMapAtlas
 }

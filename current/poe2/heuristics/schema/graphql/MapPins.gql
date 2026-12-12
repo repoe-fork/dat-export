@@ -21,4 +21,6 @@ type MapPins {
   _: i32
   _: bool
   _: i32
+  _: string
+  _: rid
 }

@@ -1,0 +1,5 @@
+"rownum","Id","i32_8","i32_12","bool_16","bool_17"
+0,"Stash",12,12,1,""
+1,"Paperdoll",10,5,"",""
+2,"ConquerorsRewardChest",12,12,1,""
+3,"ConquerorsChestAccessories",8,5,1,""

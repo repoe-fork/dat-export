@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ConquerorsFaction",
+    "offset": 0,
+    "unknownArray": false,
+    "unique": true,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "ConquerorsFactions"
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "ConquerorsMission",
+    "offset": 16,
+    "unknownArray": false,
+    "unique": true,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "ConquerorsMissions"
+      }
+    },
+    "size": 16
+  }
+]

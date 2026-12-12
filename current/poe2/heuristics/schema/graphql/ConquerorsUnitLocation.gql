@@ -1,0 +1,5 @@
+type ConquerorsUnitLocation {
+  Id: string @unique
+  _: bool
+  _: bool
+}

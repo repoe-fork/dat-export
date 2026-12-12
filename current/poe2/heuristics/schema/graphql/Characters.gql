@@ -51,6 +51,8 @@ type Characters {
   MirageWarrior: MonsterVarieties
   DoubleTwo: MonsterVarieties
   DarkExile: MonsterVarieties
+  DeadRinger: MonsterVarieties
+  Reflection: MonsterVarieties
   Attr: string
   AttrLowercase: string
   Script: string

@@ -46,6 +46,6 @@ type Chests {
   _: rid
   _: bool
   _: [_] # All rows empty
-  _: [_] # All rows empty
+  _: [_]
   _: [_] # All rows empty
 }

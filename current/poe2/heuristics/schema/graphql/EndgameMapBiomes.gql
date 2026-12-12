@@ -17,4 +17,5 @@ type EndgameMapBiomes {
   MonsterTag: Tags
   Stat: Stats
   GroundType: EndgameMapBiomeGroundTypes
+  _: i32
 }

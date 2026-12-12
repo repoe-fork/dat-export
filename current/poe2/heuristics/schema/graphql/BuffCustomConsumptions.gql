@@ -1,0 +1,8 @@
+type BuffCustomConsumptions {
+  Id: string @unique
+  _: [i32]
+  Stat1: Stats
+  Stat2: Stats
+  Stat3: Stats
+  Stat4: Stats
+}

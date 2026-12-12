@@ -1,3 +1,4 @@
 version,row_count,row_width,fixed_size,var_offset,var_size
 4.3.0.1,7,65,455,459,2280
 4.5.0.2,8,65,520,524,2696
+1.0.0.2.4,10,66,660,664,3290

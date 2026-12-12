@@ -63,4 +63,3 @@
 61,"LumberjackZombie",""
 62,"UrchinSling","UrchinMonster_BandagesShape ! UrchinMonster_Overalls_SatchelShape ! UrchinMonster_Overalls_ClothesShape ! UrchinMonster_OverallsShape ! UrchinMonster_SlingShape ! UrchinMonster_RockShape ! UrchinMonster_Overalls_Hair1Shape ! UrchinMonster_Overalls_Hair2Shape ! UrchinMonster_Overalls_Hair3Shape ! UrchinMonster_Overalls_HairShape !"
 63,"UrchinNoSling","UrchinMonster_BandagesShape ! UrchinMonster_Overalls_ClothesShape ! UrchinMonster_OverallsShape ! UrchinMonster_Overalls_Hair1Shape ! UrchinMonster_Overalls_Hair2Shape ! UrchinMonster_Overalls_Hair3Shape ! UrchinMonster_Overalls_HairShape !"
-64,"InfectedMercenary","body_1_meshShape, body_2_meshShape ! legs_1_meshShape, legs_2_meshShape ! shawl_1_meshShape, shawl_2_meshShape ! arm_hair_meshShape & hair_meshShape, arm_hair_meshShape, hair_meshShape, *"

@@ -282,6 +282,21 @@
     "interval": false,
     "type": {
       "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
+  },
+  {
+    "name": "",
+    "offset": 191,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
       "key": {
         "foreign": false
       }
@@ -290,7 +305,7 @@
   },
   {
     "name": "BiomeGroundType",
-    "offset": 195,
+    "offset": 199,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -305,7 +320,7 @@
   },
   {
     "name": "MapDecoration1",
-    "offset": 211,
+    "offset": 215,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -320,7 +335,7 @@
   },
   {
     "name": "MapDecoration2",
-    "offset": 227,
+    "offset": 231,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -335,7 +350,7 @@
   },
   {
     "name": "Quest",
-    "offset": 243,
+    "offset": 247,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -347,21 +362,6 @@
       }
     },
     "size": 16
-  },
-  {
-    "name": "",
-    "offset": 259,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
   },
   {
     "name": "",
@@ -386,13 +386,28 @@
     "interval": false,
     "type": {
       "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
+  },
+  {
+    "name": "",
+    "offset": 271,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
       "boolean": true
     },
     "size": 1
   },
   {
     "name": "",
-    "offset": 268,
+    "offset": 272,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -404,7 +419,7 @@
   },
   {
     "name": "ClientString",
-    "offset": 269,
+    "offset": 273,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -419,7 +434,7 @@
   },
   {
     "name": "",
-    "offset": 285,
+    "offset": 289,
     "unknownArray": false,
     "unique": false,
     "interval": false,

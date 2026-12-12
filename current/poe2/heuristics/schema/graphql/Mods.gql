@@ -78,7 +78,7 @@ type Mods @tags(list: ["crafting"]) {
   _: i32
   _: [GrantedEffectsPerLevel]
   RadiusJewelType: i32
-  IsEssenceOnlyModifier: bool
+  IsUnscalable: bool
   SpawnLevel_Override: i32
   SpawnWeight_Values: [i32]
 }

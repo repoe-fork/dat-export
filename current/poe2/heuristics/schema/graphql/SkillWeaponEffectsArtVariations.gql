@@ -1,6 +1,7 @@
 # Added 4.3
 type SkillWeaponEffectsArtVariations {
-  Id: string @unique
+  Id: string
   WeaponEffect: [SkillWeaponEffects]
-  _: SkillWeaponEffectsArtVariations
+  _: i32
+  _: i32
 }

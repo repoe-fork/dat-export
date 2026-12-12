@@ -8,4 +8,5 @@ type GameObjectTasksFromStats {
   _: bool
   _: bool
   _: bool
+  _: bool
 }

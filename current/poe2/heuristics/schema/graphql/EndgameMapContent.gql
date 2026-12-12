@@ -9,4 +9,5 @@ type EndgameMapContent {
   MapObjective: EndgameMapObjectives
   VisualIdentity: EndgameMapContentVisualIdentity
   _: bool
+  _: i32
 }

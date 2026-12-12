@@ -1,4 +1,5 @@
 # Added 4.2
 type AudioCharacterClass {
   Id: string @unique
+  _: bool
 }

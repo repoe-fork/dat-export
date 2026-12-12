@@ -9,4 +9,5 @@ type EndgameQuickTravelHubs {
   _: i32
   Description2: ClientStrings
   Sound: SoundEffects
+  _: bool
 }

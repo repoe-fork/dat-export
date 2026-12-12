@@ -49,3 +49,8 @@
 47,"AbyssChest",61,145,79,"rgb(61,145,79)"
 48,"AbyssOverrun",167,216,86,"rgb(167,216,86)"
 49,"IncursionChest",218,165,32,"rgb(218,165,32)"
+50,"ConquerorFactionNone",0,70,195,"rgb(0,70,195)"
+51,"ConquerorFactionKarui",64,180,64,"rgb(64,180,64)"
+52,"ConquerorFactionEzomyte",195,13,0,"rgb(195,13,0)"
+53,"ConquerorFactionMaraketh",210,102,0,"rgb(210,102,0)"
+54,"ConquerorFactionVampire",84,27,44,"rgb(84,27,44)"

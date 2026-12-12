@@ -25,5 +25,19 @@
       }
     },
     "size": 4
+  },
+  {
+    "name": "",
+    "offset": 12,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": false
+      }
+    },
+    "size": 16
   }
 ]

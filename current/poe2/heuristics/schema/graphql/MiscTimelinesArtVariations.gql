@@ -1,0 +1,5 @@
+type MiscTimelinesArtVariations {
+  Id: string @unique
+  _: i32
+  _: [rid]
+}

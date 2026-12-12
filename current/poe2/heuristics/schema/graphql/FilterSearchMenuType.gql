@@ -1,0 +1,6 @@
+type FilterSearchMenuType {
+  Id: string @unique
+  _: i32
+  _: string
+  _: bool
+}

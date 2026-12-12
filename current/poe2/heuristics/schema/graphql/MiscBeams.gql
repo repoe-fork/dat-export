@@ -5,4 +5,5 @@ type MiscBeams {
   _: f32
   PreloadGroupsKeys: [PreloadGroups]
   _: i32
+  _: u32
 }

@@ -580,11 +580,11 @@
 578,"ExpeditionChest1",2,2,1,"",250,2,1,250
 579,"ExpeditionChest2",2,2,1,"",250,2,1,250
 580,"ExpeditionChest3",2,2,1,"",250,2,1,250
-581,"ExpeditionBoss",2,2,1,"",250,3,2,250
+581,"ExpeditionBoss",3,3,1,"",250,3,2,250
 582,"ExpeditionRegularMonster",2,2,1,"",250,0,1,250
 583,"ExpeditionLeagueSpecificMonster",2,2,1,"",250,0,1,250
 584,"ExpeditionEliteMonster",2,2,1,"",250,1,1,250
-585,"ExpeditionCavernEntrance",2,2,1,"",250,0,2,250
+585,"ExpeditionCavernEntrance",3,3,1,"",250,0,2,250
 586,"HellscapePaleBoss",2,2,1,"",250,0,2,250
 587,"HellscapeDemonBoss",2,2,1,"",250,0,2,250
 588,"HellscapeFleshBoss",2,2,1,"",250,0,2,250
@@ -703,7 +703,7 @@
 701,"AuguryEncounter",2,2,"",1,250,0,2,250
 702,"DoubleCorruptDevice",2,2,1,"",250,0,2,250
 703,"AuguryEffigy",2,2,1,1,250,0,2,250
-704,"ExpeditionObelisk",2,2,1,"",250,0,2,250
+704,"ExpeditionObelisk",3,3,1,"",250,0,2,250
 705,"AuguryBossObject",2,2,1,1,250,0,2,250
 706,"BetrayalCorpseSculpture",2,2,"",1,250,0,2,250
 707,"CorruptedPrecursorBeacon",2,2,"","",250,0,2,250

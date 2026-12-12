@@ -114,7 +114,7 @@
     "size": 16
   },
   {
-    "name": "",
+    "name": "BaseDamageIgnoresAttackSpeed",
     "offset": 45,
     "unknownArray": false,
     "unique": false,

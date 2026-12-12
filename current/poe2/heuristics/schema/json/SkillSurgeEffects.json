@@ -269,5 +269,17 @@
       }
     },
     "size": 16
+  },
+  {
+    "name": "",
+    "offset": 143,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
   }
 ]

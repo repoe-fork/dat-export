@@ -22,5 +22,6 @@ type GrantedEffectsPerLevel {
   _: i32
   CostAmounts: [i32]
   ActorLevel: f32
-  EffectOnPlayer: i32
+  ReservationMultiplier: i32
+  _: i32
 }

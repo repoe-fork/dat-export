@@ -1,10 +1,44 @@
-"rownum","BaseItemTypesKey"
-0,22
-1,19
-2,3
-3,1
-4,2
-5,0
-6,5
-7,6
-8,7
+"rownum","Id","TencentAutoLootPetCurrencies","bool_24","Icon","Name","i32_41"
+0,"Wisdom",[1],"","Art/2DItems/Currency/CurrencyIdentification.dds","[DNT] Scroll of Wisdom",0
+1,"Transmutation","[2,44]","","Art/2DItems/Currency/CurrencyUpgradeToMagic.dds","[DNT] Orb of Transmutation and Transmutation Shard",1
+2,"Augmentation",[5],"","Art/2DItems/Currency/CurrencyAddModToMagic.dds","[DNT] Orb of Augmentation",3
+3,"Regal","[8,45]","","Art/2DItems/Currency/CurrencyUpgradeMagicToRare.dds","[DNT] Regal Orb and Regal Shard",5
+4,"Exalted",[12],"","Art/2DItems/Currency/CurrencyAddModToRare.dds","[DNT] Exalted Orb",17
+5,"Chaos",[14],"","Art/2DItems/Currency/CurrencyRerollRare.dds","[DNT] Chaos Orb",19
+6,"Alchemy",[11],"","Art/2DItems/Currency/CurrencyUpgradeToRare.dds","[DNT] Orb of Alchemy",15
+7,"Vaal",[16],"","Art/2DItems/Currency/CurrencyVaal.dds","[DNT] Vaal Orb",24
+8,"Annulment",[17],"","Art/2DItems/Currency/AnnullOrb.dds","[DNT] Orb of Annulment",25
+9,"Chance","[18,47]","","Art/2DItems/Currency/CurrencyUpgradeToUnique.dds","[DNT] Orb of Chance and Chance Shard",26
+10,"Jeweller",[19],"","Art/2DItems/Currency/CurrencyRerollSocketNumbers01.dds","[DNT] Lesser Jeweller's Orb",7
+11,"Artificer","[21,46]","","Art/2DItems/Currency/CurrencyAddEquipmentSocket.dds","[DNT] Artificer's Orb and Artificer's Shard",8
+12,"Arcanist",[22],"","Art/2DItems/Currency/CurrencyWeaponMagicQuality.dds","[DNT] Arcanist's Etcher",9
+13,"ArmourQuality",[23],"","Art/2DItems/Currency/CurrencyArmourQuality.dds","[DNT] Armourer's Scrap",10
+14,"WeaponQuality",[24],"","Art/2DItems/Currency/CurrencyWeaponQuality.dds","[DNT] Blacksmith's Whetstone",11
+15,"FlaskQuality",[25],"","Art/2DItems/Currency/CurrencyFlaskQuality.dds","[DNT] Glassblower's Bauble",12
+16,"GemQuality",[26],"","Art/2DItems/Currency/CurrencyGemQuality.dds","[DNT] Gemcutter's Prism",13
+17,"Gold",[0],"","Art/2DItems/Currency/Ruthless/CoinPileTier2.dds","[DNT] Gold",14
+18,"AbyssalBones",[41],"","Art/2DItems/Currency/Abyss/GnawedJawbone.dds","[DNT] All Abyssal Bones",32
+19,"Runes","[27,29,28]","","Art/2DItems/Currency/Runes/LifeRune.dds","[DNT] All Runes, Perfect Runes and Greater Runes",34
+20,"Essence","[30,31,32,33,34]","","Art/2DItems/Currency/Essence/FireResistanceEssence.dds","[DNT] All Lesser Essences, Essences, Greater Essences,\nPerfect Essences and Corrupted Essences",27
+21,"Distilled",[37],"","Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.dds","[DNT] All Liquid Emotions",29
+22,"Catalyst",[38],"","Art/2DItems/Currency/Breach/BreachCatalystLife.dds","[DNT] All Catalysts",31
+23,"BreachShard",[39],"","Art/2DItems/Currency/Breach/BreachstoneSplinter.dds","[DNT] Breach Splinter",30
+24,"AfflictionShard",[40],"","Art/2DItems/Maps/DeliriumSplinter.dds","[DNT] Simulacrum Splinter",28
+25,"AbyssalOmens",[42],"","Art/2DItems/Currency/Omens/OmenOnAbyssRerollOptions.dds","[DNT] All Abyssal Omens",33
+26,"CustomTargetSlot1",[],1,"","[DNT] Custom Auto Loot Target Slot 1",37
+27,"CustomTargetSlot2",[],1,"","[DNT] Custom Auto Loot Target Slot 2",38
+28,"CustomTargetSlot3",[],1,"","[DNT] Custom Auto Loot Target Slot 3",39
+29,"CustomTargetSlot4",[],1,"","[DNT] Custom Auto Loot Target Slot 4",40
+30,"CustomTargetSlot5",[],1,"","[DNT] Custom Auto Loot Target Slot 5",41
+31,"CustomTargetSlot6",[],1,"","[DNT] Custom Auto Loot Target Slot 6",42
+32,"PerfectTransmutation",[4],"","Art/2DItems/Currency/CurrencyUpgradeToMagic.dds","[DNT] Perfect Orb of Transmutation",21
+33,"PerfectAugmentation",[7],"","Art/2DItems/Currency/CurrencyAddModToMagic.dds","[DNT] Perfect Orb of Augmentation",22
+34,"PerfectRegal",[10],"","Art/2DItems/Currency/CurrencyUpgradeMagicToRare.dds","[DNT] Perfect Regal Orb",23
+35,"GreaterJeweller",[20],"","Art/2DItems/Currency/CurrencyRerollSocketNumbers02.dds","[DNT] Greater Jeweller's Orb",16
+36,"Idols","[35,36]","","Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBear.dds","[DNT] All Idols",35
+37,"Verisium",[43],"","Art/2DItems/Currency/Expedition2/RefinedVerisium.dds","[DNT] All Verisium",36
+38,"GreaterTransmutation",[3],"","Art/2DItems/Currency/CurrencyUpgradeToMagic.dds","[DNT] Greater Orb of Transmutation",2
+39,"GreaterAugmentation",[6],"","Art/2DItems/Currency/CurrencyAddModToMagic.dds","[DNT] Greater Orb of Augmentation",4
+40,"GreaterRegal",[9],"","Art/2DItems/Currency/CurrencyUpgradeMagicToRare.dds","[DNT] Greater Regal Orb",6
+41,"GreaterExalted",[13],"","Art/2DItems/Currency/CurrencyAddModToRare.dds","[DNT] Greater Exalted Orb",18
+42,"GreaterChaos",[15],"","Art/2DItems/Currency/CurrencyRerollRare.dds","[DNT] Greater Chaos Orb",20

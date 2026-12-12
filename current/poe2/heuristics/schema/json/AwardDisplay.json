@@ -171,5 +171,19 @@
       }
     },
     "size": 16
+  },
+  {
+    "name": "",
+    "offset": 104,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "decimal": {
+        "size": 4
+      }
+    },
+    "size": 4
   }
 ]

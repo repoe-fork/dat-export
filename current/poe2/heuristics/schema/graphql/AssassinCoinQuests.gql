@@ -1,0 +1,9 @@
+type AssassinCoinQuests {
+  MonsterVariety: MonsterVarieties
+  _: rid
+  _: rid
+  _: rid
+  _: i32
+  QuestFlag: QuestFlags
+  _: i32
+}

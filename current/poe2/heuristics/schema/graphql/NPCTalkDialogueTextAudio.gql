@@ -9,6 +9,7 @@ type NPCTalkDialogueTextAudio {
   TargetCharacters: [Characters]
   _: i32
   _: i32
+  _: [i32]
   _: [_] # All rows empty
   NPC2: [NPCs]
   NPC3: [NPCs]
@@ -19,4 +20,6 @@ type NPCTalkDialogueTextAudio {
   QuestFlag5: [i32]
   Video: NPCTalkVideo
   Script: string
+  _: [rid]
+  _: [Ascendancy]
 }

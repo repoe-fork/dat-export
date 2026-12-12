@@ -10,4 +10,5 @@ type AddBuffToTargetVarieties {
   Stats2Keys: [Stats]
   _: [i32]
   _: bool
+  _: bool
 }

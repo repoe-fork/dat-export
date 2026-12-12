@@ -79,7 +79,7 @@ type MonsterVarieties {
   _: [MultiPartAchievements]
   _: bool
   _: bool
-  _: bool
+  NotSpectre: bool
   _: i32
   _: i32
   _: f32
@@ -112,7 +112,7 @@ type MonsterVarieties {
   _: f32
   _: f32
   _: bool
-  _: [string]
+  _: [_]
   _: [rid]
   _: i32
   PoiseThreshold: i32
@@ -132,4 +132,5 @@ type MonsterVarieties {
   _: [i32]
   _: [_] # All rows empty
   _: string
+  _: [rid]
 }

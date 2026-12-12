@@ -175,18 +175,18 @@
     "size": 8
   },
   {
-    "name": "MiscObjectDummy",
+    "name": "",
     "offset": 98,
     "unknownArray": false,
     "unique": false,
     "interval": false,
     "type": {
       "array": false,
-      "key": {
-        "foreign": true,
-        "table": "MiscObjects"
+      "integer": {
+        "unsigned": false,
+        "size": 4
       }
     },
-    "size": 16
+    "size": 4
   }
 ]

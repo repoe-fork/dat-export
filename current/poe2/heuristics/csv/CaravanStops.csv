@@ -1,13 +1,13 @@
 "rownum","Area","string_16","f32_24","i32_28","i32_32","i32_36","QuestFlag","string_56","string_64","rid_72","rid_88","[rid]_104","rid_120","rid_136","rid_152"
-0,129,"Metadata/Terrain/Gallows/Act2/2_town/master_intro.tsi",-3,1000,750,5000,"","","",101,"",[],102,"",115
-1,130,"Metadata/Terrain/Gallows/Act2/2_town/master_2_intro.tsi",3,1000,750,5000,"","","",107,"",[131],103,"",119
-2,132,"Metadata/Terrain/Gallows/Act2/2_town/master_3_intro.tsi",0,1000,750,5000,"","","",106,"",[],103,"",130
-3,133,"Metadata/Terrain/Gallows/Act2/2_town/master_Sandstorm.tsi",0,1000,750,5000,4566,"globals.clearsandstorm.CallOnClient( ClearTheSand );","",107,"",[],103,"",125
-4,134,"Metadata/Terrain/Gallows/Act2/2_town/master_4_intro.tsi",-3,1000,750,5000,"","","",108,"","[135,136]",102,"",131
-5,137,"Metadata/Terrain/Gallows/Act2/2_town/master_5_intro.tsi",-6,1000,750,5000,"","","",109,"",[138],102,"",152
-6,139,"Metadata/Terrain/Gallows/Act2/2_town/master_6_intro.tsi",-9,1000,750,5000,"","","",110,"",[140],103,"",166
-7,141,"Metadata/Terrain/Gallows/Act2/2_town/master_8_intro.tsi",-9,1000,750,5000,"","","",111,"","[143,144]",104,"",185
-8,145,"Metadata/Terrain/Gallows/Act2/2_town/master_10_intro.tsi",-9,1000,750,5000,4567,"","",105,"",[146],102,"",202
-9,148,"Metadata/Terrain/Gallows/Act2/2_town/master_12_intro.tsi",0,1000,750,5000,"","","",112,"",[],104,"",213
-10,149,"Metadata/Terrain/Gallows/Act2/2_town/master_13_intro.tsi",-6,1000,750,5000,"","","",113,"",[],103,"",216
-11,387,"Metadata/Terrain/Gallows/Act2/2_town/master_11_intro.tsi",-3,1000,750,5000,"","","",114,"",[],102,"",220
+0,146,"Metadata/Terrain/Gallows/Act2/2_town/master_intro.tsi",-3,1000,750,5000,"","","",139,"",[],140,"",153
+1,147,"Metadata/Terrain/Gallows/Act2/2_town/master_2_intro.tsi",3,1000,750,5000,"","","",145,"",[148],141,"",157
+2,149,"Metadata/Terrain/Gallows/Act2/2_town/master_3_intro.tsi",0,1000,750,5000,"","","",144,"",[],141,"",168
+3,150,"Metadata/Terrain/Gallows/Act2/2_town/master_Sandstorm.tsi",0,1000,750,5000,4566,"globals.clearsandstorm.CallOnClient( ClearTheSand );","",145,"",[],141,"",163
+4,151,"Metadata/Terrain/Gallows/Act2/2_town/master_4_intro.tsi",-3,1000,750,5000,"","","",146,"","[152,153]",140,"",169
+5,154,"Metadata/Terrain/Gallows/Act2/2_town/master_5_intro.tsi",-6,1000,750,5000,"","","",147,"",[155],140,"",192
+6,156,"Metadata/Terrain/Gallows/Act2/2_town/master_6_intro.tsi",-9,1000,750,5000,"","","",148,"",[157],141,"",208
+7,158,"Metadata/Terrain/Gallows/Act2/2_town/master_8_intro.tsi",-9,1000,750,5000,"","","",149,"","[160,161]",142,"",227
+8,162,"Metadata/Terrain/Gallows/Act2/2_town/master_10_intro.tsi",-9,1000,750,5000,4567,"","",143,"",[163],140,"",246
+9,165,"Metadata/Terrain/Gallows/Act2/2_town/master_12_intro.tsi",0,1000,750,5000,"","","",150,"",[],142,"",261
+10,166,"Metadata/Terrain/Gallows/Act2/2_town/master_13_intro.tsi",-6,1000,750,5000,"","","",151,"",[],141,"",264
+11,439,"Metadata/Terrain/Gallows/Act2/2_town/master_11_intro.tsi",-3,1000,750,5000,"","","",152,"",[],140,"",268

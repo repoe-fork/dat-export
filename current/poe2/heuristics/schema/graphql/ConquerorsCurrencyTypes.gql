@@ -1,0 +1,12 @@
+type ConquerorsCurrencyTypes {
+  _: rid
+  ItemClasses: [ItemClasses]
+  _: i32
+  _: i32
+  _: i16
+  _: rid
+  _: i16
+  Name: string @localized
+  _: bool
+  _: string @localized
+}

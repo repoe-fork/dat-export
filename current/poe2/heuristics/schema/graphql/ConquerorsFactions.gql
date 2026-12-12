@@ -1,0 +1,21 @@
+type ConquerorsFactions {
+  Id: string @unique
+  _: f32
+  _: f32
+  _: f32
+  _: string @localized
+  _: string
+  _: string @localized
+  Colour: Colours
+  _: i32
+  SoundEffect1: SoundEffects
+  SoundEffect2: SoundEffects
+  _: rid
+  Description: string @localized
+  _: [rid]
+  _: string
+  _: string
+  Stat: Stats
+  _: rid
+  _: i32
+}

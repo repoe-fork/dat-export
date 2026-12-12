@@ -10,4 +10,5 @@ type AtlasThreadTypes {
   _: Stats
   _: Tags
   _: string
+  _: rid @unique
 }

@@ -19,7 +19,6 @@ type PassiveSkills {
   IsJewelSocket: bool
   Ascendancy: Ascendancy
   IsAscendancyStartingNode: bool
-  ReminderStrings: [ReminderText]
   SkillPointsGranted: i32
   IsMultipleChoice: bool
   IsMultipleChoiceOption: bool
@@ -71,4 +70,11 @@ type PassiveSkills {
   _: i32
   QuestFlag: QuestFlags
   Requirement: ClientStrings
+  _: bool
+  _: bool
+  _: bool
+  _: rid
+  _: bool
+  _: bool
+  _: string
 }

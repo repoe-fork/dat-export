@@ -1,0 +1,5 @@
+type AffinityTiers {
+  Id: string @unique
+  _: i32
+  _: i32
+}

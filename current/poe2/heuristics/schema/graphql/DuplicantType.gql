@@ -1,0 +1,15 @@
+type DuplicantType {
+  Id: string @unique
+  _: bool
+  _: bool
+  _: bool
+  _: bool
+  Stat1: Stats
+  _: bool
+  _: i16
+  _: rid
+  Stat2: Stats
+  Stats: [Stats]
+  _: [_]
+  Stat3: Stats
+}

@@ -165,7 +165,7 @@
     "size": 1
   },
   {
-    "name": "Mods",
+    "name": "Stats",
     "offset": 100,
     "unknownArray": false,
     "unique": false,
@@ -174,7 +174,7 @@
       "array": true,
       "key": {
         "foreign": true,
-        "table": "Mods"
+        "table": "Stats"
       }
     },
     "size": 16

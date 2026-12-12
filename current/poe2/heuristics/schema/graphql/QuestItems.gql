@@ -16,4 +16,5 @@ type QuestItems {
   NPCs: [NPCs]
   QuestFlagUsed: QuestFlags
   BuffVisual: BuffVisuals
+  _: i32
 }

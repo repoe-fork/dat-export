@@ -1,0 +1,4 @@
+type ConquerorsTerrainFeatures {
+  ExtraTerrainFeature: ExtraTerrainFeatures
+  ContentCultures: [ContentCultures]
+}

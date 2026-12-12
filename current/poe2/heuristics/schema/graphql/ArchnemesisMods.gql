@@ -7,4 +7,5 @@ type ArchnemesisMods {
   _: bool
   _: bool
   _: bool
+  _: i32
 }

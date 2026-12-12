@@ -1,0 +1,5 @@
+type WorldMapOnTravelDialogue {
+  _: rid
+  NPCType: NPCType
+  NPCTextAudio: NPCTextAudio
+}

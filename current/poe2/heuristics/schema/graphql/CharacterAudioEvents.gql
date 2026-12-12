@@ -20,4 +20,8 @@ type CharacterAudioEvents {
   _: i32
   _: i32
   CharacterAudio: [CharacterTextAudio]
+  _: [QuestFlags]
+  _: bool
+  _: CharacterAudioEvents
+  _: [string]
 }

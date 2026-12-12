@@ -8,4 +8,8 @@ type MicrotransactionCategory {
   _: i32
   ShopTag: ShopTag
   Description: string @localized
+  _: string
+  _: [WieldableClasses]
+  _: [WieldableClasses]
+  _: [rid]
 }

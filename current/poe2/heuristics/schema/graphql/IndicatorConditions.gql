@@ -9,8 +9,8 @@ type IndicatorConditions {
   ConditionStat: Stats
   _: bool
   _: bool
-  _: [i32]
-  _: i32
-  _: i32
+  _: [rid]
+  _: rid
+  _: rid
   Rarity: [Rarity]
 }

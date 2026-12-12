@@ -1,0 +1,11 @@
+type ConquerorsTownUpgradesLayout {
+  ConquerorsCastleUpgrade: ConquerorsCastleUpgrades
+  _: string
+  _: i32
+  _: i32
+  _: bool
+  _: string
+  _: string
+  _: i32
+  _: bool
+}

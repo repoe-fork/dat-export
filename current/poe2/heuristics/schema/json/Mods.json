@@ -1128,7 +1128,7 @@
     "size": 4
   },
   {
-    "name": "IsEssenceOnlyModifier",
+    "name": "IsUnscalable",
     "offset": 672,
     "unknownArray": false,
     "unique": false,

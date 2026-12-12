@@ -1,0 +1,6 @@
+type CharmEmpowerments {
+  Id: string @unique
+  _: rid
+  Word: Words
+  BuffTemplate: BuffTemplates
+}

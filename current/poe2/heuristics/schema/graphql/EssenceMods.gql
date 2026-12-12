@@ -7,4 +7,5 @@ type EssenceMods {
   Text: string @localized
   OutcomeMods: [Mods]
   OutcomeModWeights: [i32]
+  _: bool
 }

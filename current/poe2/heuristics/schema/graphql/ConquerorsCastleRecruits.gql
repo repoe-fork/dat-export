@@ -1,0 +1,7 @@
+type ConquerorsCastleRecruits {
+  ConquerorsFaction: ConquerorsFactions
+  _: i32
+  ConquerorsTroopType: ConquerorsTroopTypes
+  Stats1: [Stats]
+  Stats2: [Stats]
+}

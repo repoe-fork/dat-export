@@ -685,7 +685,7 @@
 683,"MausoleumSecretInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 684,"GraveyardSecretActive",2,2,"","",250,0,"Ancient Ruin","Vestige antique","Antike Ruine","古代の遺跡","고대 유적","Ruína Antiga","Древние развалины","Ruinas antiguas","ซากโบราณ","古老遺跡",2,0
 685,"GraveyardSecretInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-686,"CourtyardSecretActive",2,2,"","",250,0,"The Gallows","Les Potences","Die Galgen","絞首台","교수대","A Forca","Виселица","El patíbulo","ตะแลงแกง","絞刑架",2,0
+686,"CourtyardSecretActive",2,2,"","",250,0,"The Gallows","Les Potences","Die Galgen","絞首台","교수대","O Cadafalso","Виселица","El patíbulo","ตะแลงแกง","絞刑架",2,0
 687,"CourtyardSecretInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 688,"HuntingGroundsSecretActive",2,2,"","",250,0,"Dryadic Ritual","Rituel dryadique","Dryadisches Ritual","ドライアドの儀式","드라이어드의 의식","Ritual das Dríades","Ритуал дриад","Ritual driádico","พิธีนางไม้","樹靈祭祀",2,0
 689,"HuntingGroundsSecretInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -734,7 +734,7 @@
 732,"MarakethSanctumAscendancyAltar",2,2,"","",250,0,"Altar of Ascendancy","Autel d'Ascendance","Altar der Aszendenz","アセンダンシーの祭壇","전직 제단","Altar de Ascendência","Алтарь Восхождения","Altar de ascendencia","แท่นครองอำนาจ","昇華之殿",2,0
 733,"JungleDepthsLandmarkGraveActive",2,2,"","",250,0,"Jungle Grave","Tombe dans la jungle","Dschungelgrab","ジャングルの墓場","밀림 무덤","Sepulcro da Selva","Могила в джунглях","Tumba de la jungla","หลุมศพป่าดงดิบ","叢林墓園",2,0
 734,"JungleDepthsLandmarkGraveInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-735,"SandsweptMarshLandmarkActive",2,2,"","",250,0,"Azak Campfire","Feu de camp azak","Azak-Lagerfeuer","アザクの焚き火","아자크 모닥불","Fogueira Azak","Кострище Азак","Hoguera de los azak","ค่ายกองไฟอาซัค","阿札克營火",2,0
+735,"SandsweptMarshLandmarkActive",2,2,"","",250,0,"Orok Campfire","Feu de camp orok","Orok-Lagerfeuer","オロクの焚き火","오로크 모닥불","Fogueira Orok","Кострище ороков","Hoguera de los orok","ค่ายกองไฟโอร็อก","歐洛克營火",2,0
 736,"SandsweptMarshLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 737,"CorruptionAltarActive",2,2,"","",250,0,"","","","","","","","","","",2,0
 738,"CorruptionAltarInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -775,7 +775,7 @@
 773,"AggoratSacrificialHeartLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 774,"UtzaalUltimatumKeyLandmarkActive",2,2,"","",250,0,"Trialmaster's Gift","Don du Maître des Épreuves","Geschenk des Prüfungsmeisters","トライアルマスターの贈り物","시련의 대가의 선물","Presente do Mestre das Provações","Дар Мастера испытаний","Regalo del Maestro de pruebas","ของขวัญของผู้คุมบททดสอบ","試煉大師之贈",2,0
 775,"UtzaalUltimatumKeyLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-776,"TreasureVaultHammerActive",2,2,"","",250,0,"Reforging Bench","Établi de reforgeage","Umschiedewerkbank","リフォージベンチ","재련 작업대","Bancada de Reforja","Верстак для перековки","Mesa de reforja","โต๊ะหลอม","重鑄台",2,0
+776,"TreasureVaultHammerActive",2,2,"","",250,0,"Forgemaster's Bench","Établi du Maître forgeron","Schmiedemeister-Werkbank","フォージマスターベンチ","제련 장인의 작업대","Bancada do Mestre da Forja","Кузнечный верстак","Mesa del maestro de la forja","โต๊ะผู้คุมโรงหลอม","冶煉師範工藝台",2,0
 777,"TreasureVaultHammerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 778,"ShrineActive",2,2,"","",150,0,"","","","","","","","","","",2,0
 779,"ShrineInactive",2,2,"","",150,0,"","","","","","","","","","",2,0
@@ -923,7 +923,7 @@
 921,"G4_11_2_PaHoldoutActive",2,2,"","",250,0,"Meeting House","Maison d'assemblée","Versammlungshaus","集会場","회관","Casa da Reunião","Дом для собраний","Casa de encuentros","บ้านชุมนุม","聚會所",2,0
 922,"G4_11_2_PaHoldoutInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 923,"Act4TreasureMap_PetrifiedActive",2,2,"","",250,0,"Petrified Pirate","Pirate pétrifié","Versteinerter Pirat","石化した海賊","석화된 해적","Pirata Petrificado","Окаменевший пират","Pirata petrificado","โจรสลัดที่แข็งเป็นหิน","石化海盜",2,0
-924,"Act4TreasureMap_CaveActive",2,2,"","",250,0,"Corpse Nest","Nid de cadavres","Leichennest","死骸の巣","시신 둥지","Ninho de Cadáveres","Гнездо в трупе","Nido de cadáveres","รังซากศพ","屍巢",2,0
+924,"Act4TreasureMap_CaveActive",2,2,"","",250,0,"Corpse Nest","Nid de cadavres","Leichennest","死骸の巣","시신 둥지","Ninho no Cadáver","Гнездо в трупе","Nido de cadáveres","รังซากศพ","屍巢",2,0
 925,"Act4TreasureMap_BoatAshoreActive",2,2,"","",250,0,"Wrecked Boat","Épave de navire","Schiffbrüchiges Boot","難破船","망가진 배","Barco Naufragado","Разбитая лодка","Barco naufragado","ซากเรือ","船骸",2,0
 926,"G4_8b_BossActive",2,2,"","",250,0,"Excavated Pit","Fosse excavée","Ausgehobene Grube","発掘された穴","파낸 구덩이","Poço Escavado","Выкопанная яма","Foso excavado","หลุมที่ขุดค้น","挖掘的巨坑",2,0
 927,"G4_8b_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -1048,4 +1048,198 @@
 1046,"WildBreachBossInactive",2,2,1,"",250,0,"","","","","","","","","","",2,0
 1047,"RewardChestRunes",2,2,1,"",250,0,"","","","","","","","","","",1,0
 1048,"RewardChestCurrencyRare",2,2,1,"",250,0,"","","","","","","","","","",1,0
-1049,"CorruptedPrecursorBeacon",2,2,"","",250,0,"Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon","Corrupted Precursor Beacon",2,0
+1049,"G5_6_BossActive",2,2,"","",250,0,"The Champion","Le Champion","Der Champion","覇者","용사","O Campeão","Чемпион","El campeón","แชมป์เปียน","冠軍",2,0
+1050,"G5_6_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1051,"G5_6_InjuredGladiatorActive",2,2,"","",250,0,"Cassius","Cassius","Cassius","カシウス","카시우스","Cassius","Кассий","Cassius","แคสเซียส","卡西烏斯",2,0
+1052,"G5_6_InjuredGladiatorInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1053,"G5_6_RareBeastsActive",2,2,"","",250,0,"Caged Beasts","Bêtes en cage","Gefangene Bestien","檻に入れられた獣","감금된 야수","Feras Enjauladas","Звери в клетках","Bestias enjauladas","สัตว์ร้ายในกรง","囚禁野獸",2,0
+1054,"G5_6_RareBeastsInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1055,"G5_4_BossActive",2,2,"","",250,0,"Stage of Debauchery","Scène de débauche","Bühne der Ausschweifung","退廃の舞台","방탕의 무대","Palco da Devassidão","Театр распутства","Escenario de depravación","เวทีต่ำทราม","放蕩舞台",2,0
+1056,"G5_4_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1057,"G5_4_DominatrixActive",2,2,"","",250,0,"Madam's Quarters","Quartiers de la maquerelle","Gemächer der Madame","女主人の私室","부인의 숙소","Alojamentos da Cafetina","Покои мадам","Aposentos de la madama","ห้องคุณนาย","女士寢宮",2,0
+1058,"G5_4_DominatrixInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1059,"G5_9_MazeActive",2,2,"","",250,0,"Hedge Maze","Labyrinthe de haies","Heckenlabyrinth","生垣の迷路","장벽 미로","Labirinto de Sebes","Лабиринт из живой изгороди","Laberinto de setos","เขาวงกตพุ่มไม้","樹籬迷宮",2,0
+1060,"G5_9_MazeInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1061,"G5_9_ChessBoardActive",2,2,"","",250,0,"Chess Board","Échiquier","Schachbrett","チェス盤","체스판","Tabuleiro de Xadrez","Шахматная доска","Tablero de ajedrez","กระดานหมากรุก","棋盤",2,0
+1062,"G5_9_ChessBoardInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1063,"G5_9_GreenhouseActive",2,2,"","",250,0,"Abundant Greenery","Végétation luxuriante","Üppiges Grün","豊かな緑","무성한 초목","Folhagem Frondosa","Обильная зелень","Vegetación abundante","พฤกษชาติล้นหลาม","蔓生綠植",2,0
+1064,"G5_9_GreenhouseInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1065,"G5_10_RareArcherActive",2,2,"","",250,0,"Barren Courtyard","Cour désolée","Karger Innenhof","荒れた中庭","불모의 안뜰","Pátio Árido","Barren Courtyard","Patio desolado","ลานร้าง","荒蕪庭院",2,0
+1066,"G5_10_RareArcherInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1067,"G5_10_GateActive",2,2,"","",250,0,"Sealed Gate","Porte scellée","Versiegeltes Tor","封印された門","봉인된 문","Portão Selado","Запечатанные врата","Puerta sellada","ประตูปิดตาย","緊閉大門",2,0
+1068,"G5_10_GateInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1069,"G5_12_SmugglersStashActive",2,2,"","",250,0,"Forbidden Treasure","Trésor interdit","Verbotener Schatz","禁断の財宝","금단의 보물","Tesouro Proibido","Запретное сокровище","Tesoro prohibido","สมบัติต้องห้าม","禁忌祕寶",2,0
+1070,"G5_12_SmugglersStashInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1071,"G5_12_SpiderAmbushActive",2,2,"","",250,0,"Shuddering Pit","Fosse frémissante","Erschütternde Grube","震える穴","전율의 구덩이","Fosso Estremecedor","Shuddering Pit","Pozo estremecedor","หลุมสั่น","顫抖幽坑",2,0
+1072,"G5_12_SpiderAmbushInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1073,"G5_12_VaseMonsterActive",2,2,"","",250,0,"Pottery Storage","Réserve de poteries","Töpfereilager","陶器保管庫","도자기 창고","Armazenamento de Cerâmica","Хранилище горшков","Almacén de cerámica","ที่เก็บเครื่องปั้นดินเผา","陶器儲備",2,0
+1074,"G5_12_VaseMonsterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1075,"G5_10_WineCellarActive",2,2,"","",250,0,"Wine Cellar","Cave à vin","Weinkeller","ワインセラー","포도주 저장실","Adega","Винный погреб","Bodega","ห้องเก็บไวน์","酒窖",2,0
+1076,"G5_10_WineCellarInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1077,"G5_9_RarePainterActive",2,2,"","",250,0,"The Paintress","La Peintresse","Die Malerin","画家","화가","A Pintora","Художница","La pintora","จิตรกรหญิง","女畫師",2,0
+1078,"G5_9_RarePainterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1079,"G5_12_PrisonerActive",2,2,"","",250,0,"Makeshift Prison","Prison de fortune","Provisorisches Gefängnis","仮設の牢獄","임시 감옥","Prisão Improvisada","Makeshift Prison","Prisión improvisada","เรือนจำชั่วคราว","臨時監獄",2,0
+1080,"G5_12_PrisonerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1081,"G5_8_1_GroundskeeperActive",2,2,"","",250,0,"Groundskeeper's Cottage","Cottage du gardien","Haus des Friedhofswärters","庭師の小屋","수호자의 오두막","Cabana do Zelador","Коттедж садовника","Cabaña del cuidador","กระท่อมสัปเหร่อ","守墓人小屋",2,0
+1082,"G5_8_1_GroundskeeperInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1083,"G5_8_1_SkeletonAmbushActive",2,2,"","",250,0,"Noble Gravestones","Tombes des nobles","Edle Grabsteine","貴族の墓石","귀족 묘비","Lápides Nobres","Надгробия аристократов","Lápidas nobles","หินจารึกขุนนาง","貴族墓碑",2,0
+1084,"G5_8_1_SkeletonAmbushInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1085,"G5_1_CannoneerActive",2,2,"","",250,0,"Naval Boatshed","Hangar à bateaux","Hafenbootshalle","海軍の艇庫","해군 선창","Galpão Náutico de Barcos","Морское побоище","Cobertizo naval","อู่ทหารเรือ","海軍船塢",2,0
+1086,"G5_1_CannoneerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1087,"G5_1_FaustusBoatActive",2,2,"","",250,0,"The Fair Marylene","La Belle Marylène","Die Schöne Marylene","麗しのマリーレーン","아름다운 마릴린호","A Bela Marylene","«Любезная Марлена»","La bella Marylene","แมรีลีนผู้เลอโฉม","瑪莉琳號",2,0
+1088,"G5_1_FaustusBoatInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1089,"G5_1_BossActive",2,2,"","",250,0,"Twilight Watchpost","Poste de guet du Crépuscule","Zwielicht-Wachposten","黄昏の監視所","황혼 감시 초소","Posto de Observação do Crepúsculo","Пост Сумеречного ордена","Puesto de vigilancia del crepúsculo","หอสังเกตการณ์สนธยา","暮光瞭望哨",2,0
+1090,"G5_1_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1091,"G5_1_CedrusActive",2,2,"","",250,0,"Turncoat's Landing","Débarcadère du traître","Landungsplatz des Verräters","裏切り者の上陸地","변절자의 상륙지","Porto do Traidor","Прибежище перебежчика","Embarcadero del desleal","ท่าเรือคนทรยศ","叛徒的停泊處",2,0
+1092,"G5_1_CedrusInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1093,"G5_2_NunActive",2,2,"","",250,0,"The Fallen Sister","La Sœur déchue","Die gefallene Schwester","堕ちた姉妹","몰락한 자매","A Irmã Caída","Падшая сестра","La hermana caída","แม่ชีผู้เสื่อมเสีย","墮落姊妹",2,0
+1094,"G5_2_NunInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1095,"G5_2_CagesAmbushActive",2,2,"","",250,0,"Wretched Men","Hommes misérables","Erbärmliche Männer","哀れな男たち","초라한 자들","Homens Miseráveis","Презренные","Hombres desdichados","กลุ่มทุรชน","可憐之人",2,0
+1096,"G5_2_CagesAmbushInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1097,"G5_2_Cellar1Active",2,2,"","",250,0,"Smugglers' Cellar","Cave des contrebandiers","Schmugglerkeller","密輸人の地下室","밀수업자들의 저장실","Porão dos Contrabandistas","Погреб контрабандистов","Bodega del contrabandista","ห้องเก็บของเถื่อน","走私者地窖",2,0
+1098,"G5_2_Cellar1Inactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1099,"G5_2_Cellar2Active",2,2,"","",250,0,"Smugglers' Cellar","Cave des contrebandiers","Schmugglerkeller","密輸人の地下室","밀수업자들의 저장실","Porão dos Contrabandistas","Погреб контрабандистов","Bodega del contrabandista","ห้องเก็บของเถื่อน","走私者地窖",2,0
+1100,"G5_2_Cellar2Inactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1101,"G5_2_Cellar3Active",2,2,"","",250,0,"Smugglers' Cellar","Cave des contrebandiers","Schmugglerkeller","密輸人の地下室","밀수업자들의 저장실","Porão dos Contrabandistas","Погреб контрабандистов","Bodega del contrabandista","ห้องเก็บของเถื่อน","走私者地窖",2,0
+1102,"G5_2_Cellar3Inactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1103,"G5_2_BossActive",2,2,"","",250,0,"The Orphanage","L'Orphelinat","Das Waisenhaus","孤児院","고아원","O Orfanato","Приют","El orfanato","บ้านเด็กกำพร้า","孤兒院",2,0
+1104,"G5_2_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1105,"G5_3_1_BossActive",2,2,"","",250,0,"Foul Oubliette","Oubliette ignoble","Widerwärtige Kerkerzelle","悪臭のする地下牢","지저분한 지하 감옥","Calabouço Imundo","Вонючая темница","Calabozo repugnante","ห้องขังโสมม","污穢地牢",2,0
+1106,"G5_3_1_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1107,"G5_3_1_CockroachManActive",2,2,"","",250,0,"Obscure Filth","Immondice obscure","Obskurer Dreck","秘匿された汚物","후미진 오물","Imundície Obscura","Тёмная мерзость","Suciedad oscura","สิ่งโสโครกที่โลกลืม","隱晦的污穢",2,0
+1108,"G5_3_1_CockroachManInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1109,"G5_3_1_SmugglersStashActive",2,2,"","",250,0,"Smugglers' Stash","Cache des contrebandiers","Das Versteck der Schmuggler","密輸人のスタッシュ","밀수업자들의 보관함","Baú dos Contrabandistas","Тайник контрабандистов","Alijo del contrabandista","คลังเก็บของโจร","走私者的藏身處",2,0
+1110,"G5_3_1_SmugglersStashInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1111,"G5_3_1_RafesSuppliesActive",2,2,"","",250,0,"Rafe's Stash","Réserve de Rafe","Rafes Versteck","レイフの隠し場所","라페의 보관함","Baú de Rafe","Припасы Рэйфа","Alijo de Rafe","คลังเก็บของของเรฟ","羅非的倉庫",2,0
+1112,"G5_3_1_RafesSuppliesInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1113,"G5_3_1_WaterwheelActive",2,2,"","",250,0,"The Waterwheel","La Roue hydraulique","Das Wasserrad","水車","물레방아","A roda d'água","Водяное колесо","El molino de agua","ระหัดยักษ์","水車",2,0
+1114,"G5_3_1_WaterwheelInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1115,"G5_5_BossActive",2,2,"","",250,0,"Fountain of Rot","Fontaine de la putréfaction","Brunnen der Fäulnis","腐敗の泉","부패의 분수","Fonte de Podridão","Фонтан гнили","Fuente de podredumbre","น้ำพุเน่าเหม็น","腐敗噴泉",2,0
+1116,"G5_5_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1117,"G5_5_SculptorActive",2,2,"","",250,0,"Sculptor's Courtyard","Cour du sculpteur","Der Innenhof des Bildhauers","彫刻家の中庭","조각가의 안뜰","Pátio do Escultor","Дворик скульптора","Patio del escultor","ลานช่างสลัก","雕刻家庭院",2,0
+1118,"G5_5_SculptorInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1119,"G5_7_BossActive",2,2,"","",250,0,"Temple of Wealth","Temple de la richesse","Tempel des Reichtums","富の神殿","재물의 사원","Templo da Riqueza","Храм богатства","Templo de riquezas","วิหารมั่งมี","財富神殿",2,0
+1120,"G5_7_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1121,"G5_7_SinWorshipperActive",2,2,"","",250,0,"Shrine of the Dark Brother","Sanctuaire du Frère obscur","Schrein des Dunklen Bruders","闇の兄弟の祠","어두운 형제의 성소","Altar do Irmão Sombrio","Алтарь Тёмного брата","Santuario del hermano oscuro","แท่นบูชาอนุชาผู้มืดมน","黑暗兄弟神殿",2,0
+1122,"G5_7_SinWorshipperInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1123,"G5_7_StatuePuzzleActive",2,2,"","",250,0,"Virtuous Statues","Statues vertueuses","Statuen der Tugend","美徳の像","미덕의 조각상","Estátuas Virtuosas","Статуи достойных","Estatuas virtuosas","รูปปั้นบารมี","美德雕像",2,0
+1124,"G5_7_StatuePuzzleInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1125,"G5_7_InnocenceActive",2,2,"","",250,0,"Temple of Innocence","Temple d'Innocence","Tempel von Innocence","イノセンスの神殿","이노센스의 사원","Templo de Inocência","Храм Невинности","Templo de Inocencia","วิหารอินโนเซน","善之神殿",2,0
+1126,"G5_7_InnocenceInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1127,"G5_11_BossActive",2,2,"","",250,0,"Dining Hall","Salle à manger","Esszimmer","食堂","식당","Sala de Jantar","Обеденный зал","Comedor","ห้องอาหาร","宴會廳",2,0
+1128,"G5_11_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1129,"G5_11_BedroomActive",2,2,"","",250,0,"Bedchamber","Chambre à coucher","Schlafgemach","寝室","침실","Quarto","Спальная","Dormitorio","ห้องนอน","寢室",2,0
+1130,"G5_11_BedroomInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1131,"G5_11_CurrencyDisplayActive",2,2,"","",250,0,"Flaunted Wealth","Richesse ostentatoire","Angeberischer Reichtum","誇示された富","과시되는 재물","Ostentação de Riqueza","Кичливое богатство","Ostentación de riqueza","ทรัพย์โอ้อวด","財富展示",2,0
+1132,"G5_11_CurrencyDisplayInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1133,"G5_11_MapDeviceActive",2,2,"","",250,0,"Inert Device","Dispositif inerte","Inaktiver Apparat","動かぬ装置","비활성 장치","Dispositivo Inerte","Неработающая машина","Artefacto inerte","เครื่องแน่นิ่ง","失效裝置",2,0
+1134,"G5_11_MapDeviceInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1135,"G5_11_Bust",2,2,"","",250,0,"","","","","","","","","","",2,0
+1136,"G5_8_2_ParasiteActive",2,2,"","",250,0,"Luminous Nest","Nid lumineux","Leuchtendes Nest","発光する巣","빛나는 둥지","Ninho Luminoso","Светящееся гнездо","Nido luminoso","รังเรืองแสง","閃爍巢穴",2,0
+1137,"G5_8_2_ParasiteInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1138,"G5_13_BossActive",2,2,"","",250,0,"Ceremonial Hall","Ceremonial Hall","Zeremoniensaal","儀式の大広間","의식용 전당","Salão de Cerimônias","Церемониальная зала","Salón de ceremonias","โถงประกอบพิธี","儀式大廳",2,0
+1139,"G5_13_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1140,"G5_13_HeadmasterActive",2,2,"","",250,0,"Headmaster's Office","Headmaster's Office","Büro des Schulleiters","学長室","교장실","Escritório do Diretor","Кабинет настоятеля","Despacho del director","ห้องทำงานของครูใหญ่","總導師辦公室",2,0
+1141,"G5_13_HeadmasterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1142,"G5_13_LibraryActive",2,2,"","",250,0,"The Library","The Library","Die Bibliothek","図書館","도서관","A Biblioteca","Библиотека","Biblioteca","ห้องสมุด","圖書館",2,0
+1143,"G5_13_LibraryInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1144,"G5_13_OrianaOfficeActive",2,2,"","",250,0,"Private Study","Private Study","Privates Arbeitszimmer","私設書斎","개인 서재","Escritório Particular","Личный кабинет","Estudio privado","ห้องค้นคว้าส่วนตัว","私人書房",2,0
+1145,"G5_13_OrianaOfficeInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1146,"G5_14_BossActive",2,2,"","",250,0,"Pulpit of Tomorrow","Pulpit of Tomorrow","Kanzel von Morgen","未来の説教壇","내일의 설교단","Púlpito do Amanhã","Трибуна Завтрашнего дня","Púlpito del mañana","ธรรมาสน์แห่งอนาคตวันใหม่","明日講壇",2,0
+1147,"G5_14_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1148,"G5_14_AssassinActive",2,2,"","",250,0,"Display of Heresy","Display of Heresy","Zeichen der Ketzerei","異端の展示","이단의 과시","Exibição de Heresia","Демонстрация ереси","Despliegue de herejía","การสาธิตความนอกรีต","異端展示",2,0
+1149,"G5_14_AssassinInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1150,"G5_14_ReliquaryActive",2,2,"","",250,0,"Ornate Reserves","Ornate Reserves","Verzierter Vorrat","豪奢な備蓄庫","화려한 보유고","Reservas Ornamentadas","Ornate Reserves","Reservas ornamentadas","เสบียงหรูหรา","華麗藏庫",2,0
+1151,"G5_14_ReliquaryInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1152,"G5_15_BossActive",2,2,"","",250,0,"Gatehouse","Gatehouse","Torhaus","門楼","경비 초소","Guarita","Сторожка","Casa del guarda","เรือนเฝ้าประตู","門樓",2,0
+1153,"G5_15_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1154,"G5_15_BellAlchemyActive",2,2,"","",250,0,"Felicitous Toll","Felicitous Toll","Glückseliges Läuten","至福の鐘","절묘한 종소리","Tributo Afortunado","Звон счастья","Repique feliz","ระฆังปีติ","福運鐘鳴",2,0
+1155,"G5_15_BellAlchemyInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1156,"G5_15_BellChanceActive",2,2,"","",250,0,"Hopeful Toll","Hopeful Toll","Hoffnungsvolles Läuten","希望の鐘","희망찬 종소리","Tributo da Esperança","Звон надежды","Repique esperanzador","ระฆังความหวัง","希望鐘鳴",2,0
+1157,"G5_15_BellChanceInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1158,"G5_15_BellRegalActive",2,2,"","",250,0,"Auspicious Toll","Auspicious Toll","Verheißungsvolles Läuten","凶兆の鐘","상서로운 종소리","Tributo Auspicioso","Звон покровительства","Repique auspicioso","ระฆังมงคล","吉兆鐘鳴",2,0
+1159,"G5_15_BellRegalInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1160,"G5_16_BossActive",2,2,"","",250,0,"The Saviour","The Saviour","Der Erlöser","救世主","구원자","O Salvador","Спаситель","El salvador","ผู้กอบกู้","救世主",2,0
+1161,"G5_16_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1162,"G5_16_Chest1Active",2,2,"","",250,0,"Twilight Tithings","Twilight Tithings","Verzehntungen des Zwielichts","黄昏の献納","황혼의 헌금","Dízimos do Crepúsculo","Сумеречные приношения","Diezmos del crepúsculo","ปัจจัยของภาคีสนธยา","黃昏什一稅",2,0
+1163,"G5_16_Chest1Inactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1164,"G5_16_Chest2Active",2,2,"","",250,0,"Twilight Tithings","Twilight Tithings","Verzehntungen des Zwielichts","黄昏の献納","황혼의 헌금","Dízimos do Crepúsculo","Сумеречные приношения","Diezmos del crepúsculo","ปัจจัยของภาคีสนธยา","黃昏什一稅",2,0
+1165,"G5_16_Chest2Inactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1166,"G5_16_Chest3Active",2,2,"","",250,0,"Twilight Tithings","Twilight Tithings","Verzehntungen des Zwielichts","黄昏の献納","황혼의 헌금","Dízimos do Crepúsculo","Сумеречные приношения","Diezmos del crepúsculo","ปัจจัยของภาคีสนธยา","黃昏什一稅",2,0
+1167,"G5_16_Chest3Inactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1168,"G6_1_OrianaEntranceActive",2,2,"","",250,0,"Oriana's Dream","Oriana's Dream","Orianas Traum","オリアナの夢","오리아나의 꿈","Sonho de Oriana","Сон Орианы","El sueño de Oriana","ความฝันของออริอาน่า","歐莉雅娜之夢",2,0
+1169,"G6_1_OrianaEntranceInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1170,"G6_2_BossActive",2,2,"","",250,0,"Dream of Worship","Dream of Worship","Traum von Verehrung","崇拝の夢","숭배의 꿈","Sonho de Adoração","Сон о поклонении","Sueño de devoción","ฝันแห่งการสักการะ","朝聖之夢",2,0
+1171,"G6_2_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1172,"G6_2_AmbushActive",2,2,"","",250,0,"Asala's Ambition","Asala's Ambition","Asalas Ehrgeiz","アサラの野望","아살라의 야심","Ambição de Asala","Амбиции Асалы","La ambición de Asala","ความทะยานอยากของอะซาล่า","阿薩拉的野心",2,0
+1173,"G6_2_AmbushInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1174,"G6_3_BossActive",2,2,"","",250,0,"Dream of Eternity","Dream of Eternity","Traum von der Ewigkeit","永遠の夢","영원의 꿈","Sonho da Eternidade","Сон о вечности","Sueño de eternidad","ฝันแห่งนิรันดร์","永恆之夢",2,0
+1175,"G6_3_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1176,"G6_3_DoryaniWatcherActive",2,2,"","",250,0,"Doryani's Failure","Doryani's Failure","Doryanis Versagen","ドリヤニの失敗","도리아니의 실패","Fracasso de Doryani","Промах Дориани","El fracaso de Doryani","ความล้มเหลวของดอร์ยานี","多里亞尼的失敗",2,0
+1177,"G6_3_DoryaniWatcherInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1178,"G6_4_BossActive",2,2,"","",250,0,"Dream of Legacy","Dream of Legacy","Traum vom Vermächtnis","遺産の夢","유산의 꿈","Sonho do Legado","Сон о наследии","Sueño de legado","ฝันแห่งการสืบทอด","傳承之夢",2,0
+1179,"G6_4_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1180,"G6_4_JadeAkoyaActive",2,2,"","",250,0,"Tavakai's Desperation","Tavakai's Desperation","Tavakais Verzweiflung","タヴァカイの絶望","타바카이의 절박함","Desespero de Tavakai","Отчаяние Тавакаи","La desesperación de Tavakai","ความจนตรอกของทาวาไค","塔瓦凱的絕望",2,0
+1181,"G6_4_JadeAkoyaInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1182,"G6_5_BossActive",2,2,"","",250,0,"Church of the Fractured","Church of the Fractured","Kirche der Zersplitterten","心砕けし者の教会","분열된 자들의 교회","Igreja dos Fragmentados","Церковь Расколотых","Iglesia de los fracturados","โบสถ์ผู้รวดร้าว","破碎者教堂",2,0
+1183,"G6_5_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1184,"G6_6_2_BossActive",2,2,"","",250,0,"Bringer of the End","Bringer of the End","Bringer des Untergangs","終焉をもたらすもの","끝의 인도자","Arauto do Fim","Bringer of the End","Artífice del fin","ผู้นำพาจุดจบ","終結的使者",2,0
+1185,"G6_6_2_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1186,"G5_11_GemCraftingActive",2,2,"","",250,0,"Gemcutting Device","Gemcutting Device","Gemmenschneider-Apparat","ジェム加工装置","젬 가공 장치","Dispositivo de Lapidação de Gemas","Машина камнереза","Dispositivo de tallado de gemas","เครื่องเจียระไนมณี","寶石切割裝置",2,0
+1187,"G5_11_GemCraftingInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1188,"GemCraftingDevice",2,2,1,"",250,0,"","","","","","","","","","",2,0
+1189,"ImmuredFuryActive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1190,"ImmuredFuryInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1191,"G5_8_2_SarchophagusActive",2,2,"","",250,0,"Guarded Tombs","Guarded Tombs","Bewachte Gräber","守られた墓所","보호받는 무덤","Túmulos Guardados","Охраняемые гробницы","Tumbas protegidas","สุสานที่ถูกพิทักษ์","嚴守墓穴",2,0
+1192,"G5_8_2_SarchophagusInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1193,"G5_8_2_BossActive",2,2,"","",250,0,"Plagued Core","Plagued Core","Geplagter Kern","疫病に侵されたコア","역병 걸린 중심부","Núcleo Empestado","Чумное нутро","Núcleo infestado","แก่นอาบโรค","染疫核心",2,0
+1194,"G5_8_2_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1195,"ConquerorsEncounter",2,2,"","",250,0,"","","","","","","","","","",2,0
+1196,"QuestObjectNonQuest",2,2,"","",250,0,"","","","","","","","","","",2,0
+1197,"G5_3_1_StolenArtActive",2,2,"","",250,0,"Stolen Fineries","Stolen Fineries","Gestohlene Kunstwerke","盗まれた装飾品","도난당한 귀중품","Adornos Roubados","Украденные драгоценности","Rarezas robadas","แพรพรรณที่ถูกลักขโมย","失竊的華美珍品",2,0
+1198,"G5_3_1_StolenArtInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1199,"G5_3_1_StolenBustActive",2,2,"","",250,0,"[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused","[DNT] Stolen Bust - Unused",2,0
+1200,"G5_3_1_StolenBustInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1201,"G6_2_WaterPriestessActive",2,2,"","",250,0,"Court of Sacred Waters","Court of Sacred Waters","Hof der heiligen Gewässer","聖なる水の中庭","신성한 물의 궁정","Corte das Águas Sagradas","Court of Sacred Waters","Corte de las aguas sagradas","ศาลวารีศักด์สิทธิ์","聖水之庭",2,0
+1202,"G6_2_WaterPriestessInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1203,"G1_13_2_FlameWraithActive",2,2,"","",250,0,"Wraith's Balefire","Wraith's Balefire","Scheiterfeuer der Geister","怨霊の禍焔","망령의 대화재","Pira Funesta do Espectro","Wraith's Balefire","Fuego siniestro del espectro","กองไฟภูติผีเพลิง","惡靈野火",2,0
+1204,"G1_13_2_FlameWraithInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1205,"G2_9_2_LocustmasterActive",2,2,"","",250,0,"Corpse Pit","Corpse Pit","Leichengrube","死体捨て場","시신 구덩이","Fosso de Cadáveres","Трупная яма","Foso de cadáveres","หลุมทิ้งศพ","屍坑",2,0
+1206,"G2_9_2_LocustmasterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1207,"G2_10_1_RashidaActive",2,2,"","",250,0,"Trained Beasts","Trained Beasts","Gezähmte Bestien","訓練された獣","훈련된 야수","Feras Treinadas","Натасканные звери","Bestias entrenadas","สัตว์ร้ายที่ถูกฝึก","受訓的野獸",2,0
+1208,"G2_10_1_RashidaInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1209,"CorruptedPrecursorBeacon",2,2,"","",250,0,"Corrupted Precursor Beacon","Corrupted Precursor Beacon","Verderbtes Wegbereiter-Leuchtfeuer","穢れの先人のビーコン","타락한 선도자 봉화","Farol Precursor Corrompido","Осквернённый маяк Предтеч","Faro precursor corrupto","สัญญาณไฟก่อนกาลอาบมลทิน","腐化先行者烽塔",2,0
+1210,"ConquerorsEncounterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1211,"ConquerorsCraftingBench",2,2,"","",250,0,"Reforging Bench","Reforging Bench","Umschiedewerkbank","リフォージベンチ","재련 작업대","Bancada de Reforja","Верстак для перековки","Mesa de reforja","โต๊ะหลอม","鑄匠台",2,0
+1212,"G1_7_KnightGraveActive",2,2,"","",250,0,"Knight's Grave","Knight's Grave","Rittergrab","騎士の墓","기사의 무덤","Túmulo do Cavaleiro","Могила рыцаря","Tumba del caballero","หลุมศพอัศวิน","騎士之墓",2,0
+1213,"ConquerorsOghamPrisonTreasuryActive",2,2,"","",250,0,"Treasury Vault","Treasury Vault","Schatzkammer","宝物庫","보물 창고 금고","Cofre do Acervo","Сокровищница","Sala del tesoro","ห้องพระคลังนิรภัย","寶庫",2,0
+1214,"ConquerorsOghamPrisonTreasuryInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1215,"G1_7_KnightGraveInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1216,"ConquerorsBossActive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1217,"ConquerorsBossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1218,"G1_8_BloodBasinActive",2,2,"","",250,0,"Rite of Blood","Rite de sang","Blutritus","血の儀式","피의 의례","Rito de Sangue","Ритуал крови","Rito de sangre","พิธีโลหิต","鮮血儀式",2,0
+1219,"G1_8_BloodBasinInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1220,"G1_4_DeadMessengerActive",2,2,"","",250,0,"Dead Courier","Dead Courier","Toter Kurier","息絶えた使者","죽은 배달부","Mensageiro Morto","Мёртвый посыльный","Mensajero muerto","ผู้ส่งข่าวที่สิ้นลม","死去的信使",2,0
+1221,"G1_4_DeadMessengerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1222,"G1_5_AttackedCampActive",2,2,"","",250,0,"Tarnished Skeletons","Tarnished Skeletons","Verfärbte Skelette","くすんだ骸骨たち","변색된 해골들","Esqueletos Manchados","Tarnished Skeletons","Esqueletos dañados","โครงกระดูกมัวหมอง","鏽蝕骷髏",2,0
+1223,"G1_5_AttackedCampInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1224,"G1_13_1_FrostwolfActive",2,2,"","",250,0,"The Winter Henge","The Winter Henge","Das Winter-Henge","冬のストーンヘンジ","겨울 헨지","O Henge do Inverno","Зимний круг","Crómlech invernal","เฮนจ์เหมันต์","寒冬石陣",2,0
+1225,"G1_13_1_FrostwolfInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1226,"G2_4_1_MerchantRescueActive",2,2,"","",250,0,"Imperilled Merchant","Imperilled Merchant","Gefährdeter Händler","危機に瀕した商人","위험에 처한 상인","Comerciante em Perigo","Торговец в беде","Mercader en peligro","พ่อค้าประสบภัย","危難中的商人",2,0
+1227,"G2_4_1_MerchantRescueInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1228,"G2_10_2_SealedVampireActive",2,2,"","",250,0,"Entombed Acolyte","Entombed Acolyte","Begrabener Akolyth","墓に封じられた侍祭","매장된 조수","Acólito Sepultado","Entombed Acolyte","Acólito sepultado","ศิษย์ในหลุมศพ","遭封葬的侍僧",2,0
+1229,"G2_10_2_SealedVampireInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1230,"G2_5_1_OgTheManglerActive",2,2,"","",250,0,"Mangling Grounds","Mangling Grounds","Verstümmlergründe","めった切りの場","파괴의 터","Campos de Esquartejamento","Место истязаний","Terrenos de mutilación","ถิ่นทุบร่าง","撕裂之地",2,0
+1231,"G2_5_1_OgTheManglerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1232,"G3_2_1_AntRareActive",2,2,"","",250,0,"Ant's Nest","Ant's Nest","Ameisennest","アリの巣","개미집","Formigueiro","Муравьиное гнездо","Nido de la hormiga","รังมด","蟻巢",2,0
+1233,"G3_2_1_AntRareInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1234,"G3_8_ParasiteRareActive",2,2,"","",250,0,"Parasite's Lair","Parasite's Lair","Parasitenhöhle","寄生虫の巣窟","기생충의 소굴","Covil do Parasita","Логово паразитов","Guarida del parásito","รังปรสิต","寄生獸巢穴",2,0
+1235,"G3_8_ParasiteRareInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1236,"G4_2_1_BathysphereActive",2,2,"","",250,0,"Marooned Bathysphere","Marooned Bathysphere","Gestrandete Taucherglocke","取り残された潜水球","조난 잠수정","Esfera de Banho Isolada","Marooned Bathysphere","Batisfera abandonada","เครื่องประดาน้ำติดเกาะ","擱淺的潛水球",2,0
+1237,"G4_2_1_BathysphereInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1238,"G4_3_1_WhaleCarcassActive",2,2,"","",250,0,"Bloated Whale Carcass","Bloated Whale Carcass","Aufgeblähter Walkadaver","膨れ上がった鯨の死骸","부풀어 오른 고래 사체","Carcaça de Baleia Inchada","Bloated Whale Carcass","Cadáver de ballena hinchada","ซากวาฬขึ้นอืด","浮腫鯨屍",2,0
+1239,"G4_3_1_WhaleCarcassInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1240,"G4_5_1_ChattersawActive",2,2,"","",250,0,"Torture Chamber","Torture Chamber","Folterkammer","拷問部屋","고문실","Câmara de Tortura","Пыточная","Cámara de tortura","ห้องทรมาน","拷問室",2,0
+1241,"G4_5_1_ChattersawInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1242,"G4_5_2_SealedVampireActive",2,2,"","",250,0,"Ichor of Isolation","Ichor of Isolation","Ichor der Isolation","孤絶の霊液","고립의 영액","Icor do Isolamento","Ichor of Isolation","Icor de aislamiento","โลหิตเดียวดาย","孤立靈液",2,0
+1243,"G4_5_2_SealedVampireInactive",2,2,"","",250,0,"","","","","","","","","","",2,0

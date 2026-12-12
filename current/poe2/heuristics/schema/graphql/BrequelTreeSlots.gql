@@ -1,5 +1,5 @@
 # Added 4.5
 type BrequelTreeSlots {
   PassiveSkill: PassiveSkills @unique
-  BrequelSubTree: BrequelPassiveSubTrees
+  BrequelSubTree: BrequelFruitRewardTypes
 }

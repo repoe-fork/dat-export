@@ -7,8 +7,6 @@ type GrantedEffectStatSetsPerLevel {
   BaseResolvedValues: [i32]
   AdditionalStatsValues: [i32]
   GrantedEffects: [GrantedEffects]
-  _: bool
-  _: i32
   AdditionalFlags: [Stats]
   FloatStats: [Stats]
   InterpolationBases: [EffectivenessCostConstants]

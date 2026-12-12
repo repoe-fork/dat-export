@@ -1,0 +1,11 @@
+type VeiledModArt {
+  Id: string @unique
+  _: [string]
+  _: [string]
+  _: [string]
+  _: string
+  _: string
+  _: string
+  _: [string]
+  _: string
+}

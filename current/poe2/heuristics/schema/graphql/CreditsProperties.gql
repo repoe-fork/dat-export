@@ -1,0 +1,4 @@
+type CreditsProperties {
+  Id: string @unique
+  _: i16
+}

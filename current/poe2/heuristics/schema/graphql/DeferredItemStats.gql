@@ -1,0 +1,6 @@
+type DeferredItemStats {
+  Stat: Stats
+  _: string
+  ClientString: ClientStrings
+  ClientStrings2: ClientStrings2
+}

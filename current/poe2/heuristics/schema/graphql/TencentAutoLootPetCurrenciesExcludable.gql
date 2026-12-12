@@ -1,4 +1,9 @@
 # Added 4.1
 type TencentAutoLootPetCurrenciesExcludable {
-  BaseItemTypesKey: BaseItemTypes
+  Id: string @unique
+  TencentAutoLootPetCurrencies: [TencentAutoLootPetCurrencies]
+  _: bool
+  Icon: string @file(ext: ".dds")
+  Name: string
+  _: i32
 }

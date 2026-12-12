@@ -1,7 +1,7 @@
 "rownum","Id","Stat","ObjectTask","GrantedEffect","i32_56","i32_60","FlyingStat","bool_80","EffectPack","bool_97"
-0,"MtxKnightLord",16723,"",81163,3000,5000,[22054],"","",""
-1,"MtxMarbleStatue",22023,"",81162,5000,5000,[22054],"","",""
-2,"MtxEncaseInCrystal",16910,"",81164,3000,3000,[22054],"","",""
+0,"MtxKnightLord",16723,"",81174,3000,5000,[22054],"","",""
+1,"MtxMarbleStatue",22023,"",81173,5000,5000,[22054],"","",""
+2,"MtxEncaseInCrystal",16910,"",81175,3000,3000,[22054],"","",""
 3,"MtxPrisonerPenitentBackAttachment",22384,144,"",2000,2000,[],1,"",""
 4,"MtxWendigoCrownOfHorns",22773,"","",5000,5000,[],1,818,1
 5,"MtxArbiterOfAshWaypointEffect","","","",0,0,[],1,817,1

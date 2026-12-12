@@ -1,0 +1,8 @@
+type UniqueSoulEntrapment {
+  _: i32
+  MonsterVarieties: [MonsterVarieties]
+  _: [rid]
+  _: i32
+  Id: string @unique @localized
+  _: [rid]
+}

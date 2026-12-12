@@ -9,7 +9,7 @@ type HideoutDoodads {
   _: bool
   Tags: [HideoutDoodadTags]
   _: bool
-  Hideout: Hideouts
+  Hideout: [Hideouts]
   Category: HideoutDoodadCategory
   _: i32
   _: bool

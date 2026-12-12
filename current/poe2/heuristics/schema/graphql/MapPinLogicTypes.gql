@@ -1,0 +1,8 @@
+type MapPinLogicTypes {
+  Id: string @unique
+  _: bool
+  _: bool
+  SoundEffect1: SoundEffects
+  SoundEffect2: SoundEffects
+  SoundEffect3: SoundEffects
+}

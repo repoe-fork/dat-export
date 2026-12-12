@@ -245,23 +245,8 @@
     "size": 1
   },
   {
-    "name": "ReminderStrings",
-    "offset": 119,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": true,
-      "key": {
-        "foreign": true,
-        "table": "ReminderText"
-      }
-    },
-    "size": 16
-  },
-  {
     "name": "SkillPointsGranted",
-    "offset": 135,
+    "offset": 119,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -276,7 +261,7 @@
   },
   {
     "name": "IsMultipleChoice",
-    "offset": 139,
+    "offset": 123,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -288,7 +273,7 @@
   },
   {
     "name": "IsMultipleChoiceOption",
-    "offset": 140,
+    "offset": 124,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -300,7 +285,7 @@
   },
   {
     "name": "Stat5Value",
-    "offset": 141,
+    "offset": 125,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -315,7 +300,7 @@
   },
   {
     "name": "PassiveSkillBuffs",
-    "offset": 145,
+    "offset": 129,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -330,7 +315,7 @@
   },
   {
     "name": "IsAnointmentOnly",
-    "offset": 161,
+    "offset": 145,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -342,7 +327,7 @@
   },
   {
     "name": "",
-    "offset": 162,
+    "offset": 146,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -357,7 +342,7 @@
   },
   {
     "name": "IsExpansion",
-    "offset": 166,
+    "offset": 150,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -369,7 +354,7 @@
   },
   {
     "name": "IsProxyPassive",
-    "offset": 167,
+    "offset": 151,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -381,7 +366,7 @@
   },
   {
     "name": "SkillType",
-    "offset": 168,
+    "offset": 152,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -396,7 +381,7 @@
   },
   {
     "name": "MasteryGroup",
-    "offset": 172,
+    "offset": 156,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -411,7 +396,7 @@
   },
   {
     "name": "Group",
-    "offset": 188,
+    "offset": 172,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -426,7 +411,7 @@
   },
   {
     "name": "SoundEffect",
-    "offset": 204,
+    "offset": 188,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -441,7 +426,7 @@
   },
   {
     "name": "AtlasNodeGroup",
-    "offset": 220,
+    "offset": 204,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -450,6 +435,66 @@
       "string": {}
     },
     "size": 8
+  },
+  {
+    "name": "",
+    "offset": 212,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
+  },
+  {
+    "name": "",
+    "offset": 216,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
+  },
+  {
+    "name": "",
+    "offset": 220,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
+  },
+  {
+    "name": "",
+    "offset": 224,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
   },
   {
     "name": "",
@@ -474,69 +519,23 @@
     "interval": false,
     "type": {
       "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
-    "name": "",
-    "offset": 236,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
-    "name": "",
-    "offset": 240,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
-    "name": "",
-    "offset": 244,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
-    "name": "",
-    "offset": 248,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
       "boolean": true
     },
     "size": 1
+  },
+  {
+    "name": "",
+    "offset": 233,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true
+      }
+    },
+    "size": 16
   },
   {
     "name": "",
@@ -545,20 +544,6 @@
     "unique": false,
     "interval": false,
     "type": {
-      "array": true,
-      "key": {
-        "foreign": true
-      }
-    },
-    "size": 16
-  },
-  {
-    "name": "",
-    "offset": 265,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
       "array": false,
       "integer": {
         "unsigned": false,
@@ -569,7 +554,7 @@
   },
   {
     "name": "",
-    "offset": 269,
+    "offset": 253,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -583,7 +568,7 @@
   },
   {
     "name": "",
-    "offset": 285,
+    "offset": 269,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -595,7 +580,7 @@
   },
   {
     "name": "AudioEvent",
-    "offset": 286,
+    "offset": 270,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -610,7 +595,7 @@
   },
   {
     "name": "",
-    "offset": 302,
+    "offset": 286,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -622,7 +607,7 @@
   },
   {
     "name": "IsAttribute",
-    "offset": 303,
+    "offset": 287,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -634,7 +619,7 @@
   },
   {
     "name": "AtlasSubTree",
-    "offset": 304,
+    "offset": 288,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -649,7 +634,7 @@
   },
   {
     "name": "IsRootOfAtlasTree",
-    "offset": 320,
+    "offset": 304,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -661,7 +646,7 @@
   },
   {
     "name": "GrantedSkill",
-    "offset": 321,
+    "offset": 305,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -676,7 +661,7 @@
   },
   {
     "name": "WeaponPointsGranted",
-    "offset": 337,
+    "offset": 321,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -691,7 +676,7 @@
   },
   {
     "name": "IsFree",
-    "offset": 341,
+    "offset": 325,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -703,7 +688,7 @@
   },
   {
     "name": "",
-    "offset": 342,
+    "offset": 326,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -715,7 +700,7 @@
   },
   {
     "name": "UnlockedBy",
-    "offset": 343,
+    "offset": 327,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -729,7 +714,7 @@
   },
   {
     "name": "VisibleForAscendancy",
-    "offset": 359,
+    "offset": 343,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -744,7 +729,7 @@
   },
   {
     "name": "",
-    "offset": 375,
+    "offset": 359,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -756,7 +741,7 @@
   },
   {
     "name": "NodeFrameArt",
-    "offset": 376,
+    "offset": 360,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -771,7 +756,7 @@
   },
   {
     "name": "",
-    "offset": 392,
+    "offset": 376,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -783,7 +768,7 @@
   },
   {
     "name": "",
-    "offset": 393,
+    "offset": 377,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -798,7 +783,7 @@
   },
   {
     "name": "",
-    "offset": 397,
+    "offset": 381,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -810,7 +795,7 @@
   },
   {
     "name": "BrequelTree",
-    "offset": 398,
+    "offset": 382,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -825,7 +810,7 @@
   },
   {
     "name": "",
-    "offset": 414,
+    "offset": 398,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -840,7 +825,7 @@
   },
   {
     "name": "",
-    "offset": 418,
+    "offset": 402,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -852,7 +837,7 @@
   },
   {
     "name": "Stat6Value",
-    "offset": 419,
+    "offset": 403,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -867,7 +852,7 @@
   },
   {
     "name": "Stat7Value",
-    "offset": 423,
+    "offset": 407,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -882,7 +867,7 @@
   },
   {
     "name": "",
-    "offset": 427,
+    "offset": 411,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -897,7 +882,7 @@
   },
   {
     "name": "",
-    "offset": 431,
+    "offset": 415,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -912,7 +897,7 @@
   },
   {
     "name": "VariantType",
-    "offset": 435,
+    "offset": 419,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -927,7 +912,7 @@
   },
   {
     "name": "",
-    "offset": 451,
+    "offset": 435,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -942,7 +927,7 @@
   },
   {
     "name": "QuestFlag",
-    "offset": 455,
+    "offset": 439,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -957,7 +942,7 @@
   },
   {
     "name": "Requirement",
-    "offset": 471,
+    "offset": 455,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -969,5 +954,91 @@
       }
     },
     "size": 16
+  },
+  {
+    "name": "",
+    "offset": 471,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "",
+    "offset": 472,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "",
+    "offset": 473,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "",
+    "offset": 474,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "",
+    "offset": 490,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "",
+    "offset": 491,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "",
+    "offset": 492,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "string": {}
+    },
+    "size": 8
   }
 ]

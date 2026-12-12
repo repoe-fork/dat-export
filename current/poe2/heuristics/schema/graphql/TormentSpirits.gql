@@ -30,4 +30,5 @@ type TormentSpirits {
   ChestMod: Mods
   MiscBeam: MiscBeams
   StrongboxEffect: MiscEffectPacks
+  _: i32
 }

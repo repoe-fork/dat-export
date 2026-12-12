@@ -1,6 +1,6 @@
 # Added 4.5
 type GraphicalItemExchange {
-  Id: string
+  Id: string @unique
   BackgroundArt: string
   Red: i32
   Green: i32

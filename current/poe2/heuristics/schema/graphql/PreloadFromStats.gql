@@ -7,4 +7,6 @@ type PreloadFromStats {
   EffectPack: [MiscEffectPacks]
   _: i32
   GroundEffect: [GroundEffects]
+  _: [SkillWeaponEffects]
+  _: [rid]
 }

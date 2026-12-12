@@ -28,4 +28,5 @@ type Shrines {
   ElementalShrineChanceStat: Stats
   EnableStat: [Stats]
   BossBuffTemplate: BuffTemplates
+  _: string
 }

@@ -1,3 +1,5 @@
-"rownum","Id","WeaponEffect","row_24"
-0,"wolf_warcry_exertion",[8],1
-1,"infernal_cry",[8],1
+"rownum","Id","WeaponEffect","i32_24","i32_28"
+0,"wolf_warcry_exertion",[8],1,0
+1,"infernal_cry",[8],1,0
+2,"infernal_cry",[55],1,4
+3,"suspend_in_time_clone",[57],1,0

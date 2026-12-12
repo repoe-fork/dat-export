@@ -8,4 +8,5 @@ type AreaInfluenceDoodads {
   _: bool
   _: string
   _: Stats
+  _: bool
 }

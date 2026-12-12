@@ -1,0 +1,5 @@
+type ConquerorsTroopResistances {
+  Id: string @unique
+  _: string
+  _: string
+}

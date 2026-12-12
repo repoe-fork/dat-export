@@ -17,8 +17,8 @@
 15,"RemoveAllRivalries",3,""
 16,"DestroyAllItemsOfRivalDivision",2,""
 17,"DownrankRivalsUprankMyDivision",2,""
-18,"GainItemAnyUnique",3,4542
-19,"GainItemCurrency",3,4543
-20,"GainItemVeiledItem",3,4544
-21,"GainItemMap",3,4545
-22,"GainItemScarab",3,4546
+18,"GainItemAnyUnique",3,4540
+19,"GainItemCurrency",3,4541
+20,"GainItemVeiledItem",3,4542
+21,"GainItemMap",3,4543
+22,"GainItemScarab",3,4544

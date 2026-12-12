@@ -4,6 +4,8 @@ type MysteryBoxes {
   BK2File: string @file(ext: ".bk2")
   BoxId: string
   BundleId: string
+  _: string
+  _: string
   _: bool
   Logo: string
   Gradient: string @localized

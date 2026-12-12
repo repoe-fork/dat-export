@@ -1,0 +1,8 @@
+type ConquerorsRangedEffects {
+  Id: string @unique
+  _: rid
+  _: f32
+  _: f32
+  _: i32
+  _: f32
+}

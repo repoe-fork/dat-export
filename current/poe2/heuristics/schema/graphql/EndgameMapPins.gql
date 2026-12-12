@@ -13,4 +13,6 @@ type EndgameMapPins {
   DeliriumHighlightEPK: string @file(ext: ".epk")
   AudioAnimation: MiscAnimated
   _: MiscAnimated
+  _: SoundEffects
+  _: SoundEffects
 }

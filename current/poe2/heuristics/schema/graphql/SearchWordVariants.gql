@@ -1,0 +1,5 @@
+type SearchWordVariants {
+  Id: string @unique
+  _: string
+  _: [string]
+}

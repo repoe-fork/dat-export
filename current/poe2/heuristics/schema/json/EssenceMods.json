@@ -101,5 +101,17 @@
       }
     },
     "size": 16
+  },
+  {
+    "name": "",
+    "offset": 104,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
   }
 ]

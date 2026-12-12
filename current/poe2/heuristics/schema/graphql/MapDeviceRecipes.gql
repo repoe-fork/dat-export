@@ -12,7 +12,7 @@ type MapDeviceRecipes @tags(list: ["item:recipe"]) {
   _: bool
   OpenAchievemnts: [AchievementItems]
   _: bool
-  Mods: [Mods]
+  Stats: [Stats]
   _: bool
   _: bool
 }

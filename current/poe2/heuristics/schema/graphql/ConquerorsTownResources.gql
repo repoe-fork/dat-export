@@ -1,0 +1,9 @@
+type ConquerorsTownResources {
+  Id: string @unique
+  _: string
+  _: bool
+  Name: string @localized
+  _: bool
+  ConquerorsFaction: ConquerorsFactions
+  _: string @localized
+}

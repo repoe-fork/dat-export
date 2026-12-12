@@ -1,0 +1,7 @@
+type DuplicantStats {
+  _: rid
+  _: bool
+  _: rid
+  _: [rid]
+  _: [rid]
+}

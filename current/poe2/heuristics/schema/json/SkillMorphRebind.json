@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ActiveSkill1",
+    "offset": 0,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "ActiveSkills"
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "ActiveSkill2",
+    "offset": 16,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "ActiveSkills"
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "BuffDefinitions",
+    "offset": 32,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true,
+        "table": "BuffDefinitions"
+      }
+    },
+    "size": 16
+  }
+]

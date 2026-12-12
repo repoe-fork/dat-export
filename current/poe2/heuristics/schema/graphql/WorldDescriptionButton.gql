@@ -7,4 +7,5 @@ type WorldDescriptionButton {
   IconWASD: string
   Sound1: SoundEffects
   Sound2: SoundEffects
+  _: bool
 }

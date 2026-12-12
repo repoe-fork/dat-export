@@ -24,9 +24,9 @@ type NPCTalk {
   BaseItemTypes: BaseItemTypes
   _: [i32]
   _: bool
-  DialogueOption2: string
+  DialogueOption2: string @localized
   ConsoleQuickAction: NPCTalkConsoleQuickActions
-  WorldArea1: WorldAreas
+  WorldArea1: [WorldAreas]
   _: i32
   Characters: [Characters]
   _: i32
@@ -40,4 +40,10 @@ type NPCTalk {
   _: bool
   Ascendancy: [Ascendancy]
   _: bool
+  _: rid
+  _: i32
+  _: rid
+  _: i32
+  _: i32
+  _: [rid]
 }

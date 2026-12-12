@@ -1,0 +1,4 @@
+type SpecialRarePacksPerArea {
+  _: rid
+  _: rid
+}

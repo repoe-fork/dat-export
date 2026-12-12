@@ -1,0 +1,5 @@
+type Incursion2LimbVisuals {
+  _: rid
+  ItemVisualIdentity1: ItemVisualIdentity
+  ItemVisualIdentity2: ItemVisualIdentity
+}

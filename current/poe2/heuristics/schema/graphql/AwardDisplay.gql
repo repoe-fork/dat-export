@@ -13,4 +13,5 @@ type AwardDisplay {
   _: i32
   AwardVideo: string
   SoundEffect: SoundEffects
+  _: f32
 }

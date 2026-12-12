@@ -331,5 +331,20 @@
       }
     },
     "size": 4
+  },
+  {
+    "name": "",
+    "offset": 209,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "QuestFlags"
+      }
+    },
+    "size": 16
   }
 ]

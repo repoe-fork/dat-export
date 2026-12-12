@@ -42,53 +42,8 @@
     "size": 16
   },
   {
-    "name": "MaxMineTargetingDistance",
-    "offset": 28,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
-    "name": "MaxTrapTargetingDistance",
-    "offset": 32,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
-    "name": "MaxTotemTargetingDistance",
-    "offset": 36,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
-      }
-    },
-    "size": 4
-  },
-  {
     "name": "TargetingFlags",
-    "offset": 40,
+    "offset": 28,
     "unknownArray": false,
     "unique": false,
     "interval": false,

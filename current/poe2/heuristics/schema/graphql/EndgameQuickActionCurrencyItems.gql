@@ -1,0 +1,11 @@
+type EndgameQuickActionCurrencyItems {
+  Region: EndgameQuickActionButtons
+  _: i32
+  BaseItemTypes: BaseItemTypes
+  KeywordPopup: KeywordPopups
+  ErrorDescription: ClientStrings2
+  _: bool
+  _: i32
+  _: i32
+  _: ClientStrings2
+}

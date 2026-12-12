@@ -1,0 +1,4 @@
+type PoiseTypes {
+  Id: string @unique
+  BuffCustomConsumption: BuffCustomConsumptions
+}

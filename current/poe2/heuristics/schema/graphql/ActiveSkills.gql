@@ -40,4 +40,8 @@ type ActiveSkills {
   WeaponRequirements: ActiveSkillWeaponRequirement
   _: i32
   _: string
+  _: i32
+  _: bool
+  _: bool
+  _: i32
 }

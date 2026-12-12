@@ -1,0 +1,5 @@
+type CharacterSkillDisplayMods {
+  _: rid
+  SkillGem: SkillGems
+  _: bool
+}

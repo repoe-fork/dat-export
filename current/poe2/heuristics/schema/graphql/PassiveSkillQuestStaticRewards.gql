@@ -1,0 +1,10 @@
+type PassiveSkillQuestStaticRewards {
+  PassiveSkill1: PassiveSkills
+  QuestFlag1: QuestFlags
+  _: string @localized
+  QuestFlag2: QuestFlags
+  _: string @localized
+  _: bool
+  _: string
+  PassiveSkill2: PassiveSkills
+}

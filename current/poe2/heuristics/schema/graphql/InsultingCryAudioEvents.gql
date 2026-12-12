@@ -1,0 +1,4 @@
+type InsultingCryAudioEvents {
+  _: rid
+  CharacterAudioEvents: [CharacterAudioEvents]
+}

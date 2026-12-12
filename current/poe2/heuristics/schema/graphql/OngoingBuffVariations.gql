@@ -7,4 +7,5 @@ type OngoingBuffVariations {
   Stats2: [Stats]
   BuffDefinition2: BuffDefinitions
   BuffDefinition2Stats: [Stats]
+  _: [Stats]
 }

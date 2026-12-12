@@ -1,0 +1,10 @@
+type DuplicantVarieties {
+  Id: string @unique
+  DuplicantType: DuplicantType
+  MiscEffectPack1: MiscEffectPacks
+  MiscEffectPack2: MiscEffectPacks
+  _: i32
+  _: i32
+  _: i32
+  MiscAnimated: MiscAnimated
+}

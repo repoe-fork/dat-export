@@ -16,7 +16,7 @@ type Stats @tags(list: ["crafting"]) {
   HASH32: u32
   BelongsActiveSkills: [ActiveSkills] @ref(column: "Id")
   Category: PassiveSkillStatCategories
-  _: bool
+  CannotGrantToMinion: bool
   "Marks stats that are registered by ApplyDamageFunctions"
   IsApplyDamageFunctionStat: bool
   IsScalable: bool

@@ -8,4 +8,12 @@ type NPCAudio {
   QuestFlag2: [QuestFlags]
   _: [i32]
   _: [i32]
+  _: [rid]
+  _: [rid]
+  _: [rid]
+  _: [rid]
+  _: [i32]
+  _: [_] # All rows empty
+  _: [_]
+  _: [_]
 }

@@ -22,6 +22,6 @@ type PantheonPanelLayout {
   QuestFlag2: QuestFlags
   QuestFlag3: QuestFlags
   QuestFlag4: QuestFlags
-  _: bool
+  IsDisabled: bool
   _: [_] # All rows empty
 }

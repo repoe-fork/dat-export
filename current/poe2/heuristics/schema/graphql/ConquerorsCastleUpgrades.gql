@@ -1,0 +1,17 @@
+type ConquerorsCastleUpgrades {
+  Id: string @unique
+  _: i32
+  Name: string @localized
+  _: i32
+  _: i32
+  ConquerorsFaction: ConquerorsFactions
+  ConquerorsTroopType: ConquerorsTroopTypes
+  _: string
+  Description: string @localized
+  _: i32
+  _: i32
+  _: [ConquerorsCastleUpgrades]
+  ConquerorsTownResource: ConquerorsTownResources
+  Stats: [Stats]
+  _: [i32]
+}

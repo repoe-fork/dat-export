@@ -123,7 +123,7 @@
     "unique": false,
     "interval": false,
     "type": {
-      "array": false,
+      "array": true,
       "key": {
         "foreign": true,
         "table": "Hideouts"
@@ -268,12 +268,15 @@
     "size": 1
   },
   {
+    "name": "",
+    "offset": 172,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
     "type": {
       "array": false,
       "boolean": true
     },
-    "offset": 172,
-    "size": 1,
-    "unique": false
+    "size": 1
   }
 ]

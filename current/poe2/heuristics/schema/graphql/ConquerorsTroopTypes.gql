@@ -1,0 +1,32 @@
+type ConquerorsTroopTypes {
+  _: string
+  _: rid
+  _: i32
+  _: bool
+  Name: string @localized
+  _: ConquerorsTroopTypes
+  _: [rid]
+  ConquerorsUnitType1: ConquerorsUnitTypes
+  _: i32
+  ConquerorsUnitTypes: [ConquerorsUnitTypes]
+  _: [_]
+  ConquerorsUnitType2: ConquerorsUnitTypes
+  ConquerorsUnitType3: ConquerorsUnitTypes
+  _: i32
+  _: i32
+  _: f32
+  _: string
+  _: string
+  _: string
+  Description: string @localized
+  NPCTextAudio1: NPCTextAudio
+  NPCTextAudio2: NPCTextAudio
+  ConquerorsTroopTags: [ConquerorsTroopTags]
+  _: rid
+  _: i32
+  ConquerorsTroopResistances: [ConquerorsTroopResistances]
+  _: i32
+  Stats1: [Stats]
+  Stats2: [Stats]
+  _: bool
+}

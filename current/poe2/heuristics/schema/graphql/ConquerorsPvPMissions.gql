@@ -1,0 +1,4 @@
+type ConquerorsPvPMissions {
+  ConquerorsFaction: ConquerorsFactions
+  ConquerorsMission: ConquerorsMissions
+}

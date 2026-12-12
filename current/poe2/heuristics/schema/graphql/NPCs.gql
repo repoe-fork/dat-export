@@ -18,4 +18,6 @@ type NPCs {
   _: bool
   _: string
   NPCType: NPCType
+  _: [QuestFlags]
+  _: string @localized
 }

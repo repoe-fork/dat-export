@@ -524,7 +524,7 @@
     "name": "Mirage",
     "offset": 324,
     "unknownArray": false,
-    "unique": false,
+    "unique": true,
     "interval": false,
     "type": {
       "array": false,
@@ -624,7 +624,7 @@
     "name": "Clone",
     "offset": 404,
     "unknownArray": false,
-    "unique": false,
+    "unique": true,
     "interval": false,
     "type": {
       "array": false,
@@ -694,8 +694,38 @@
     "size": 16
   },
   {
-    "name": "Attr",
+    "name": "DeadRinger",
     "offset": 484,
+    "unknownArray": false,
+    "unique": true,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "MonsterVarieties"
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "Reflection",
+    "offset": 500,
+    "unknownArray": false,
+    "unique": true,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true,
+        "table": "MonsterVarieties"
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "Attr",
+    "offset": 516,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -707,7 +737,7 @@
   },
   {
     "name": "AttrLowercase",
-    "offset": 492,
+    "offset": 524,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -719,7 +749,7 @@
   },
   {
     "name": "Script",
-    "offset": 500,
+    "offset": 532,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -731,7 +761,7 @@
   },
   {
     "name": "GhostArmMtx",
-    "offset": 508,
+    "offset": 540,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -746,7 +776,7 @@
   },
   {
     "name": "",
-    "offset": 524,
+    "offset": 556,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -761,7 +791,7 @@
   },
   {
     "name": "",
-    "offset": 528,
+    "offset": 560,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -775,7 +805,7 @@
   },
   {
     "name": "",
-    "offset": 532,
+    "offset": 564,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -789,7 +819,7 @@
   },
   {
     "name": "",
-    "offset": 536,
+    "offset": 568,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -803,7 +833,7 @@
   },
   {
     "name": "BaseClass",
-    "offset": 540,
+    "offset": 572,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -815,7 +845,7 @@
   },
   {
     "name": "StartingPassive",
-    "offset": 548,
+    "offset": 580,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -830,7 +860,7 @@
   },
   {
     "name": "StartingWeapon",
-    "offset": 564,
+    "offset": 596,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -845,7 +875,7 @@
   },
   {
     "name": "CreationIcons",
-    "offset": 580,
+    "offset": 612,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -860,7 +890,7 @@
   },
   {
     "name": "",
-    "offset": 596,
+    "offset": 628,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -874,7 +904,7 @@
   },
   {
     "name": "GemCuttingIcon",
-    "offset": 600,
+    "offset": 632,
     "unknownArray": false,
     "unique": true,
     "interval": false,
@@ -886,7 +916,7 @@
   },
   {
     "name": "Portrait",
-    "offset": 608,
+    "offset": 640,
     "unknownArray": false,
     "unique": true,
     "interval": false,
@@ -901,7 +931,7 @@
   },
   {
     "name": "",
-    "offset": 624,
+    "offset": 656,
     "unknownArray": false,
     "unique": false,
     "interval": false,

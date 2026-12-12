@@ -80,13 +80,16 @@
     "interval": false,
     "type": {
       "array": false,
-      "boolean": true
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
     },
-    "size": 1
+    "size": 4
   },
   {
     "name": "RewardDescription",
-    "offset": 49,
+    "offset": 52,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -101,7 +104,7 @@
   },
   {
     "name": "",
-    "offset": 65,
+    "offset": 68,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -113,5 +116,35 @@
       }
     },
     "size": 16
+  },
+  {
+    "name": "",
+    "offset": 84,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
+  },
+  {
+    "name": "",
+    "offset": 88,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 4
   }
 ]

@@ -118,5 +118,20 @@
       "boolean": true
     },
     "size": 1
+  },
+  {
+    "name": "",
+    "offset": 54,
+    "unknownArray": false,
+    "unique": true,
+    "interval": false,
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": true,
+        "size": 4
+      }
+    },
+    "size": 4
   }
 ]

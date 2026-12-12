@@ -9,4 +9,5 @@ type GenericSkillIndicator {
   _: [rid]
   _: i32
   MiscAnimated: MiscAnimated
+  _: MiscEffectPacks
 }

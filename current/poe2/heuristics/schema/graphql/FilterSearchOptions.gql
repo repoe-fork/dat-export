@@ -1,0 +1,12 @@
+type FilterSearchOptions {
+  Id: string @unique
+  _: [i32]
+  _: string
+  FilterGroup: FilterSearchCategory
+  _: bool
+  _: bool
+  _: bool
+  _: bool
+  KeywordPopup: KeywordPopups
+  Name: string @localized
+}

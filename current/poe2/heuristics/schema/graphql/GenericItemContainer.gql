@@ -1,0 +1,10 @@
+type GenericItemContainer {
+  Id: string @unique
+  QuestFlag1: QuestFlags
+  _: string
+  _: bool
+  QuestFlag2: QuestFlags
+  Name: string @localized
+  _: i32
+  GenericItemContainerLayout: GenericItemContainerLayout
+}

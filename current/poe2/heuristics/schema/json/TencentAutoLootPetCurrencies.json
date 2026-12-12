@@ -1,30 +1,45 @@
 [
   {
-    "name": "BaseItemTypesKey",
+    "name": "Id",
     "offset": 0,
     "unknownArray": false,
     "unique": true,
     "interval": false,
     "type": {
       "array": false,
+      "string": {}
+    },
+    "size": 8
+  },
+  {
+    "name": "CurrencyItems",
+    "offset": 8,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
       "key": {
         "foreign": true,
-        "table": "BaseItemTypes"
+        "table": "CurrencyItems"
       }
     },
     "size": 16
   },
   {
     "name": "",
-    "offset": 16,
+    "offset": 24,
     "unknownArray": false,
     "unique": false,
     "interval": false,
     "type": {
       "array": false,
-      "boolean": true
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
     },
-    "size": 1
+    "size": 4
   },
   {
     "type": {
@@ -33,8 +48,9 @@
         "foreign": true
       }
     },
-    "offset": 17,
+    "offset": 28,
     "size": 16,
+    "noData": true,
     "unknownArray": true,
     "unique": false
   }

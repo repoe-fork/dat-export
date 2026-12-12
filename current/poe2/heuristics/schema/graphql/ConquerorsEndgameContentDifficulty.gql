@@ -1,0 +1,4 @@
+type ConquerorsEndgameContentDifficulty {
+  _: rid
+  _: i32
+}

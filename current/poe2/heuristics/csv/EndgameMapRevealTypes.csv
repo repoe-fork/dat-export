@@ -14,4 +14,5 @@
 12,"Tower6","",""
 13,"Tower7","",""
 14,"Tower8","",""
-15,"PlayerHideoutMods","",""
+15,"CorruptedNexus","IfLeagueQuestFlagSet( triggerer, CorruptedNexusVisible, (){}, (){ RequestAtlasTalk( DoryaniEG_FirstCorruptedNexus, AtlasOutsideFortressPath34 ); }","DelayIgnoringPause( 1, { triggerer.SetLeagueQuestFlag( CorruptedNexusVisible ); } );"
+16,"PlayerHideoutMods","",""

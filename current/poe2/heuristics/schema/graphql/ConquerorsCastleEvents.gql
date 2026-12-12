@@ -1,0 +1,6 @@
+type ConquerorsCastleEvents {
+  Id: string @unique
+  _: string
+  _: string
+  _: string
+}

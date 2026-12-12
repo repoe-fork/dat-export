@@ -8,6 +8,6 @@ type MonsterTypes {
   EnergyShieldFromLife: i32
   DamageSpread: i32
   MonsterResistances: [MonsterResistances]
-  _: bool
+  BaseDamageIgnoresAttackSpeed: bool
   _: i32
 }

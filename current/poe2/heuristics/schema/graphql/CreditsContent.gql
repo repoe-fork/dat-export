@@ -1,0 +1,8 @@
+type CreditsContent {
+  Id: string @unique
+  _: i32
+  _: string @localized
+  _: string
+  _: rid
+  _: f32
+}

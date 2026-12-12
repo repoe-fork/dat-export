@@ -1,0 +1,5 @@
+type AffinityTypes {
+  _: rid
+  Stat1: Stats
+  Stat2: Stats
+}

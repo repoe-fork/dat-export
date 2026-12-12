@@ -210,5 +210,19 @@
       }
     },
     "size": 16
+  },
+  {
+    "name": "",
+    "offset": 106,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": false
+      }
+    },
+    "size": 8
   }
 ]

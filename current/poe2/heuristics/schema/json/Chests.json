@@ -628,13 +628,13 @@
   {
     "type": {
       "array": true,
-      "key": {
-        "foreign": true
+      "integer": {
+        "unsigned": false,
+        "size": 4
       }
     },
     "offset": 378,
     "size": 16,
-    "noData": true,
     "unknownArray": true,
     "unique": false
   },

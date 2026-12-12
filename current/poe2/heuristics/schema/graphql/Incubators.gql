@@ -5,7 +5,9 @@ type Incubators @tags(list: ["item:def"]) {
   Reward: string @localized
   HASH32: u32
   AchievementItemsKeys: [AchievementItems]
-  _: bool
+  _: i32
   RewardDescription: ClientStrings
   _: [i32]
+  _: i32
+  _: i32
 }

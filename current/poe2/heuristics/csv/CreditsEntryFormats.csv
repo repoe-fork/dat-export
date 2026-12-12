@@ -1,0 +1,9 @@
+"rownum","Id","string_8","string_16","i32_24"
+0,"Department","CreditsHeaderText","CreditsDepartmentHeader",20
+1,"Role","CreditsHeaderText","CreditsDepartmentRole",20
+2,"Name","CreditsNameText","CreditsDepartmentName",12
+3,"Spacer_AfterCreditsDivider","White","Large",12
+4,"Spacer_BeforeCreditsDivider","White","Large",9
+5,"Spacer_BeforeSpecialThanks","White","Large",500
+6,"Spacer_AfterPoE2Logo","White","Large",175
+7,"Spacer_AfterSpecialThanks","White","Large",50

@@ -1,0 +1,3 @@
+"rownum","Id","OrbContent","OrbTrim","HUDContent","HUDTrim","FlaskContent","i32_48","string_52","string_60"
+0,"Default","Art/2DArt/UIImages/InGame/HUD/Orb_Mana","Art/2DArt/UIImages/InGame/HUD/Orb_ManaTrim","Art/2DArt/UIImages/InGame/HUD/Orb_Mana","Art/2DArt/UIImages/InGame/HUD/Orb_ManaTrim","",0,"Art/2DArt/UIImages/InGame/ConsoleNew/HUD/Orb_Mana","Art/2DArt/UIImages/InGame/ConsoleNew/HUD/Orb_ManaTrim"
+1,"Magma","Art/2DArt/UIImages/InGame/HUD/Orb_Magma","Art/2DArt/UIImages/InGame/HUD/Orb_MagmaTrim","Art/2DArt/UIImages/InGame/HUD/Orb_Magma","Art/2DArt/UIImages/InGame/HUD/Orb_MagmaTrim","",2,"Art/2DArt/UIImages/InGame/ConsoleNew/HUD/Orb_Magma","Art/2DArt/UIImages/InGame/ConsoleNew/HUD/Orb_MagmaTrim"

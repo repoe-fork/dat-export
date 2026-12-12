@@ -1,0 +1,6 @@
+type CreditsEntryFormats {
+  Id: string @unique
+  _: string
+  _: string
+  _: i32
+}

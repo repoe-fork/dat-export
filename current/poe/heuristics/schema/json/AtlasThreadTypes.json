@@ -140,5 +140,16 @@
       "string": {}
     },
     "size": 8
+  },
+  {
+    "type": {
+      "array": false,
+      "key": {
+        "foreign": true
+      }
+    },
+    "offset": 136,
+    "size": 16,
+    "unique": true
   }
 ]

@@ -127,9 +127,8 @@
     "interval": false,
     "type": {
       "array": true,
-      "integer": {
-        "unsigned": false,
-        "size": 4
+      "key": {
+        "foreign": true
       }
     },
     "size": 16
@@ -142,31 +141,29 @@
     "interval": false,
     "type": {
       "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
+      "key": {
+        "foreign": true
       }
     },
-    "size": 4
+    "size": 16
   },
   {
     "name": "",
-    "offset": 72,
+    "offset": 84,
     "unknownArray": false,
     "unique": false,
     "interval": false,
     "type": {
       "array": false,
-      "integer": {
-        "unsigned": false,
-        "size": 4
+      "key": {
+        "foreign": true
       }
     },
-    "size": 4
+    "size": 16
   },
   {
     "name": "Rarity",
-    "offset": 76,
+    "offset": 100,
     "unknownArray": false,
     "unique": false,
     "interval": false,

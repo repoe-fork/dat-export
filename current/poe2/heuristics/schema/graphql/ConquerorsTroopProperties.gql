@@ -1,0 +1,17 @@
+type ConquerorsTroopProperties {
+  Id: string @unique
+  Name: string @localized
+  Description: string @localized
+  _: string
+  _: i32
+  _: i32
+  ConquerorsTroopTag1: ConquerorsTroopTags
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  ConquerorsTroopTag2: ConquerorsTroopTags
+  ConquerorsTroopResistance1: ConquerorsTroopResistances
+  ConquerorsTroopResistance2: ConquerorsTroopResistances
+}

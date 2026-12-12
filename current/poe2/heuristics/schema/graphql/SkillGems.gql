@@ -7,7 +7,7 @@ type SkillGems @tags(list: ["item:def"]) {
   VaalVariant_BaseItemType: BaseItemTypes
   IsVaalVariant: bool
   GlobalSkillLevelStat: Stats
-  GemType: i32
+  GemType: GemTypes
   RegisterPrimaryGrantedEffect: bool
   RegisterSecondaryGrantedEffect: bool
   AwakenedVariant: SkillGems

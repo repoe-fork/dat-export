@@ -1,8 +1,8 @@
 "rownum","Id","DefendsAgainstPhysical","DefendsAgainstFire","DefendsAgainstCold","DefendsAgainstLightning","DefendsAgainstChaos","DefinitionBuff","DefinitionDepleted","DefinitionValue","AnimatedEffect","bool_77","[string]_78"
-0,"Fire","",1,"","","",878,883,888,[],"",[]
-1,"Cold","","",1,"","",879,884,889,[],"",[]
-2,"Elemental","",1,1,1,"",880,885,890,[6923],"",[]
-3,"Lightning","","","",1,"",881,886,891,[],"",[]
-4,"Physical",1,"","","","",882,887,892,[],"",[]
-5,"Primal","",1,1,1,"",1576,1577,1578,[],"",[]
-6,"SorceryWard","",1,1,1,"",2388,2389,2390,[],"","[""impact_physical"",""impact_cold"",""impact_fire"",""impact_lightning"",""impact_chaos""]"
+0,"Fire","",1,"","","",868,873,878,[],"",[]
+1,"Cold","","",1,"","",869,874,879,[],"",[]
+2,"Elemental","",1,1,1,"",870,875,880,[6955],"",[]
+3,"Lightning","","","",1,"",871,876,881,[],"",[]
+4,"Physical",1,"","","","",872,877,882,[],"",[]
+5,"Primal","",1,1,1,"",1563,1564,1565,[],"",[]
+6,"SorceryWard","",1,1,1,"",2379,2380,2381,[],"","[""impact_physical"",""impact_cold"",""impact_fire"",""impact_lightning"",""impact_chaos""]"

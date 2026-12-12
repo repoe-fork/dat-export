@@ -51,8 +51,20 @@
     "size": 8
   },
   {
-    "name": "AddedActiveSkillTypes",
+    "name": "",
     "offset": 33,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "AddedActiveSkillTypes",
+    "offset": 34,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -67,7 +79,7 @@
   },
   {
     "name": "ExcludedActiveSkillTypes",
-    "offset": 49,
+    "offset": 50,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -82,7 +94,7 @@
   },
   {
     "name": "SupportsGemsOnly",
-    "offset": 65,
+    "offset": 66,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -94,7 +106,7 @@
   },
   {
     "name": "HASH32",
-    "offset": 66,
+    "offset": 67,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -109,7 +121,7 @@
   },
   {
     "name": "CannotBeSupported",
-    "offset": 70,
+    "offset": 71,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -121,7 +133,7 @@
   },
   {
     "name": "LifeLeech",
-    "offset": 71,
+    "offset": 72,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -136,7 +148,7 @@
   },
   {
     "name": "CastTime",
-    "offset": 75,
+    "offset": 76,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -151,7 +163,7 @@
   },
   {
     "name": "ActiveSkill",
-    "offset": 79,
+    "offset": 80,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -166,18 +178,6 @@
   },
   {
     "name": "IgnoreMinionTypes",
-    "offset": 95,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": false,
-      "boolean": true
-    },
-    "size": 1
-  },
-  {
-    "name": "CooldownNotRecoverDuringActive",
     "offset": 96,
     "unknownArray": false,
     "unique": false,
@@ -189,8 +189,20 @@
     "size": 1
   },
   {
-    "name": "AddedMinionActiveSkillTypes",
+    "name": "CooldownNotRecoverDuringActive",
     "offset": 97,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": false,
+      "boolean": true
+    },
+    "size": 1
+  },
+  {
+    "name": "AddedMinionActiveSkillTypes",
+    "offset": 98,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -205,7 +217,7 @@
   },
   {
     "name": "Animation",
-    "offset": 113,
+    "offset": 114,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -220,7 +232,7 @@
   },
   {
     "name": "MultiPartAchievement",
-    "offset": 129,
+    "offset": 130,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -235,7 +247,7 @@
   },
   {
     "name": "",
-    "offset": 145,
+    "offset": 146,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -247,7 +259,7 @@
   },
   {
     "name": "RegularVariant",
-    "offset": 146,
+    "offset": 147,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -261,7 +273,7 @@
   },
   {
     "name": "",
-    "offset": 154,
+    "offset": 155,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -273,7 +285,7 @@
   },
   {
     "name": "SkillID",
-    "offset": 155,
+    "offset": 156,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -288,7 +300,7 @@
   },
   {
     "name": "",
-    "offset": 159,
+    "offset": 160,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -303,7 +315,7 @@
   },
   {
     "name": "",
-    "offset": 163,
+    "offset": 164,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -318,7 +330,7 @@
   },
   {
     "name": "",
-    "offset": 167,
+    "offset": 168,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -330,7 +342,7 @@
   },
   {
     "name": "StatSet",
-    "offset": 168,
+    "offset": 169,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -345,7 +357,7 @@
   },
   {
     "name": "AdditionalStatSets",
-    "offset": 184,
+    "offset": 185,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -360,7 +372,7 @@
   },
   {
     "name": "Audio",
-    "offset": 200,
+    "offset": 201,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -372,7 +384,7 @@
   },
   {
     "name": "CostTypes",
-    "offset": 208,
+    "offset": 209,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -387,7 +399,7 @@
   },
   {
     "name": "",
-    "offset": 224,
+    "offset": 225,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -399,7 +411,7 @@
   },
   {
     "name": "",
-    "offset": 225,
+    "offset": 226,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -414,7 +426,7 @@
   },
   {
     "name": "",
-    "offset": 241,
+    "offset": 242,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -429,7 +441,7 @@
   },
   {
     "name": "SupportWeaponRestrictions",
-    "offset": 245,
+    "offset": 246,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -444,7 +456,7 @@
   },
   {
     "name": "",
-    "offset": 261,
+    "offset": 262,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -456,7 +468,7 @@
   },
   {
     "name": "MinionType",
-    "offset": 269,
+    "offset": 270,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -471,7 +483,7 @@
   },
   {
     "name": "",
-    "offset": 285,
+    "offset": 286,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -485,7 +497,7 @@
   },
   {
     "name": "",
-    "offset": 289,
+    "offset": 290,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -499,7 +511,7 @@
   },
   {
     "name": "",
-    "offset": 293,
+    "offset": 294,
     "unknownArray": false,
     "unique": false,
     "interval": false,

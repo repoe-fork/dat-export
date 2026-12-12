@@ -9,4 +9,6 @@ type Expedition2Runes {
   Mod: Mods
   EnemyArt: string
   TomeArt2: string
+  _: rid
+  _: i32
 }

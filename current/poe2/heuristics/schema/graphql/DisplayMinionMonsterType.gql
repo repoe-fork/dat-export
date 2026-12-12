@@ -1,1 +1,5 @@
-enum DisplayMinionMonsterType @indexing(first: 0) { _ }
+# Added 4.1
+type DisplayMinionMonsterType {
+  Id: i32
+  MonsterVarietiesKey: MonsterVarieties @unique
+}

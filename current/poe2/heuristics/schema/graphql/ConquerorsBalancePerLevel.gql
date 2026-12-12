@@ -1,0 +1,10 @@
+type ConquerorsBalancePerLevel {
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+}

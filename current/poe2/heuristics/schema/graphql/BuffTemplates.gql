@@ -15,4 +15,5 @@ type BuffTemplates {
   _: bool
   _: Stats
   _: bool
+  _: Stats
 }

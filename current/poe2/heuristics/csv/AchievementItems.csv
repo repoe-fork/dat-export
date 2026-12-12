@@ -211,7 +211,7 @@
 209,"060Omens_11",1,52,"Omen of Sinistral Annulment","Présage d'Annulation sénestre","Omen der linksseitigen Annullierung","左側の消去のお告げ","좌측 소멸의 징조","Presságio da Anulação Canhota","Предзнаменование очищения левши","Augurio de anulación izquierda","ลางบอกเหตุ Annulment ขจัดซ้าย","左旋廢止之兆",1,77,"","","",1
 210,"060Omens_12",1,53,"Omen of Dextral Annulment","Présage d'Annulation dextre","Omen der rechtsseitigen Annullierung","右側の消去のお告げ","우측 소멸의 징조","Presságio da Anulação Destra","Предзнаменование очищения правши","Augurio de anulación derecha","ลางบอกเหตุ Annulment ขจัดขวา","右旋廢止之兆",1,77,"","","",1
 211,"060Omens_13",1,54,"Omen of Sinistral Crystallisation","Présage de Cristallisation sénestre","Omen der linksseitigen Kristallisation","左側の結晶化のお告げ","좌측 결정화의 징조","Presságio da Cristalização Canhota","Предзнаменование кристаллизации левши","Augurio de cristalización izquierda","ลางบอกเหตุการตกผลึกซ้าย","左旋結晶之兆",1,77,"","","",1
-212,"060Omens_14",1,55,"Omen of Dextral Crystalisation","Présage de Cristallisation dextre","Omen der rechtsseitigen Kristallisation","右側の結晶化のお告げ","우측 결정화의 징조","Presságio da Cristalização Destra","Предзнаменование кристаллизации правши","Augurio de cristalización derecha","ลางบอกเหตุการตกผลึกขวา","右旋結晶之兆",1,77,"","","",1
+212,"060Omens_14",1,55,"Omen of Dextral Crystallisation","Présage de Cristallisation dextre ","Omen der rechtsseitigen Kristallisation","右側の結晶化のお告げ","우측 결정화의 징조","Presságio da Cristalização Destra","Предзнаменование кристаллизации правши","Augurio de cristalización derecha","ลางบอกเหตุตกผลึกขวา","右旋結晶之兆",1,77,"","","",1
 213,"060Omens_15",1,56,"Omen of the Ancients","Présage des Anciens","Omen der Uralten","古代のお告げ","고대인의 징조","Presságio dos Antigos","Предзнаменование древних","Augurio de los ancestros","ลางบอกเหตุ Chance โบราณกาล","遠古之兆",1,77,"","","",1
 214,"060Omens_16",1,57,"Omen of Whittling","Présage d'Amenuisement","Omen des Schnitzens","削減のお告げ","절사의 징조","Presságio do Desgaste","Предзнаменование оттачивания","Augurio de tallado","ลางบอกเหตุ Chaos คัดกรอง","削切之兆",1,77,"","","",1
 215,"060Omens_17",1,58,"Omen of Catalysing Exaltation","Présage d'Exaltation catalysante","Omen der katalysierenden Erhabenheit","触媒の高貴のお告げ","촉진하는 찬미의 징조","Presságio da Exaltação Catalisadora","Предзнаменование катализованного возвышения","Augurio de exaltación catalizada","ลางบอกเหตุเอสเซนส์ก่อปฏิกิริยา","催化喜悅之兆",1,77,"","","",1
@@ -225,6 +225,215 @@
 223,"060CompleteLeagueTrees_1",6,66,"Ritual","Rituel","Ritual","リチュアル","의식","Ritual","Ритуал","Ritual","พิธีกรรม","祭祀",36,78,"","","",1
 224,"060CompleteLeagueTrees_2",6,72,"Delirium","Délire","Delirium","デリリウム","환영","Delírio","Делириум","Delirium","เดลิเรียม","譫妄",31,78,"","","",1
 225,"060CompleteLeagueTrees_3",6,78,"Abyss","Abysse","Abgrund","アビス","심연","Abismo","Бездна","Abyss","อะบิส","深淵",35,78,"","","",1
-226,"060PinnacleBosses_1",1,84,"The Abberation","L'Aberration","Die Abnormität","異形","변이","A Aberração","Отродье","La aberración","แมงมุมวิกล","異變體",1,79,"","","",1
+226,"060PinnacleBosses_1",1,84,"The Aberration","L'Aberration ","Die Abnormität","異形","변이","A Aberração","Отродье","La aberración","แมงมุมวิกล","異變體",1,79,"","","",1
 227,"060PinnacleBosses_2",1,85,"Xesht, We That Are One","Xesht, Nous qui ne formons qu'un","Xesht, Wir die Eins sind","一つの我ら、ゼシュト","하나인 우리, 제쉬트","Xesht, Somos Um","Ксешт, Мы-Что-Едины","Xesht, Nosotros que somos uno","เซ็ชท์ เราผู้เป็นหนึ่ง","萬眾歸一．烈許",1,79,"","","",1
 228,"060PinnacleBosses_3",1,86,"Atziri, the Red Queen","Atziri, la Reine rouge","Atziri, die Rote Königin","赤き女王、アッツィリ","붉은 여왕 앗지리","Atziri, a Rainha Vermelha","Атзири, Красная царица","Atziri, la Reina roja","อัถสิริ ราชินีแดง","豔紅女王．阿茲里",1,79,"","","",1
+229,"FRAct1Complete",1,0,"","","","","","","","","","",1,80,"","","",""
+230,"FRAct2Complete",1,1,"","","","","","","","","","",1,81,"","","",""
+231,"FRAct3Complete",1,2,"","","","","","","","","","",1,82,"","","",""
+232,"FRAct4Complete",1,3,"","","","","","","","","","",1,83,"","","",""
+233,"FRAct5Complete",1,4,"","","","","","","","","","",1,84,"","","",""
+234,"FRAct6Complete",1,5,"","","","","","","","","","",1,85,"","","",""
+235,"FRAscend1",1,6,"","","","","","","","","","",1,86,"","","",""
+236,"FRAscend2",1,7,"","","","","","","","","","",1,87,"","","",""
+237,"FRAscend3",1,8,"","","","","","","","","","",1,88,"","","",""
+238,"FRTrialmasterBoss",1,9,"","","","","","","","","","",1,89,"","","",""
+239,"FRZarokhBoss",1,10,"","","","","","","","","","",1,90,"","","",""
+240,"FRGemSkull1",1,11,"","","","","","","","","","",1,91,"","","",""
+241,"FRGemSkull2",1,12,"","","","","","","","","","",1,92,"","","",""
+242,"FRGemSkull3",1,13,"","","","","","","","","","",1,93,"","","",""
+243,"FRAbyssHubEntered",1,14,"","","","","","","","","","",1,94,"","","",""
+244,"FRIncursionTempleEntered",1,15,"","","","","","","","","","",1,95,"","","",""
+245,"FRKalguuranTombAct4Entered",1,16,"","","","","","","","","","",1,96,"","","",""
+246,"FRTier5Map",1,17,"","","","","","","","","","",1,97,"","","",""
+247,"FRTier10Map",1,18,"","","","","","","","","","",1,98,"","","",""
+248,"FRTier15Map",1,19,"","","","","","","","","","",1,99,"","","",""
+249,"FREndgamePinnacleBoss",1,20,"","","","","","","","","","",1,100,"","","",""
+250,"FRTenUniquesIdentified",4,21,"","","","","","","","","","",10,102,"","","",""
+251,"FRMillionGold",20,25,"","","","","","","","","","",1000000,103,"","","",""
+252,"FRFiftyRareChests",6,45,"","","","","","","","","","",50,104,"","","",""
+253,"FRHundredDifferentBosses_Crowbell",1,51,"","","","","","","","","","",1,101,"","","",""
+254,"FRHundredDifferentBosses_MudBurrower",1,52,"","","","","","","","","","",1,101,"","","",""
+255,"FRHundredDifferentBosses_SwollenMiller",1,53,"","","","","","","","","","",1,101,"","","",""
+256,"FRHundredDifferentBosses_BitterGuy",1,54,"","","","","","","","","","",1,101,"","","",""
+257,"FRHundredDifferentBosses_UrchinHag",1,55,"","","","","","","","","","",1,101,"","","",""
+258,"FRHundredDifferentBosses_ChimeraWetlands",1,56,"","","","","","","","","","",1,101,"","","",""
+259,"FRHundredDifferentBosses_ChimeraUltimatum",1,57,"","","","","","","","","","",1,101,"","","",""
+260,"FRHundredDifferentBosses_MutantBird",1,58,"","","","","","","","","","",1,101,"","","",""
+261,"FRHundredDifferentBosses_MutantBirdDog",1,59,"","","","","","","","","","",1,101,"","","",""
+262,"FRHundredDifferentBosses_ForsakenSon",1,60,"","","","","","","","","","",1,101,"","","",""
+263,"FRHundredDifferentBosses_Titan",1,61,"","","","","","","","","","",1,101,"","","",""
+264,"FRHundredDifferentBosses_Balbala",1,62,"","","","","","","","","","",1,101,"","","",""
+265,"FRHundredDifferentBosses_SaltGolem",1,63,"","","","","","","","","","",1,101,"","","",""
+266,"FRHundredDifferentBosses_Rathbreaker",1,64,"","","","","","","","","","",1,101,"","","",""
+267,"FRHundredDifferentBosses_SerpentClanCaster",1,65,"","","","","","","","","","",1,101,"","","",""
+268,"FRHundredDifferentBosses_BoneCultist_Necromancer",1,66,"","","","","","","","","","",1,101,"","","",""
+269,"FRHundredDifferentBosses_Mastodon",1,67,"","","","","","","","","","",1,101,"","","",""
+270,"FRHundredDifferentBosses_GiantSkeletonSnake",1,68,"","","","","","","","","","",1,101,"","","",""
+271,"FRHundredDifferentBosses_RudjaDreadEngineer",1,69,"","","","","","","","","","",1,101,"","","",""
+272,"FRHundredDifferentBosses_SilentSpiresApparition",1,70,"","","","","","","","","","",1,101,"","","",""
+273,"FRHundredDifferentBosses_DredgeFiendShaman",1,71,"","","","","","","","","","",1,101,"","","",""
+274,"FRHundredDifferentBosses_Quadrilla",1,72,"","","","","","","","","","",1,101,"","","",""
+275,"FRHundredDifferentBosses_IcyQuadrilla",1,73,"","","","","","","","","","",1,101,"","","",""
+276,"FRHundredDifferentBosses_Blackjaw",1,74,"","","","","","","","","","",1,101,"","","",""
+277,"FRHundredDifferentBosses_BlackjawLightning",1,75,"","","","","","","","","","",1,101,"","","",""
+278,"FRHundredDifferentBosses_IgnagdukBogWitch",1,76,"","","","","","","","","","",1,101,"","","",""
+279,"FRHundredDifferentBosses_ViperNapuatzi",1,77,"","","","","","","","","","",1,101,"","","",""
+280,"FRHundredDifferentBosses_ViperNapuatziAzmeri",1,78,"","","","","","","","","","",1,101,"","","",""
+281,"FRHundredDifferentBosses_VaalSunWorshipper",1,79,"","","","","","","","","","",1,101,"","","",""
+282,"FRHundredDifferentBosses_VaalBloodPriest",1,80,"","","","","","","","","","",1,101,"","","",""
+283,"FRHundredDifferentBosses_VaalBloodPriestess",1,81,"","","","","","","","","","",1,101,"","","",""
+284,"FRHundredDifferentBosses_QueenOfFilth",1,82,"","","","","","","","","","",1,101,"","","",""
+285,"FRHundredDifferentBosses_CaptainRoth",1,83,"","","","","","","","","","",1,101,"","","",""
+286,"FRHundredDifferentBosses_DoryaniMech",1,84,"","","","","","","","","","",1,101,"","","",""
+287,"FRHundredDifferentBosses_VaalForgemaster",1,85,"","","","","","","","","","",1,101,"","","",""
+288,"FRHundredDifferentBosses_Prisoner",1,86,"","","","","","","","","","",1,101,"","","",""
+289,"FRHundredDifferentBosses_GreatWhiteOne",1,87,"","","","","","","","","","",1,101,"","","",""
+290,"FRHundredDifferentBosses_ArenaBeast",1,88,"","","","","","","","","","",1,101,"","","",""
+291,"FRHundredDifferentBosses_GoblinGiant",1,89,"","","","","","","","","","",1,101,"","","",""
+292,"FRHundredDifferentBosses_Siren",1,90,"","","","","","","","","","",1,101,"","","",""
+293,"FRHundredDifferentBosses_Yama",1,91,"","","","","","","","","","",1,101,"","","",""
+294,"FRHundredDifferentBosses_KaruiCaptain",1,92,"","","","","","","","","","",1,101,"","","",""
+295,"FRHundredDifferentBosses_Baron",1,93,"","","","","","","","","","",1,101,"","","",""
+296,"FRHundredDifferentBosses_TwilightOrderGuard",1,94,"","","","","","","","","","",1,101,"","","",""
+297,"FRHundredDifferentBosses_PerennialKingHuman",1,95,"","","","","","","","","","",1,101,"","","",""
+298,"FRHundredDifferentBosses_PerennialKingAbomination",1,96,"","","","","","","","","","",1,101,"","","",""
+299,"FRHundredDifferentBosses_VaalStatue",1,97,"","","","","","","","","","",1,101,"","","",""
+300,"FRHundredDifferentBosses_Husband",1,98,"","","","","","","","","","",1,101,"","","",""
+301,"FRHundredDifferentBosses_Wife",1,99,"","","","","","","","","","",1,101,"","","",""
+302,"FRHundredDifferentBosses_PrimordialBlightedCore",1,100,"","","","","","","","","","",1,101,"","","",""
+303,"FRHundredDifferentBosses_PrimordialBlightBoss",1,101,"","","","","","","","","","",1,101,"","","",""
+304,"FRHundredDifferentBosses_RatKing",1,102,"","","","","","","","","","",1,101,"","","",""
+305,"FRHundredDifferentBosses_Cyclops",1,103,"","","","","","","","","","",1,101,"","","",""
+306,"FRHundredDifferentBosses_HarbourGuard",1,104,"","","","","","","","","","",1,101,"","","",""
+307,"FRHundredDifferentBosses_FallenGod",1,105,"","","","","","","","","","",1,101,"","","",""
+308,"FRHundredDifferentBosses_FallenGodSanctified",1,106,"","","","","","","","","","",1,101,"","","",""
+309,"FRHundredDifferentBosses_FountainStatue",1,107,"","","","","","","","","","",1,101,"","","",""
+310,"FRHundredDifferentBosses_TwilightOrderHighPriest",1,108,"","","","","","","","","","",1,101,"","","",""
+311,"FRHundredDifferentBosses_EssiePaulius",1,109,"","","","","","","","","","",1,101,"","","",""
+312,"FRHundredDifferentBosses_Midwife",1,110,"","","","","","","","","","",1,101,"","","",""
+313,"FRHundredDifferentBosses_Baby",1,111,"","","","","","","","","","",1,101,"","","",""
+314,"FRHundredDifferentBosses_DwarvenPipe",1,112,"","","","","","","","","","",1,101,"","","",""
+315,"FRHundredDifferentBosses_ManorGargoyle",1,113,"","","","","","","","","","",1,101,"","","",""
+316,"FRHundredDifferentBosses_FungusBehemoth",1,114,"","","","","","","","","","",1,101,"","","",""
+317,"FRHundredDifferentBosses_CarnivorousPlantEaterOldForest",1,115,"","","","","","","","","","",1,101,"","","",""
+318,"FRHundredDifferentBosses_VoodooKing",1,116,"","","","","","","","","","",1,101,"","","",""
+319,"FRHundredDifferentBosses_ChaosGodOwl",1,117,"","","","","","","","","","",1,101,"","","",""
+320,"FRHundredDifferentBosses_IcyOwl",1,118,"","","","","","","","","","",1,101,"","","",""
+321,"FRHundredDifferentBosses_TwilightOrderOverlord",1,119,"","","","","","","","","","",1,101,"","","",""
+322,"FRHundredDifferentBosses_SentinelMace",1,120,"","","","","","","","","","",1,101,"","","",""
+323,"FRHundredDifferentBosses_SentinelUnarmed",1,121,"","","","","","","","","","",1,101,"","","",""
+324,"FRHundredDifferentBosses_TheTrialmaster",1,122,"","","","","","","","","","",1,101,"","","",""
+325,"FRHundredDifferentBosses_Shakari",1,123,"","","","","","","","","","",1,101,"","","",""
+326,"FRHundredDifferentBosses_DeliriumDemonPhysical",1,124,"","","","","","","","","","",1,101,"","","",""
+327,"FRHundredDifferentBosses_DeliriumDemonFinal",1,125,"","","","","","","","","","",1,101,"","","",""
+328,"FRHundredDifferentBosses_BreachVruun",1,126,"","","","","","","","","","",1,101,"","","",""
+329,"FRHundredDifferentBosses_BreachXesht",1,127,"","","","","","","","","","",1,101,"","","",""
+330,"FRHundredDifferentBosses_DemonClaw",1,128,"","","","","","","","","","",1,101,"","","",""
+331,"FRHundredDifferentBosses_ArbiterofDivinity",1,129,"","","","","","","","","","",1,101,"","","",""
+332,"FRHundredDifferentBosses_HellscapeDemon",1,130,"","","","","","","","","","",1,101,"","","",""
+333,"FRHundredDifferentBosses_HellscapeFlesh",1,131,"","","","","","","","","","",1,101,"","","",""
+334,"FRHundredDifferentBosses_HellscapePale",1,132,"","","","","","","","","","",1,101,"","","",""
+335,"FRHundredDifferentBosses_BreachTul",1,133,"","","","","","","","","","",1,101,"","","",""
+336,"FRHundredDifferentBosses_BreachEsh",1,134,"","","","","","","","","","",1,101,"","","",""
+337,"FRHundredDifferentBosses_BloodKnight",1,135,"","","","","","","","","","",1,101,"","","",""
+338,"FRHundredDifferentBosses_VampireQueen",1,136,"","","","","","","","","","",1,101,"","","",""
+339,"FRHundredDifferentBosses_EzomyteReaper",1,137,"","","","","","","","","","",1,101,"","","",""
+340,"FRHundredDifferentBosses_FrozenOne",1,138,"","","","","","","","","","",1,101,"","","",""
+341,"FRHundredDifferentBosses_FireBeast",1,139,"","","","","","","","","","",1,101,"","","",""
+342,"FRHundredDifferentBosses_FaridunOlroth",1,140,"","","","","","","","","","",1,101,"","","",""
+343,"FRHundredDifferentBosses_CaptainSandstorm",1,141,"","","","","","","","","","",1,101,"","","",""
+344,"FRHundredDifferentBosses_AbyssKulemak",1,142,"","","","","","","","","","",1,101,"","","",""
+345,"FRHundredDifferentBosses_AbyssMonolithicSlug",1,143,"","","","","","","","","","",1,101,"","","",""
+346,"FRHundredDifferentBosses_AbyssDoom",1,144,"","","","","","","","","","",1,101,"","","",""
+347,"FRHundredDifferentBosses_AbyssConsume",1,145,"","","","","","","","","","",1,101,"","","",""
+348,"FRHundredDifferentBosses_GemlingPet",1,146,"","","","","","","","","","",1,101,"","","",""
+349,"FRHundredDifferentBosses_ExpeditionCyclopsSpider",1,147,"","","","","","","","","","",1,101,"","","",""
+350,"FRHundredDifferentBosses_Lumerius",1,148,"","","","","","","","","","",1,101,"","","",""
+351,"FRHundredDifferentBosses_RitualWendigo",1,149,"","","","","","","","","","",1,101,"","","",""
+352,"FRHundredDifferentBosses_DeliriumTangmazu",1,150,"","","","","","","","","","",1,101,"","","",""
+353,"FRHundredDifferentBosses_IncursionForgemaster",1,151,"","","","","","","","","","",1,101,"","","",""
+354,"FRHundredDifferentBosses_IncursionMechaQueenOfFilth",1,152,"","","","","","","","","","",1,101,"","","",""
+355,"FRHundredDifferentBosses_IncursionDoctor",1,153,"","","","","","","","","","",1,101,"","","",""
+356,"FRHundredDifferentBosses_IncursionDoryaniMechMini",1,154,"","","","","","","","","","",1,101,"","","",""
+357,"FRHundredDifferentBosses_IncursionViperLegionnaireSpymaster",1,155,"","","","","","","","","","",1,101,"","","",""
+358,"FRHundredDifferentBosses_IncursionDoryani",1,156,"","","","","","","","","","",1,101,"","","",""
+359,"FRHundredDifferentBosses_IncursionAtziri",1,157,"","","","","","","","","","",1,101,"","","",""
+360,"FRHundredDifferentBosses_IncursionTheArchitect",1,158,"","","","","","","","","","",1,101,"","","",""
+361,"FRHundredDifferentBosses_IncursionSoulCoreQuadrilla",1,159,"","","","","","","","","","",1,101,"","","",""
+362,"FRHundredDifferentBosses_IncursionSoulcoreFusedSkeleton",1,160,"","","","","","","","","","",1,101,"","","",""
+363,"FRHundredDifferentBosses_IncursionVaalSentinel",1,161,"","","","","","","","","","",1,101,"","","",""
+364,"FRHundredDifferentBosses_IncursionVaalColossus",1,162,"","","","","","","","","","",1,101,"","","",""
+365,"FRHundredDifferentBosses_IncursionVaalSunPriest",1,163,"","","","","","","","","","",1,101,"","","",""
+366,"FRHundredDifferentBosses_IncursionChainedBeast",1,164,"","","","","","","","","","",1,101,"","","",""
+367,"FRHundredDifferentBosses_GeneticsScientistMale",1,165,"","","","","","","","","","",1,101,"","","",""
+368,"FRHundredDifferentBosses_GeneticsScientestFemale",1,166,"","","","","","","","","","",1,101,"","","",""
+369,"FRHundredDifferentBosses_PrecursorCentipedeReactorGuardian",1,167,"","","","","","","","","","",1,101,"","","",""
+370,"FRHundredDifferentBosses_PrecursorCorruptionProcessor",1,168,"","","","","","","","","","",1,101,"","","",""
+371,"FRHundredDifferentBosses_ExpeditionUhtred",1,169,"","","","","","","","","","",1,101,"","","",""
+372,"FRHundredDifferentBosses_ExpeditionVorana",1,170,"","","","","","","","","","",1,101,"","","",""
+373,"FRHundredDifferentBosses_ExpeditionOlroth",1,171,"","","","","","","","","","",1,101,"","","",""
+374,"FRHundredDifferentBosses_ExpeditionMedved",1,172,"","","","","","","","","","",1,101,"","","",""
+375,"FRHundredDifferentBosses_ExpeditionStarfallKnight",1,173,"","","","","","","","","","",1,101,"","","",""
+376,"FRHundredDifferentBosses_TheBeast",1,174,"","","","","","","","","","",1,101,"","","",""
+377,"FRHundredDifferentBosses_TwilightOrderTenderizer",1,175,"","","","","","","","","","",1,101,"","","",""
+378,"FRHundredDifferentBosses_DreamDoryani",1,176,"","","","","","","","","","",1,101,"","","",""
+379,"FRHundredDifferentBosses_DreamTavakai",1,177,"","","","","","","","","","",1,101,"","","",""
+380,"FRHundredDifferentBosses_DreamCountess",1,178,"","","","","","","","","","",1,101,"","","",""
+381,"FRHundredDifferentBosses_DreamAsala",1,179,"","","","","","","","","","",1,101,"","","",""
+382,"FRHundredDifferentBosses_RustKing",1,180,"","","","","","","","","","",1,101,"","","",""
+383,"FRHundredDifferentBosses_Executioner",1,181,"","","","","","","","","","",1,101,"","","",""
+384,"100Level90",1,0,"","","","","","","","","","",1,108,"","","",1
+385,"100ConqCampaign_1",1,1,"Ogham Prison in Act 1","Prison d'Ogham dans l'Acte 1","Akt 1","アクト1のオガムの牢獄","1장의 오검 감옥","Prisão de Ogham no Ato 1","Огамская тюрьма в 1 Акте","Prisión de Ogham en el Acto 1","เรือนจำอ็อกแฮมในบทที่ 1","奧格姆監獄（第一章）",1,105,"","","",1
+386,"100ConqCampaign_2",1,2,"Arid Reservoir in Act 2","Réservoir aride dans l'Acte 2","Akt 2","アクト2の干上がった貯水池","2장의 메마른 저수지","Reservatório Árido no Ato 2","Высохший резервуар во 2 Акте","Embalse árido en el Acto 2","อ่างเก็บน้ำเหือดแห้งในบทที่ 2","乾旱蓄水池（第二章）",1,105,"","","",1
+387,"100ConqCampaign_3",1,3,"Azak Village in Act 3","Village azak dans l'Acte 3","Akt 3","アクト3のアザクの村","3장의 아자크 마을","Aldeia Azak no Ato 3","Азакская деревня в 3 Акте","Pueblo azak en el Acto 3","หมู่บ้านอาซัคในบทที่ 3","阿札克村莊（第三章）",1,105,"","","",1
+388,"100ConqCampaign_4",1,4,"Raider Village in Act 4","Village des pillards dans l'Acte 4","Akt 4","アクト4の略奪者の村","4장의 레이더 마을","Vila dos Saqueadores no Ato 4","Деревня рейдеров в 4 Акте","Pueblo de los saqueadores en el Acto 4","หมู่บ้านกองโจรในบทที่ 4","劫掠者村莊（第四章）",1,105,"","","",1
+389,"100ConqCampaign_5",1,5,"Heretical Temple in Act 5","Temple hérétique dans l'Acte 5","Akt 5","アクト5の異端の寺院","5장의 이단의 사원","Templo Herético no Ato 5","Храм ереси в 5 Акте","Templo herético en el Acto 5","วิหารนอกรีตในบทที่ 5","異端神廟（第五章）",1,105,"","","",1
+390,"100OptionalQuests_01",1,6,"Beira of the Rotten Pack in Clearfell","Beira de la Meute pourrie dans la Clairière","Beira des Verrotteten Rudels in Lichtfall","クリアフェルの腐りし群れのベイラ","클리어펠에 있는 썩은 무리의 베이라","Beira da Matilha Podre em Clearfell","Бейра из Гнилой стаи в Клирфелле","Beira, de la manada putrefacta en Sierraclara","เบย์ร่าแห่งฝูงหมาป่าสามานย์ ในเคลียร์เฟล","腐敗獸群．貝伊拉（皆伐）",1,106,"","","",1
+391,"100OptionalQuests_02",1,7,"The King in the Mists in Freythorn","Le Roi dans les Brumes dans Freyépine","Der König in den Nebeln im Freydorn","フレイソーンの霧の王","프레이쏜에 있는 연무 속의 왕","O Rei nas Brumas em Freythorn","Хозяин в Туманах во Фрейторне","El Rey de las nieblas en Villafrey","ราชันในม่านหมอก ในชายคาเฟรย์ธอร์น","迷霧之王（弗雷索恩）",1,106,"","","",1
+392,"100OptionalQuests_03",1,8,"Candlemass, the Living Rite in Ogham Manor","Moultecierge, le Rituel vivant dans le Manoir d'Ogham","Lichtmess, Lebendiger Ritus im Herrenhaus von Ogham","オガム邸宅の生ける儀式、キャンドルマス","오검 저택에 있는 살아있는 의례 양초덩어리","Candelário, o Ritual Vivo, na Mansão de Ogham","Сретение, оживший ритуал в Замке Огам","Cirio, el Ritual viviente en la Mansión de Ogham","แคนเดิลแมส พิธีกรรมเดินดิน ในคฤหาสน์อ็อกแฮม","存活儀式．燭光（奧格姆宅第）",1,106,"","","",1
+393,"100OptionalQuests_04",1,9,"Medallion in Valley of the Titans","Médaillon dans la Vallée des Titans","Medaillon im Tal der Titanen","タイタンの谷のメダリオン","거신의 계곡에 있는 메달리온","Medalhão no Vale dos Titãs","Медальон в Долине Титанов","El Medallón en el Valle de los titanes","รูปสลักพันธไมตรี ในหุบเขาแห่งไททัน","獎章（泰坦之谷）",1,106,"","","",1
+394,"100OptionalQuests_05",1,10,"Sisters of Garukhan in Spires of Deshar","Sœurs de Garukhan dans les Cimes de Deshar","Schwestern von Garukhan in den Spitzen von Deshar","デシャールの尖塔のガルカーンの姉妹","데샤르의 첨탑에 있는 가루칸의 자매들","Irmãs de Garukhan nas Torres de Deshar","Сёстры Гарухан в Шпилях Дешара","Las hermanas de Garukhan en las Torres de Deshar","พี่น้องการูคาน ในยอดแหลมแห่งเดชาร์","卡洛翰的姐妹（戴斯哈尖塔）",1,106,"","","",1
+395,"100OptionalQuests_06",1,11,"Ignagduk, the Bog Witch in Azak Bog","Ignagduk, la Sorcière de la Tourbière dans le Marais des Azaks","Ignagduk, die Moorhexe im Azak-Moor","アザク湿原の沼地の魔女、イグナグドゥク","아자크 습지대에 있는 습지대 마녀 이그나그두크","Ignagduk, a Bruxa do Pântano, no Charco Azak","Игнагдук, Ведьма из трясин на Болоте Азак","Ignagduk, la Bruja del pantano en el Pantano de los azak","อิ๊กนักดุ๊ก แม่มดพรุ ในพรุอาซัค","沼澤女巫．尹娜杜克（阿札克泥沼）",1,106,"","","",1
+396,"100OptionalQuests_07",1,12,"Venom Draught in Venom Crypts","Antivenin dans les Cryptes du Venin","Giftgemisch in den Giftgrüften","毒の地下聖堂の毒の霊薬","독액 지하실에 있는 독액 영약","Tônico Venenoso nas Criptas Venenosas","Вытяжка из яда в Ядовитых криптах","El Elixir de veneno en las Criptas venenosas","ยาอสรพิษ ในสุสานอสรพิษ","劇毒藥水（劇毒墓穴）",1,106,"","","",1
+397,"100OptionalQuests_08",1,13,"Blackjaw, the Remnant in Jiquani's Machinarium","Mâchenoire, le Vestige dans le Machinarium de Jiquani","Schwarzkiefer, das Überbleibsel in Jiquanis Machinarium","ジクアニのマシナリウムの亡霊、黒き顎","지콰니의 기계실에 있는 잔류하는 검은턱","Bocarra Negra, o Remanescente, no Maquinário de Jiquani","Чёрнозев, реликт в Машинариуме Джиквани","Quijada negra, el Remanente en el Taller de máquinas de Jiquani","แบล็คจอว์ ผู้เหลือรอด ในสถานจักรกลฮิคัวนี","遺忘的黑顎（吉卡尼的機械迷城）",1,106,"","","",1
+398,"100OptionalQuests_09",1,14,"Great White One in Whakapanu Island","Le Grand Blanc dans l'Île de Whakapanu","Großer Weißer Hai auf der Insel Whakapanu","ワーカパヌ島のホホジロザメ","와카파누 섬에 있는 거대한 백색 괴수","O Grande Branco na Ilha Whakapanu","Великая белая туша на Острове Вакапану","El gran blanco de la Isla Whakapanu","มหาฉลามขาว ในเกาะฟาคาปานู","大白鯊（瓦卡帕努島）",1,106,"","","",1
+399,"100OptionalQuests_10",1,15,"Goddess of Justice in Abandoned Prison","La Déesse de la Justice dans la Prison abandonnée","Göttin der Gerechtigkeit im Aufgegebenen Gefängnis","放棄された監獄の正義の女神","버려진 감옥에 있는 정의의 여신","Deusa da Justiça na Prisão Abandonada","Богиня правосудия в Заброшенной тюрьме","La Diosa de la justicia en la Prisión abandonada","เทพีแห่งความยุติธรรม ในเรือนจำร้าง","正義女神（廢棄監獄）",1,106,"","","",1
+400,"100OptionalQuests_11",1,16,"Navali's Rest in Eye of Hinekora","Le Repos de Navali dans l'Œil d'Hinekora","Navalis Rast im Auge von Hinekora","ヒネコラの目のナヴァリの安息地","히네코라의 눈에 있는 나발리의 휴식처","Refúgio de Navali no Olho de Hinekora","Могила Навали в Глазу Хинекоры","El Descanso de Navali en el Ojo de Hinekora","ที่พักของนาวาลี ในดวงตาแห่งฮิเนโครา","娜瓦莉憩地（悉妮蔻拉之眼）",1,106,"","","",1
+401,"100OptionalQuests_12",1,17,"Ancestral Tattoos in Halls of the Dead","Tatouages ancestraux dans les Couloirs des Morts","Ahnentätowierungen in den Hallen der Toten","死者の殿堂の先祖のタトゥー","죽음의 전당에 있는 선조 문신","Tatuagens Ancestrais no Salão dos Mortos","Татуировки предков в Залах мёртвых","Los Tatuajes ancestrales en los Salones de los muertos","ลายสักบรรพชน ในโถงแห่งผู้วายชนม์","先祖刺青（亡者之殿）",1,106,"","","",1
+402,"100OptionalQuests_13",1,18,"Waterwheel in the Cisterns","Roue hydraulique dans les Citernes","Wasserrad in den Zisternen","貯水槽の水車","수로에 있는 물레방아","Roda d'Água nas Cisternas","Водяное колесо в Водохранилищах","El Molino de agua en las Cisternas","ระหัดยักษ์ ในอุโมงค์ทางน้ำ","水車（蓄水池）",1,106,"","","",1
+403,"100OptionalQuests_14",1,19,"Source of the Blight in Blighted Crypt","Source de l'Infestation dans la Crypte infestée","Quelle des Befalls in der Pilzbefallenen Krypta","ブライトに侵された地下墓所のブライトの源","역병 걸린 지하실에 있는 역병의 근원","Fonte da Infestação na Cripta Infestada","Источник Скверны в Заражённой крипте","El Origen de la plaga en la Cripta infestada","แหล่งกำเนิดไบล์ท ในสุสานไบล์ท","凋落根源（凋落陵墓）",1,106,"","","",1
+404,"100CoreLeagues_1",3,20,"Complete Maps within a Rite of the Nameless","Terminez des Cartes au sein d'un Rite des Innommés","Schließt Karten innerhalb eines Ritus des Namenlosen ab","名もなき者の儀式内のマップを完了しろ","이름 없는 자의 의례에서 지도 완료하기","Complete mapas em um Rito dos Inominados","Завершите карты в Ритуале Безымянных","Completa mapas dentro de un Rito de los sin nombre","ผ่านแผนที่ภายในพิธีไร้นาม","在無名之儀中完成地圖",5,111,"","","",1
+405,"100CoreLeagues_2",1,23,"Complete a Simulacrum","Terminez un Simulacre","Schließt ein Simulakrum ab","シミュラクラムを完了しろ","복제된 영토 완료하기","Complete um Simulacrum","Завершите Симулякр","Completa un Simulacro","ผ่านเมืองจำแลง","完成幻像異界",1,111,"","","",1
+406,"100CoreLeagues_3",1,24,"Complete a Hive Fortress","Terminez une Forteresse de Ruche","Schließt eine Schwarmfestung ab","ハイヴフォトレスを完了しろ","벌레집 요새 완료하기","Complete um Fortaleza da Colmeia","Завершите крепость улья","Completa una Fortaleza de la colmena","ผ่านปราการรวงรัง","完成巢裔要塞",1,111,"","","",1
+407,"100CoreLeagues_4",1,25,"Defeat an Abyssal Depths Boss","Terrassez un Boss de Profondeurs abyssales","Bezwingt einen Boss in abgründigen Tiefen","アビスの深淵のボスを倒せ","심연 지하 보스 물리치기","Derrote um chefe das Profundezas Abissais","Победите босса Глубин Бездны","Derrota a un jefe de las profundidades abisales","สยบบอสเบื้องลึกอะบิส","擊敗無盡深淵頭目",1,111,"","","",1
+408,"100CoreLeagues_5",1,26,"Complete a Grand Expedition","Terminez une Grande Expédition","Schließt eine Große Expeditionen ab","グランドエクスペディションを完了しろ","대탐험 완료하기","Complete uma Grande Expedição","Завершите большую экспедицию","Completa una expedición grande","ผ่านกองสำรวจยิ่งใหญ่","完成大型探險",1,111,"","","",1
+409,"100CoreLeagues_6",1,27,"Defeat Xipocado, Royal Architect in Atziri's Temple","Terrassez Xipocado, l'Architecte royal dans le Temple d'Atziri","Bezwingt Xipocado, Königlicher Architekt in Atziris Tempel","アッツィリの神殿でロイヤルアーキテクト、シポカドを倒せ","앗지리의 사원에서 왕실 건축가 지포카도 쓰러뜨리기","Derrote Xipocado, o Arquiteto Real, no Templo de Atziri","Победите Шипокадо, царского архитектора в Храме Атзири","Derrota a Xipocado, Arquitecto real en el Templo de Atziri","สยบจีโปคาโด สถาปนิกราชสำนัก ในวิหารอัถสิริ","在阿茲里的神廟中擊敗皇家建築師．賽匹卡托",1,111,"","","",1
+410,"100ConqBosses_1",1,28,"Sevira, Sovereign of Silas","Sévira, Souveraine de Silas","Sevira, Herrscherin von Silas","サイラスの君主、セヴィラ","실라스의 군주 세비라","Sevira, Soberana de Silas","Севира, суверен Сайласа","Sevira, Soberana de Silas","เซวิร่า ประมุขแห่งไซลัส","塞拉斯之主．瑟薇拉",1,112,"","","",1
+411,"100ConqBosses_2",1,29,"Eldra, Warlord of Rathmire","Eldra, Seigneur de guerre de Fangefort","Eldra, Kriegsfürstin von Rathmire","ラスマイアの将軍、エルドラ","라트마이어의 전쟁군주 엘드라","Eldra, Senhor da Guerra de Rathmire","Эльдра, владычица Ратмира","Eldra, Señora de la guerra de Rathmire","เอลดรา ขุนศึกแห่งแรธไมร์","拉斯米爾軍閥．艾爾德拉",1,112,"","","",1
+412,"100ConqBosses_3",1,30,"Rithva, Warlord of Lazarin","Rithva, Seigneur de guerre de Lazarin","Rithva, Kriegsfürst von Lazarin","ラザリンの将軍、リスヴァ","라자린의 전쟁군주 리트바","Rithva, Senhor da Guerra de Lazarin","Ритва, владычица Лазарина","Rithva, Señora de la guerra de Lazarin","ริธวา ขุนศึกแห่งลาซาริน","拉薩林軍閥．瑞瑟瓦",1,112,"","","",1
+413,"100ConqBosses_4",1,31,"Laukoto, Warlord of Morukoa","Laukoto, Seigneur de guerre de Morukoa","Laukoto, Kriegsfürst von Morukoa","モルコアの将軍、ラウコト","모루코아의 전쟁군주 라우코토","Laukoto, Senhor da Guerra de Morukoa","Лаукото, владыка Морокуа","Laukoto, Señor de la guerra de Moruoka","เลาโคโต ขุนศึกแห่งโมรูคัว","莫魯克亞軍閥．勞科托",1,112,"","","",1
+414,"100ConqCraft_1",1,32,"Crimson Copper","Cuivre cramoisi","Blutkupfer","クリムゾンコッパー","진홍 구리","Cobre Carmesim","Алая медь","Cobre carmesí","ทองแดงเลือดนก","腥紅銅錠",1,110,"","","",1
+415,"100ConqCraft_2",1,33,"Sanguine Iron","Fer sanguin","Blutüberzogenes Eisen","サングインアイアン","핏빛철","Ferro Sanguíneo","Багровое железо","Hierro sanguíneo","เหล็กสีเลือด","緋紅鐵錠",1,110,"","","",1
+416,"100ConqCraft_3",1,34,"Crimson Leather","Cuir cramoisi","Blutleder","深紅の皮","진홍 가죽","Couro Carmesim","Алая кожа","Cuero carmesí","หนังเลือดนก","腥紅皮革",1,110,"","","",1
+417,"100ConqCraft_4",1,35,"Incurable Hide","Peau incurable","Abgewetztes Leder","不治の皮","보존 불가능한 가죽","Couro Incurável","Неизлечимая шкура","Piel incurable","หนังที่ไม่อาจฟอก","無救皮革",1,110,"","","",1
+418,"100ConqCraft_5",1,36,"Crimson Silver","Argent cramoisi","Blutsilber","深紅の銀","진홍 은","Prata Carmesim","Алое серебро","Plata carmesí","เงินเลือดนก","腥紅銀錠",1,110,"","","",1
+419,"100ConqCraft_6",1,37,"Auric Gold","Or aurique","Aurisches Gold","光輝の金","금빛 골드","Ouro Áurico","Янтарное золото","Oro áurico","ทองออริค","燦燿金錠",1,110,"","","",1
+420,"100ConqCraft_7",1,38,"Raw Bloodstone","Pierre de sang brute","Roher Blutstein","血石の原石","미가공 혈석","Heliotrópio Bruto","Необработанный Камень крови","Piedra de sangre pura","ศิลาเลือดดิบ","粗劣血石",1,110,"","","",1
+421,"100ConqCraft_8",1,39,"Bloodvial of Eldra","Fiole de sang d'Eldra","Blutphiole von Eldra","エルドラの血の小瓶","엘드라의 피 약병","Frasco de Sangue de Eldra","Сосуд крови Эльдры","Vial de sangre de Eldra","ขวดเลือดเอลดรา","艾爾德拉的血瓶",1,110,"","","",1
+422,"100ConqCraft_9",1,40,"Bloodvial of Sevira","Fiole de sang de Sévira","Blutphiole von Sevira","セヴィラの血の小瓶","세비라의 피 약병","Frasco de Sangue de Sevira","Сосуд крови Севиры","Vial de sangre de Sevira","ขวดเลือดเซวิร่า","瑟薇拉的血瓶",1,110,"","","",1
+423,"100ConqCraft_10",1,41,"Crimson Iron","Fer cramoisi","Bluteisen","クリムゾンアイアン","진홍철","Ferro Carmesim","Алое железо","Hierro carmesí","เหล็กเลือดนก","腥紅鐵錠",1,110,"","","",1
+424,"100ConqCraft_11",1,42,"Sovereign Iron","Fer souverain","Reines Eisen","王の鉄","군왕철","Ferro Soberano","Царское железо","Hierro soberano","เหล็กประมุข","君王鐵錠",1,110,"","","",1
+425,"100ConqCraft_12",1,43,"Scarlet Hide","Peau écarlate","Blutiges Leder","緋色の皮","다홍색 가죽","Couro Escarlate","Червлёная шкура","Piel escarlata","หนังแดงสด","鮮紅皮革",1,110,"","","",1
+426,"100ConqCraft_13",1,44,"Undying Hide","Peau immortelle","Unverwüstliches Leder","不死の皮","죽지 않는 가죽","Couro Imortal","Бессмертная шкура","Piel imperecedera","หนังไร้มรณา","不死皮革",1,110,"","","",1
+427,"100ConqCraft_14",1,45,"Vermilion Gold","Or vermillon","Zinnobergold","朱色の金","주홍빛 골드","Ouro Cinábrio","Киноварное золото","Oro bermellón","ทองแดงชาด","朱紅金錠",1,110,"","","",1
+428,"100ConqCraft_15",1,46,"Eternal Gold","Or éternel","Ewiges Gold","永遠の金","영원의 골드","Ouro Eterno","Вечное золото","Oro eterno","ทองนิรันดร์","永恆金錠",1,110,"","","",1
+429,"100ConqCraft_16",1,47,"Bloodvial of Komaki","Fiole de sang de Komaki","Blutphiole von Komaki","コマキの血の小瓶","코마키의 피 약병","Frasco de Sangue de Komaki","Сосуд крови Комаки","Vial de sangre de Komaki","ขวดเลือดโคมากิ","科馬凱的血瓶",1,110,"","","",1
+430,"100ConqCraft_17",1,48,"Bloodvial of Rithva","Fiole de sang de Rithva","Blutphiole von Rithva","リスヴァの血の小瓶","리트바의 피 약병","Frasco de Sangue de Rithva","Сосуд крови Ритвы","Vial de sangre de Rithva","ขวดเลือดริธวา","瑞瑟瓦的血瓶",1,110,"","","",1
+431,"100FullyAscend_1",1,49,"First Trial","Première Épreuve","Erste Prüfung","最初の試練","첫 번째 시험","Primeira Provação","Первое испытание","Primera prueba","บททดสอบแรก","第一試煉",1,107,"","","",1
+432,"100FullyAscend_2",1,50,"Third Trial","Deuxième Épreuve","Zweite Prüfung","第三の試練","세 번째 시험","Terceira Provação","Третье испытание","Tercera prueba","บททดสอบที่สาม","第三試煉",1,107,"","","",1
+433,"100FullyAscend_3",1,51,"Second Trial","Troisième Épreuve","Dritte Prüfung","第二の試練","두 번째 시험","Segunda Provação","Второе испытание","Segunda prueba","บททดสอบที่สอง","第二試煉",1,107,"","","",1
+434,"100FullyAscend_4",1,52,"Final Trial","Dernière Épreuve","Finale Prüfung","最後の試練","마지막 시험","Provação Final","Последнее испытание","Prueba final","บททดสอบสุดท้าย","最終試煉",1,107,"","","",1
+435,"100ConqCompleteCastle_1",5,53,"Karui","Karui","Karui","カルイ","카루이","Karui","Каруи","Karui","คารุย","卡魯",23,109,"","","",1
+436,"100ConqCompleteCastle_2",5,58,"Ezomyte","Ézomyte","Ezomyten","エゾマイト","에조미어","Ezomyta","Эзомиты","Ezomita","เอโซไมต์","艾茲麥",23,109,"","","",1
+437,"100ConqCompleteCastle_3",5,63,"Sekhema","Sekhema","Sekhema","セケマ","세케마","Sekhema","Сехема","Sekhema","เซ็คเคมา","絲克瑪",23,109,"","","",1

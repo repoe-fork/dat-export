@@ -2,4 +2,5 @@
 type StatDescriptionFunctions {
   Id: string @unique
   TranslationId: string @unique
+  _: bool
 }

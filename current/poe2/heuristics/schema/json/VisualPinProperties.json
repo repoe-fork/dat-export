@@ -167,15 +167,24 @@
     "size": 4
   },
   {
-    "name": "",
+    "type": {
+      "array": false,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
     "offset": 82,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
+    "size": 4,
+    "unique": false
+  },
+  {
     "type": {
       "array": false,
       "boolean": true
     },
-    "size": 1
+    "offset": 86,
+    "size": 1,
+    "unique": false
   }
 ]

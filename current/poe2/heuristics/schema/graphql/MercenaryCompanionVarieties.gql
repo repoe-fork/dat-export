@@ -1,0 +1,5 @@
+type MercenaryCompanionVarieties {
+  Id: string @unique
+  MonsterVariety: MonsterVarieties
+  _: i32
+}

@@ -46,8 +46,9 @@
 44,"InterludeCasterVendor",27,46
 45,"A4TwilightCasterVendor",28,47
 46,"A4KaruiWeaponVendor",29,48
-47,"A5GladiatorVendor",-1,49
-48,"P3UniqueVendor",-1,50
-49,"ChayulaFarmerHub",-1,51
+47,"P3UniqueVendor",-1,49
+48,"SellOnly",-1,51
+49,"ChayulaFarmerHub",-1,50
 50,"FarrowRuneGamble",-1,52
 51,"KaimanaJewellery",30,53
+52,"G6_2UniqueVendor",-1,54

@@ -17,4 +17,10 @@ type Acts {
   _: rid
   _: bool
   WorldAreaTown: WorldAreas
+  _: string @localized
+  _: string
+  _: i32
+  _: bool
+  _: u32
+  _: bool
 }

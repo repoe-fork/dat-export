@@ -22,4 +22,6 @@ type MinionType {
   _: rid
   _: bool
   Invulnerable: bool
+  _: Stats
+  _: Stats
 }

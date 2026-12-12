@@ -117,7 +117,7 @@ missing file GoldPriceMultiFromTag.datc64
 missing file Grandmasters.datc64
 missing file HardModeExtraContentChances.datc64
 missing file HardModeExtraContentChancesPerMapTier.datc64
-missing file HudManaVisuals.datc64
+missing file HideoutWaypointDoodads.datc64
 missing file IncursionArchitect.datc64
 missing file IncursionBrackets.datc64
 missing file IncursionChestRewards.datc64
@@ -186,7 +186,6 @@ missing file MercenaryWieldableTypes.datc64
 missing file MicroMigrationData.datc64
 missing file MicrotransactionChargeVariations.datc64
 missing file MicrotransactionRandomDisguises.datc64
-missing file MicrotransactionTiers.datc64
 missing file MinionDoublingStatTypes.datc64
 missing file ModSlotType.datc64
 missing file MonsterStatueOverrides.datc64
@@ -212,6 +211,7 @@ missing file PackModChancesToApply.datc64
 missing file PackSizes.datc64
 missing file Pacts.datc64
 missing file PassiveSkillFilterCatagories.datc64
+missing file PassiveSkillFilterOptions.datc64
 missing file PassiveSkillMasteryArt.datc64
 missing file PassiveSkillTattooTargetSets.datc64
 missing file PassiveSkillTattoos.datc64
@@ -220,6 +220,7 @@ missing file PassiveSkillTreeGroupBackgroundArt.datc64
 missing file PassiveSkillTreeNodeSounds.datc64
 missing file PassiveSkillTreeUIArtAscendancy.datc64
 missing file RareMonsterLifeScalingPerLevel.datc64
+missing file ReminderText.datc64
 missing file RogueExileGiants.datc64
 missing file RunicCircles.datc64
 missing file SafehouseCraftingSpreeCurrencies.datc64

@@ -12,7 +12,7 @@
     "size": 8
   },
   {
-    "name": "BaseItemType",
+    "name": "CurrencyItem",
     "offset": 8,
     "unknownArray": false,
     "unique": false,
@@ -21,7 +21,7 @@
       "array": false,
       "key": {
         "foreign": true,
-        "table": "BaseItemTypes"
+        "table": "CurrencyItems"
       }
     },
     "size": 16

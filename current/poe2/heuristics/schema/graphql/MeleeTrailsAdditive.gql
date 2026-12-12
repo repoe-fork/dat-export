@@ -1,0 +1,6 @@
+type MeleeTrailsAdditive {
+  Id: string @unique
+  Stat: Stats
+  MiscAnimated: MiscAnimated
+  _: i32
+}

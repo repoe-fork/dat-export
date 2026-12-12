@@ -1,0 +1,4 @@
+type AffinityStats {
+  _: rid
+  _: rid
+}

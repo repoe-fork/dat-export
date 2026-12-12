@@ -30,7 +30,7 @@
     "size": 4
   },
   {
-    "name": "TankModValues",
+    "name": "DropLevel",
     "offset": 20,
     "unknownArray": false,
     "unique": false,

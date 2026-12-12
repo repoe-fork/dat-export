@@ -1,0 +1,10 @@
+type EndgameQuickActionButtonsRequiredQuestFlags {
+  Button: EndgameQuickActionButtons
+  _: i32
+  QuestFlag: QuestFlags
+  _: i32
+  QuestItem: BaseItemTypes
+  ErrorDescription: ClientStrings2
+  _: bool
+  KeywordPopup: KeywordPopups
+}

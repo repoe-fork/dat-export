@@ -24,4 +24,6 @@ type GroundEffects {
   _: bool
   _: bool
   Animation: MiscAnimated
+  _: bool
+  _: bool
 }

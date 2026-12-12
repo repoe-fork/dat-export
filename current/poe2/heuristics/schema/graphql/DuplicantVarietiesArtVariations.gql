@@ -1,0 +1,7 @@
+type DuplicantVarietiesArtVariations {
+  DuplicantType: DuplicantType
+  _: i32
+  DuplicantVarieties: [DuplicantVarieties]
+  _: i32
+  Stat: Stats
+}

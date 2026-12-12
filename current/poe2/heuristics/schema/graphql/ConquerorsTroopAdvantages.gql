@@ -1,0 +1,5 @@
+type ConquerorsTroopAdvantages {
+  _: rid
+  _: rid
+  _: bool
+}

@@ -1,7 +1,11 @@
 # Added 4.1
 type DivinationCardArt @tags(list: ["item:def"]) {
   BaseItemTypesKey: BaseItemTypes
-  VirtualFile: string
   Influences: [InfluenceTypes]
-  _: rid
+  _: MiscAnimated
+  _: string
+  _: string
+  _: string
+  _: string
+  _: string
 }

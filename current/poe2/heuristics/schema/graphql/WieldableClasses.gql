@@ -28,4 +28,5 @@ type WieldableClasses {
   ElementalDamage: Stats
   Tag: Tags
   _: i32
+  _: i32
 }

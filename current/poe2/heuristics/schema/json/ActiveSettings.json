@@ -90,7 +90,7 @@
     "name": "Logo",
     "offset": 52,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,

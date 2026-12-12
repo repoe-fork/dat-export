@@ -1,0 +1,20 @@
+type Affinities {
+  AffinityTier: AffinityTiers
+  _: i32
+  Id: string @unique
+  _: rid
+  Stat1: Stats
+  Stat2: Stats
+  Stat3: Stats
+  Stat4: Stats
+  Stat5: Stats
+  Stat6: Stats
+  Stat7: Stats
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+}

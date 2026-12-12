@@ -1,0 +1,8 @@
+"rownum","Id","Name","Name (French)","Name (German)","Name (Japanese)","Name (Korean)","Name (Portuguese)","Name (Russian)","Name (Spanish)","Name (Thai)","Name (Traditional Chinese)","string_16"
+0,"Ranged","Ranged","Distance","Fernkampf","遠距離","원거리","Longa Distância","Дальний бой","A distancia","ระยะไกล","遠程","Art/2DArt/UIImages/InGame/Conquerors/IconTagRanged"
+1,"Melee","Melee","Mêlée","Nahkampf","近距離","근접","Corpo a Corpo","Ближний бой","Cuerpo a cuerpo","ประชิด","近戰","Art/2DArt/UIImages/InGame/Conquerors/IconTagMelee"
+2,"Beast","[ConquerorsBeast|Beast]","[ConquerorsBeast|Bête]","[ConquerorsBeast|Bestie]","[ConquerorsBeast|獣]","[ConquerorsBeast|야수]","[ConquerorsBeast|Fera]","[ConquerorsBeast|Зверь]","[ConquerorsBeast|Bestia]","[ConquerorsBeast|สัตว์ร้าย]","[ConquerorsBeast|野獸]","Art/2DArt/UIImages/InGame/Conquerors/IconTagBeast"
+3,"Undead","Undead","Mort-vivant","Untot","アンデッド","언데드","Morto-vivo","Нежить","No muerto","อันเดด","不死","Art/2DArt/UIImages/InGame/Conquerors/IconTagUndead"
+4,"Human","Human","Humain","Mensch","人間","인간","Humano","Человек","Humano","มนุษย์","人類","Art/2DArt/UIImages/InGame/Conquerors/IconTagHuman"
+5,"Lightweight","Lightweight","Léger","Leichtgewicht","軽装兵","경량","Unidade Leve","Легковесный","Ligero","น้ำหนักเบา","輕型部隊","Art/2DArt/UIImages/InGame/Conquerors/IconTagLightweight"
+6,"Gargantuan","Gargantuan","Gargantuesque","Riese","ガルガンチュア","가르강튀아","Colosso","Громадина","Gigante","มหึมา","巨型部隊","Art/2DArt/UIImages/InGame/Conquerors/IconTagGargantuan"

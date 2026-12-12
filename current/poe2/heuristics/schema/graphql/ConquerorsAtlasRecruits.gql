@@ -1,0 +1,10 @@
+type ConquerorsAtlasRecruits {
+  _: string
+  Name: string @localized
+  Description: string @localized
+  ConquerorsTroopType: ConquerorsTroopTypes
+  _: i32
+  _: [i32]
+  _: i32
+  _: bool
+}

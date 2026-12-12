@@ -1,0 +1,9 @@
+"rownum","Id","i32_8","[rid]_12"
+0,"shrapnel_trap",0,[0]
+1,"freezing_trap",0,[1]
+2,"fire_trap",0,[2]
+3,"concussive_trap",0,[3]
+4,"poison_trap",0,[4]
+5,"electrocution_trap",0,[5]
+6,"null_trap",0,[6]
+7,"cluster_trap",0,[7]

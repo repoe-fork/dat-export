@@ -1,0 +1,7 @@
+"rownum","Id","i32_8","string_12","bool_20"
+0,"PassiveTree",2,"CharacterPassiveTree",1
+1,"UncutSupport",3,"CraftSupportGem",1
+2,"UncutActive",3,"CraftActiveGem",1
+3,"UncutReservation",3,"CraftReservationGem",1
+4,"NPCVendor",1,"NPCVendor",1
+5,"Stash",1,"Stash",1

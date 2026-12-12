@@ -5,7 +5,7 @@
 3,"ShopClose","","",8,"",3,""
 4,"ShopCloseNoPurchase","","",8,"",4,""
 5,"BuyRareWeapon",2,"",0,"",0,""
-6,"SellHeadhunter","","",8,"",1,303
+6,"SellHeadhunter","","",8,"",1,306
 7,"WeaponBuy","","",0,"",0,""
 8,"ArmourBuy","","",5,"",0,""
 9,"BuyNormalGeneric",0,"",8,"",0,""
@@ -46,3 +46,8 @@
 44,"AsyncBuyItem","","",8,"",9,""
 45,"CEPlaceOrder","","",8,"",13,""
 46,"CERecieveOrder","","",8,"",14,""
+47,"BuySwordOneHanded","",9,8,"",0,""
+48,"BuySwordTwoHanded","",15,8,"",0,""
+49,"SellSwordOneHanded","",9,8,"",1,""
+50,"SellSwordTwoHanded","",15,8,"",1,""
+51,"SellSwordTwoHandedSecret","","",8,"",1,647

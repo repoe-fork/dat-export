@@ -126,13 +126,28 @@
     "size": 4
   },
   {
+    "name": "",
+    "offset": 104,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 16
+  },
+  {
     "type": {
       "array": true,
       "key": {
         "foreign": true
       }
     },
-    "offset": 104,
+    "offset": 120,
     "size": 16,
     "noData": true,
     "unknownArray": true,
@@ -140,21 +155,6 @@
   },
   {
     "name": "NPC2",
-    "offset": 120,
-    "unknownArray": false,
-    "unique": false,
-    "interval": false,
-    "type": {
-      "array": true,
-      "key": {
-        "foreign": true,
-        "table": "NPCs"
-      }
-    },
-    "size": 16
-  },
-  {
-    "name": "NPC3",
     "offset": 136,
     "unknownArray": false,
     "unique": false,
@@ -169,7 +169,7 @@
     "size": 16
   },
   {
-    "name": "QuestFlag1",
+    "name": "NPC3",
     "offset": 152,
     "unknownArray": false,
     "unique": false,
@@ -178,13 +178,13 @@
       "array": true,
       "key": {
         "foreign": true,
-        "table": "QuestFlags"
+        "table": "NPCs"
       }
     },
     "size": 16
   },
   {
-    "name": "QuestFlag2",
+    "name": "QuestFlag1",
     "offset": 168,
     "unknownArray": false,
     "unique": false,
@@ -199,7 +199,7 @@
     "size": 16
   },
   {
-    "name": "QuestFlag3",
+    "name": "QuestFlag2",
     "offset": 184,
     "unknownArray": false,
     "unique": false,
@@ -214,22 +214,22 @@
     "size": 16
   },
   {
-    "name": "QuestFlag4",
+    "name": "QuestFlag3",
     "offset": 200,
     "unknownArray": false,
     "unique": false,
     "interval": false,
     "type": {
       "array": true,
-      "integer": {
-        "unsigned": false,
-        "size": 4
+      "key": {
+        "foreign": true,
+        "table": "QuestFlags"
       }
     },
     "size": 16
   },
   {
-    "name": "QuestFlag5",
+    "name": "QuestFlag4",
     "offset": 216,
     "unknownArray": false,
     "unique": false,
@@ -244,8 +244,23 @@
     "size": 16
   },
   {
-    "name": "Video",
+    "name": "QuestFlag5",
     "offset": 232,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "integer": {
+        "unsigned": false,
+        "size": 4
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "Video",
+    "offset": 248,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -260,7 +275,7 @@
   },
   {
     "name": "Script",
-    "offset": 248,
+    "offset": 264,
     "unknownArray": false,
     "unique": false,
     "interval": false,
@@ -269,5 +284,34 @@
       "string": {}
     },
     "size": 8
+  },
+  {
+    "name": "",
+    "offset": 272,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true
+      }
+    },
+    "size": 16
+  },
+  {
+    "name": "",
+    "offset": 288,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true,
+        "table": "Ascendancy"
+      }
+    },
+    "size": 16
   }
 ]

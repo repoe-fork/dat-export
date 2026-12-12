@@ -1,0 +1,27 @@
+type ConquerorsMissions {
+  Id: string @unique
+  _: rid
+  Name: string @localized
+  Description: string @localized
+  _: bool
+  _: i32
+  _: i32
+  WorldArea: WorldAreas
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  _: i32
+  QuestFlag1: QuestFlags
+  QuestFlag2: QuestFlags
+  _: rid
+  Quest: Quest
+  ConquerorsTroopType: ConquerorsTroopTypes
+  ConquerorsTroopTypes1: [ConquerorsTroopTypes]
+  ConquerorsTroopTypes2: [ConquerorsTroopTypes]
+  _: [i32]
+  _: bool
+  NPCTextAudio: NPCTextAudio
+  _: i32
+}

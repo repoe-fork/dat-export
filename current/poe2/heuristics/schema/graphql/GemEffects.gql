@@ -13,7 +13,8 @@ type GemEffects {
   AdditionalGrantedEffects: [GrantedEffects]
   _: bool
   _: bool
-  _: [i32]
+  GrantedEffectDisplayOrder: [i32]
+  _: i32
   _: i32
   _: i32
 }

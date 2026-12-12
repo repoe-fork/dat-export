@@ -13,4 +13,5 @@ type Tutorial {
   _: bool
   _: i32
   _: bool
+  _: bool
 }

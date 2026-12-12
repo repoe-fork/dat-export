@@ -2,7 +2,7 @@
 type Essences {
   BaseItemType: BaseItemTypes @unique
   HASH32: u32
-  TankModValues: [i32]
+  DropLevel: [i32]
   MonsterTankMods: [Mods]
   _: [i32]
   MonsterMod: Mods

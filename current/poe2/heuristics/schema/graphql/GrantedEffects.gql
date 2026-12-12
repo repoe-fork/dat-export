@@ -5,6 +5,7 @@ type GrantedEffects {
   "This support gem only supports active skills with at least one of these types"
   AllowedActiveSkillTypes: [ActiveSkillType]
   SupportGemLetter: string
+  _: bool
   "This support gem adds these types to supported active skills"
   AddedActiveSkillTypes: [ActiveSkillType]
   "This support gem does not support active skills with one of these types"

@@ -1,0 +1,4 @@
+type IndexableMonsterMods {
+  _: i32
+  _: rid
+}

@@ -338,14 +338,18 @@
     "size": 16
   },
   {
+    "name": "",
+    "offset": 238,
+    "unknownArray": false,
+    "unique": false,
+    "interval": false,
     "type": {
       "array": false,
       "key": {
-        "foreign": true
+        "foreign": true,
+        "table": "Stats"
       }
     },
-    "offset": 238,
-    "size": 16,
-    "unique": false
+    "size": 16
   }
 ]

@@ -21,4 +21,5 @@ type SkillSurgeEffects {
   _: f32
   _: rid
   _: rid
+  _: bool
 }

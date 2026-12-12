@@ -1,0 +1,3 @@
+type CreditsMusic {
+  _: rid
+}

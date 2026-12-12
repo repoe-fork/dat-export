@@ -9,4 +9,5 @@ type MiscEffectPacks {
   _: bool
   PlayerOnly_EPKFile: string @file(ext: ".epk")
   _: bool
+  _: u32
 }

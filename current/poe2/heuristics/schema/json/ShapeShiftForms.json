@@ -198,7 +198,7 @@
     "name": "Status",
     "offset": 113,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,

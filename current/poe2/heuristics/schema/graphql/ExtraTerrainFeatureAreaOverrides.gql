@@ -1,0 +1,5 @@
+type ExtraTerrainFeatureAreaOverrides {
+  WorldArea: WorldAreas
+  ExtraTerrainFeature1: ExtraTerrainFeatures
+  ExtraTerrainFeature2: ExtraTerrainFeatures
+}
