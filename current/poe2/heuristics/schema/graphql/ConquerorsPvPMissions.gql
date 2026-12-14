@@ -1,3 +1,4 @@
+# Added 1.0
 type ConquerorsPvPMissions {
   ConquerorsFaction: ConquerorsFactions
   ConquerorsMission: ConquerorsMissions

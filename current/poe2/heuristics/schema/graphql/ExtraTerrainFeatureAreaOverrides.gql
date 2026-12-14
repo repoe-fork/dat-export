@@ -1,3 +1,4 @@
+# Added 1.0
 type ExtraTerrainFeatureAreaOverrides {
   WorldArea: WorldAreas
   ExtraTerrainFeature1: ExtraTerrainFeatures

@@ -1,3 +1,4 @@
+# Added 1.0
 type MiscTimelines {
   Id: string @unique
   _: string @file(ext: ".atl")

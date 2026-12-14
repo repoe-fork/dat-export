@@ -1,3 +1,4 @@
+# Added 1.0
 type ConquerorsCastleRecruits {
   ConquerorsFaction: ConquerorsFactions
   _: i32

@@ -1,3 +1,4 @@
+# Added 1.0
 type CharmEmpowerments {
   Id: string @unique
   _: rid

@@ -1,3 +1,4 @@
+# Added 1.0
 type ConquerorsTroopTags {
   Id: string @unique
   Name: string @localized

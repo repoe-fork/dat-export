@@ -1,3 +1,4 @@
+# Added 1.0
 type GrantedEffectStatSetsBooleanTemplates {
   Id: string @unique
   _: [rid]

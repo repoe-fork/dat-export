@@ -1,3 +1,4 @@
+# Added 1.0
 type ConquerorsCommanders {
   Id: string @unique
   _: string @localized

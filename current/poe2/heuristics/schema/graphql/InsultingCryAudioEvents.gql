@@ -1,3 +1,4 @@
+# Added 1.0
 type InsultingCryAudioEvents {
   _: rid
   CharacterAudioEvents: [CharacterAudioEvents]

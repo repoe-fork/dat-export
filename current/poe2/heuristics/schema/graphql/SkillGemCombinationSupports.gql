@@ -1,3 +1,4 @@
+# Added 1.0
 type SkillGemCombinationSupports {
   SkillGem1: SkillGems
   SkillGem2: SkillGems

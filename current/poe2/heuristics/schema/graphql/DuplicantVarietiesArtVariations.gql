@@ -1,3 +1,4 @@
+# Added 1.0
 type DuplicantVarietiesArtVariations {
   DuplicantType: DuplicantType
   _: i32

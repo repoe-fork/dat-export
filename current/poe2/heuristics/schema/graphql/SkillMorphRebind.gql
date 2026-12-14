@@ -1,3 +1,4 @@
+# Added 1.0
 type SkillMorphRebind {
   ActiveSkill1: ActiveSkills
   ActiveSkill2: ActiveSkills

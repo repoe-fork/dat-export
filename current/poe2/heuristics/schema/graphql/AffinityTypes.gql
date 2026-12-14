@@ -1,3 +1,4 @@
+# Added 1.0
 type AffinityTypes {
   _: rid
   Stat1: Stats

@@ -1,3 +1,4 @@
+# Added 1.0
 type UniqueSoulEntrapment {
   _: i32
   MonsterVarieties: [MonsterVarieties]

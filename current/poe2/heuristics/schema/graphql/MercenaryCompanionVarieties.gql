@@ -1,3 +1,4 @@
+# Added 1.0
 type MercenaryCompanionVarieties {
   Id: string @unique
   MonsterVariety: MonsterVarieties

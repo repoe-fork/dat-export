@@ -1,3 +1,4 @@
+# Added 1.0
 type DuplicantSkillTypeRules {
   Id: string @unique
   ActiveSkillType1: [ActiveSkillType]

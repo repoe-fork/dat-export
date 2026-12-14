@@ -1,3 +1,4 @@
+# Added 1.0
 type SkillMiscAnimatedAudioParameters {
   ActiveSkill: ActiveSkills
   _: i32

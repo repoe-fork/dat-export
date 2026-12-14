@@ -1,3 +1,4 @@
+# Added 1.0
 type NPCPromptObjects {
   Id: string @unique
   MiscAnimated1: MiscAnimated
