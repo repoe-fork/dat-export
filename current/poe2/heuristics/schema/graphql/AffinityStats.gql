@@ -1,5 +1,5 @@
 # Added 1.0
 type AffinityStats {
-  _: rid
-  _: rid
+  Stat: Stats
+  AffinityTier: AffinityTiers
 }

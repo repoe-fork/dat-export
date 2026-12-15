@@ -1,6 +1,6 @@
 # Added 1.0
 type AffinityTypes {
-  _: rid
-  Stat1: Stats
-  Stat2: Stats
+  Tag: Tags
+  ItemCountStat: Stats
+  TrackingStat: Stats
 }

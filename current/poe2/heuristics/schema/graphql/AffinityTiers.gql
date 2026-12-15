@@ -1,6 +1,6 @@
 # Added 1.0
 type AffinityTiers {
   Id: string @unique
-  _: i32
-  _: i32
+  BonusCount: i32
+  AffinityCount: i32
 }

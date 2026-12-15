@@ -1,4 +1,4 @@
-"rownum","AffinityTier","i32_16","Id","rid_28","Stat1","Stat2","Stat3","Stat4","Stat5","Stat6","Stat7","i32_156","i32_160","i32_164","i32_168","i32_172","i32_176","i32_180"
+"rownum","AffinityTier","Key","Id","AffinityType","Stat1","Stat2","Stat3","Stat4","Stat5","Stat6","Stat7","Value1","Value2","Value3","Value4","Value5","Value6","Value7"
 0,0,1,"Lesser Molten Affinity",0,42,139,942,"","","","",10,12,1,0,0,0,0
 1,0,2,"Lesser Glacial Affinity",1,49,141,943,"","","","",10,12,1,0,0,0,0
 2,0,3,"Lesser Fulmination Affinity",2,56,143,944,"","","","",10,12,1,0,0,0,0

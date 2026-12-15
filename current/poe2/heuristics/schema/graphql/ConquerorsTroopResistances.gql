@@ -2,5 +2,5 @@
 type ConquerorsTroopResistances {
   Id: string @unique
   _: string
-  _: string
+  _: string @localized
 }

@@ -63,6 +63,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "98"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 98
     }
   ],
   "AchievementSetRewards": [
@@ -137,6 +141,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "348"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 348
     }
   ],
   "ActiveSkillType": [
@@ -1651,6 +1659,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "52"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 52
     }
   ],
   "CloneShot": [
@@ -1767,10 +1779,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "77"
-    },
-    {
-      "version": "1.0.0.3.3",
-      "row_width": 77
     }
   ],
   "ConquerorsEndgameCastleBalance": [
@@ -3543,6 +3551,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "298"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 298
     }
   ],
   "GrantedEffectsPerLevel": [
@@ -3563,10 +3575,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "125"
-    },
-    {
-      "version": "1.0.0.3.3",
-      "row_width": 125
     }
   ],
   "GrantedEffectStatSetsBooleanTemplates": [
@@ -5525,6 +5533,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "32"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 32
     }
   ],
   "Mods": [
@@ -5543,10 +5555,6 @@
     {
       "version": "4.5.5.1",
       "row_width": "693"
-    },
-    {
-      "version": "1.0.0.3.3",
-      "row_width": 693
     }
   ],
   "ModSellPriceTypes": [
@@ -5785,7 +5793,7 @@
       "row_width": "1046"
     },
     {
-      "version": "1.0.0.3.3",
+      "version": "1.0.0.4.3",
       "row_width": 1046
     }
   ],
@@ -6061,6 +6069,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "483"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 483
     }
   ],
   "NPCTalkCategory": [
@@ -7357,6 +7369,10 @@
     {
       "version": "4.2.0.12.3",
       "row_width": "29"
+    },
+    {
+      "version": "1.0.0.4.3",
+      "row_width": 29
     }
   ],
   "SkillGemSupports": [

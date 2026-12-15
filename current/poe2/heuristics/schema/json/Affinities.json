@@ -15,7 +15,7 @@
     "size": 16
   },
   {
-    "name": "",
+    "name": "Key",
     "offset": 16,
     "unknownArray": false,
     "unique": false,
@@ -42,7 +42,7 @@
     "size": 8
   },
   {
-    "name": "",
+    "name": "AffinityType",
     "offset": 28,
     "unknownArray": false,
     "unique": false,
@@ -50,7 +50,8 @@
     "type": {
       "array": false,
       "key": {
-        "foreign": true
+        "foreign": true,
+        "table": "AffinityTypes"
       }
     },
     "size": 16
@@ -161,7 +162,7 @@
     "size": 16
   },
   {
-    "name": "",
+    "name": "Value1",
     "offset": 156,
     "unknownArray": false,
     "unique": false,
@@ -176,7 +177,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Value2",
     "offset": 160,
     "unknownArray": false,
     "unique": false,
@@ -191,7 +192,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Value3",
     "offset": 164,
     "unknownArray": false,
     "unique": false,
@@ -206,7 +207,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Value4",
     "offset": 168,
     "unknownArray": false,
     "unique": false,
@@ -221,7 +222,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Value5",
     "offset": 172,
     "unknownArray": false,
     "unique": false,
@@ -236,7 +237,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Value6",
     "offset": 176,
     "unknownArray": false,
     "unique": false,
@@ -251,7 +252,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Value7",
     "offset": 180,
     "unknownArray": false,
     "unique": false,

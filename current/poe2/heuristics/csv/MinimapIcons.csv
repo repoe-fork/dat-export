@@ -775,7 +775,7 @@
 773,"AggoratSacrificialHeartLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 774,"UtzaalUltimatumKeyLandmarkActive",2,2,"","",250,0,"Trialmaster's Gift","Don du Maître des Épreuves","Geschenk des Prüfungsmeisters","トライアルマスターの贈り物","시련의 대가의 선물","Presente do Mestre das Provações","Дар Мастера испытаний","Regalo del Maestro de pruebas","ของขวัญของผู้คุมบททดสอบ","試煉大師之贈",2,0
 775,"UtzaalUltimatumKeyLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-776,"TreasureVaultHammerActive",2,2,"","",250,0,"Forgemaster's Bench","Établi du Maître forgeron","Schmiedemeister-Werkbank","フォージマスターベンチ","제련 장인의 작업대","Bancada do Mestre da Forja","Кузнечный верстак","Mesa del maestro de la forja","โต๊ะผู้คุมโรงหลอม","冶煉師範工藝台",2,0
+776,"TreasureVaultHammerActive",2,2,"","",250,0,"Forgemaster's Bench","Établi du Maître forgeron","Schmiedemeister-Werkbank","フォージマスターベンチ","제련 장인의 작업대","Bancada do Mestre da Forja","Кузнечный верстак","Mesa del maestro de la forja","โต๊ะผู้คุมโรงหลอม","鑄匠台",2,0
 777,"TreasureVaultHammerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 778,"ShrineActive",2,2,"","",150,0,"","","","","","","","","","",2,0
 779,"ShrineInactive",2,2,"","",150,0,"","","","","","","","","","",2,0
@@ -1212,7 +1212,7 @@
 1210,"ConquerorsEncounterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1211,"ConquerorsCraftingBench",2,2,"","",250,0,"Reforging Bench","Reforging Bench","Umschiedewerkbank","リフォージベンチ","재련 작업대","Bancada de Reforja","Верстак для перековки","Mesa de reforja","โต๊ะหลอม","鑄匠台",2,0
 1212,"G1_7_KnightGraveActive",2,2,"","",250,0,"Knight's Grave","Knight's Grave","Rittergrab","騎士の墓","기사의 무덤","Túmulo do Cavaleiro","Могила рыцаря","Tumba del caballero","หลุมศพอัศวิน","騎士之墓",2,0
-1213,"ConquerorsOghamPrisonTreasuryActive",2,2,"","",250,0,"Treasury Vault","Treasury Vault","Schatzkammer","宝物庫","보물 창고 금고","Cofre do Acervo","Сокровищница","Sala del tesoro","ห้องพระคลังนิรภัย","寶庫",2,0
+1213,"ConquerorsOghamPrisonTreasuryActive",2,2,"","",250,0,"Treasury Vault","Treasury Vault","Schatzkammer","宝物庫","보물 창고 금고","Cofre do Acervo","Сокровищница","Sala del tesoro","ห้องพระคลังสมบัติ","寶庫",2,0
 1214,"ConquerorsOghamPrisonTreasuryInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1215,"G1_7_KnightGraveInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1216,"ConquerorsBossActive",2,2,"","",250,0,"","","","","","","","","","",2,0

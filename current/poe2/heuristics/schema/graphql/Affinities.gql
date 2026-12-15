@@ -1,9 +1,9 @@
 # Added 1.0
 type Affinities {
   AffinityTier: AffinityTiers
-  _: i32
+  Key: i32
   Id: string @unique
-  _: rid
+  AffinityType: AffinityTypes
   Stat1: Stats
   Stat2: Stats
   Stat3: Stats
@@ -11,11 +11,11 @@ type Affinities {
   Stat5: Stats
   Stat6: Stats
   Stat7: Stats
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
+  Value1: i32
+  Value2: i32
+  Value3: i32
+  Value4: i32
+  Value5: i32
+  Value6: i32
+  Value7: i32
 }

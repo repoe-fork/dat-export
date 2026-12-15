@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "createdAt": 1797032252,
+  "createdAt": 1797289730,
   "tables": [
     {
       "validFor": 1,
@@ -173332,7 +173332,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Key",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173358,13 +173358,15 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "AffinityType",
           "description": null,
           "array": false,
           "type": "foreignrow",
           "unique": false,
           "localized": false,
-          "references": null,
+          "references": {
+            "table": "AffinityTypes"
+          },
           "until": null,
           "file": null,
           "files": null,
@@ -173476,7 +173478,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value1",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173489,7 +173491,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value2",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173502,7 +173504,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value3",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173515,7 +173517,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value4",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173528,7 +173530,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value5",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173541,7 +173543,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value6",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173554,7 +173556,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Value7",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173575,26 +173577,30 @@
       "name": "AffinityStats",
       "columns": [
         {
-          "name": null,
+          "name": "Stat",
           "description": null,
           "array": false,
           "type": "foreignrow",
           "unique": false,
           "localized": false,
-          "references": null,
+          "references": {
+            "table": "Stats"
+          },
           "until": null,
           "file": null,
           "files": null,
           "interval": false
         },
         {
-          "name": null,
+          "name": "AffinityTier",
           "description": null,
           "array": false,
           "type": "foreignrow",
           "unique": false,
           "localized": false,
-          "references": null,
+          "references": {
+            "table": "AffinityTiers"
+          },
           "until": null,
           "file": null,
           "files": null,
@@ -173622,7 +173628,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "BonusCount",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173635,7 +173641,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "AffinityCount",
           "description": null,
           "array": false,
           "type": "i32",
@@ -173656,20 +173662,22 @@
       "name": "AffinityTypes",
       "columns": [
         {
-          "name": null,
+          "name": "Tag",
           "description": null,
           "array": false,
           "type": "foreignrow",
           "unique": false,
           "localized": false,
-          "references": null,
+          "references": {
+            "table": "Tags"
+          },
           "until": null,
           "file": null,
           "files": null,
           "interval": false
         },
         {
-          "name": "Stat1",
+          "name": "ItemCountStat",
           "description": null,
           "array": false,
           "type": "foreignrow",
@@ -173684,7 +173692,7 @@
           "interval": false
         },
         {
-          "name": "Stat2",
+          "name": "TrackingStat",
           "description": null,
           "array": false,
           "type": "foreignrow",
