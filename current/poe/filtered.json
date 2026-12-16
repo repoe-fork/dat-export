@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "createdAt": 1797289730,
+  "createdAt": 1797446060,
   "tables": [
     {
       "validFor": 1,
@@ -177102,13 +177102,15 @@
       "name": "CharacterSkillDisplayMods",
       "columns": [
         {
-          "name": null,
+          "name": "Mod",
           "description": null,
           "array": false,
           "type": "foreignrow",
           "unique": false,
           "localized": false,
-          "references": null,
+          "references": {
+            "table": "Mods"
+          },
           "until": null,
           "file": null,
           "files": null,
@@ -177130,7 +177132,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "OffHandOnly",
           "description": null,
           "array": false,
           "type": "bool",

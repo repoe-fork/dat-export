@@ -1,6 +1,6 @@
 [
   {
-    "name": "",
+    "name": "Mod",
     "offset": 0,
     "unknownArray": false,
     "unique": true,
@@ -8,7 +8,8 @@
     "type": {
       "array": false,
       "key": {
-        "foreign": true
+        "foreign": true,
+        "table": "Mods"
       }
     },
     "size": 16
@@ -29,7 +30,7 @@
     "size": 16
   },
   {
-    "name": "",
+    "name": "OffHandOnly",
     "offset": 32,
     "unknownArray": false,
     "unique": false,

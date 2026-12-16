@@ -63,10 +63,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "98"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 98
     }
   ],
   "AchievementSetRewards": [
@@ -141,10 +137,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "348"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 348
     }
   ],
   "ActiveSkillType": [
@@ -1659,10 +1651,6 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "52"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 52
     }
   ],
   "CloneShot": [
@@ -3551,10 +3539,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "298"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 298
     }
   ],
   "GrantedEffectsPerLevel": [
@@ -5533,10 +5517,6 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "32"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 32
     }
   ],
   "Mods": [
@@ -5791,10 +5771,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "1046"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 1046
     }
   ],
   "MonsterVarietiesArtVariations": [
@@ -6069,10 +6045,6 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "483"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 483
     }
   ],
   "NPCTalkCategory": [
@@ -7369,10 +7341,6 @@
     {
       "version": "4.2.0.12.3",
       "row_width": "29"
-    },
-    {
-      "version": "1.0.0.4.3",
-      "row_width": 29
     }
   ],
   "SkillGemSupports": [
