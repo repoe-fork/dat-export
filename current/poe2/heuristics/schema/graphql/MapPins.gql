@@ -23,4 +23,6 @@ type MapPins {
   _: i32
   _: string
   _: rid
+  _: [_]
+  _: [_]
 }

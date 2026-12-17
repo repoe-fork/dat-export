@@ -1,4 +1,13 @@
 ConquerorsMissionEnemyTroops.datc64 column 3 <unknown>: boolean not valid at offset 17. Last changed in version 1.0.0.2.4
 ConquerorsRecruits.datc64 column 8 <unknown>: boolean not valid at offset 76. Last changed in version 1.0.0.2.4
 ConquerorsUnitTypes.datc64 column 6 <unknown>: boolean not valid at offset 36. Last changed in version 1.0.0.2.4
+File not found: data/balance/french/creditscontent.datc64
+File not found: data/balance/german/creditscontent.datc64
+File not found: data/balance/japanese/creditscontent.datc64
+File not found: data/balance/korean/creditscontent.datc64
+File not found: data/balance/portuguese/creditscontent.datc64
+File not found: data/balance/russian/creditscontent.datc64
+File not found: data/balance/spanish/creditscontent.datc64
+File not found: data/balance/thai/creditscontent.datc64
+File not found: data/balance/traditional chinese/creditscontent.datc64
 VisualPinProperties.datc64 column 13 <unknown>: boolean not valid at offset 82. Last changed in version 1.0.0.2.4

@@ -45,7 +45,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Width",
     "offset": 24,
     "unknownArray": false,
     "unique": false,
@@ -60,7 +60,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Height",
     "offset": 28,
     "unknownArray": false,
     "unique": false,
@@ -75,7 +75,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "X",
     "offset": 32,
     "unknownArray": false,
     "unique": false,
@@ -90,7 +90,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "Y",
     "offset": 36,
     "unknownArray": false,
     "unique": false,
@@ -105,7 +105,7 @@
     "size": 4
   },
   {
-    "name": "",
+    "name": "CellSize",
     "offset": 40,
     "unknownArray": false,
     "unique": false,

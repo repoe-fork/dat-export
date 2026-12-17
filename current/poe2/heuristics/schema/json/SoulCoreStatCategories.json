@@ -40,7 +40,7 @@
     "localized": true
   },
   {
-    "name": "",
+    "name": "ItemClassFlag",
     "offset": 32,
     "unknownArray": false,
     "unique": false,

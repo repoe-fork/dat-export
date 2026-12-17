@@ -3,10 +3,11 @@ type ItemBoxPaperDollInventoryLayout {
   Inventory: Inventories
   _: i32
   _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
+  Width: i32
+  Height: i32
+  "Pixels at the 1600 px reference height, as are Y and CellSize"
+  X: i32
+  Y: i32
+  CellSize: i32
   _: bool
 }

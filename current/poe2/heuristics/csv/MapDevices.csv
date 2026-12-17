@@ -69,9 +69,9 @@
 67,"ArbiterOfDivinityMapDevice2",1134,18,"Metadata/MapDevices/DivinityMapDevice/DivinityMapDevice","controlPanelRight_jntBnd","[-16,-44]",1,0,"",11,0,0,[],1705,""
 68,"DiseaseVectorMapDeviceLarge","",18,"Metadata/MapDevices/DiseaseVectorMapDevice/DiseaseVectorMapDevice","",[],1,0,"",7,1,1000,[],1744,""
 69,"DiseaseVectorMapDeviceSmall","",18,"Metadata/MapDevices/DiseaseVectorMapDevice/DiseaseVectorMapDevice","",[],1,0,"",7,1,1000,[],1744,""
-70,"SchemersMapDevice",1204,18,"Metadata/MapDevices/SchemersHandMapDevice/SchemersHandMapDevice","Console_jntBnd","[0,-41]",1,0,1,4,0,2800,"[0,0,0,0,0,0]",1752,""
+70,"SchemersMapDevice",1205,18,"Metadata/MapDevices/SchemersHandMapDevice/SchemersHandMapDevice","Console_jntBnd","[0,-41]",1,0,1,4,0,2800,"[0,0,0,0,0,0]",1752,""
 71,"EdictOfRebithMapDeviceLarge","",24,"Metadata/MapDevices/EdictRebirthMapDevice/EdictRebirthMapDevice","",[],1,0,"",11,1,4050,[],1893,""
 72,"EdictOfRebithMapDeviceSmall","",16,"Metadata/MapDevices/EdictRebirthMapDevice/EdictRebirthMapDevice","",[],1,0,"",11,1,4050,[],1893,""
 73,"DivineHideoutBuiltInMapDevice","",18,"Metadata/Terrain/Hideouts/Divine/Tiles/DivineMapDevice/Divive_Plinth_Map_Device","",[],1,0,"",11,1,0,[],1953,297
-74,"FrostLichWyvernMapDevice",1359,18,"Metadata/MapDevices/FrostLichWyvernMapDevice/FrostLichWyvernMapDevice","<root>","[-21,-21]",1,0,"",11,1,0,[],1995,""
-75,"BlightedWyvernMapDevice",1360,18,"Metadata/MapDevices/BlightedWyvernMapDevice/BlightedWyvernMapDevice","<root>","[-21,-21]",1,0,"",11,1,0,[],1996,""
+74,"FrostLichWyvernMapDevice",1360,18,"Metadata/MapDevices/FrostLichWyvernMapDevice/FrostLichWyvernMapDevice","<root>","[-21,-21]",1,0,"",11,1,0,[],1995,""
+75,"BlightedWyvernMapDevice",1361,18,"Metadata/MapDevices/BlightedWyvernMapDevice/BlightedWyvernMapDevice","<root>","[-21,-21]",1,0,"",11,1,0,[],1996,""

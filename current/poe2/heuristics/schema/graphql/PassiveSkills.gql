@@ -51,7 +51,7 @@ type PassiveSkills {
   GrantedSkill: SkillGems
   WeaponPointsGranted: i32
   IsFree: bool
-  _: bool
+  HideConnection: bool
   UnlockedBy: [PassiveSkills]
   VisibleForAscendancy: Ascendancy
   _: bool
@@ -73,7 +73,7 @@ type PassiveSkills {
   _: bool
   _: bool
   _: bool
-  _: rid
+  GrantedItem: BaseItemTypes
   _: bool
   _: bool
   _: string

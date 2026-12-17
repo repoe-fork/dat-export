@@ -1,3 +1,3 @@
 "rownum","Id","Portal","Chest","LargeChest","Effect","BuffVisualSmall","BuffVisualBig","LargeChestMarker","SoulerCoaster","CloseEffect"
-0,"Default","",10218,10219,7485,2041,2042,"","[1136,1137,1138]",1143
-1,"Ritual",7630,7654,7631,7629,2043,2044,7655,"[7656,7657,7658]",7684
+0,"Default","",10218,10219,7485,2042,2043,"","[1136,1137,1138]",1143
+1,"Ritual",7630,7654,7631,7629,2044,2045,7655,"[7656,7657,7658]",7684

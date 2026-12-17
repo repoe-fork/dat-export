@@ -3,5 +3,6 @@ type SoulCoreStatCategories {
   Id: string @unique
   TargetItemClasses: [ItemClasses]
   Display: string @localized
-  _: i32
+  "ItemClassFlags index the item class needs, 8 for none"
+  ItemClassFlag: i32
 }

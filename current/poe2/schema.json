@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "createdAt": 1797446060,
+  "createdAt": 1797503541,
   "tables": [
     {
       "validFor": 1,
@@ -132578,7 +132578,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "HideConnection",
           "description": null,
           "array": false,
           "type": "bool",
@@ -132878,13 +132878,15 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "GrantedItem",
           "description": null,
           "array": false,
           "type": "foreignrow",
           "unique": false,
           "localized": false,
-          "references": null,
+          "references": {
+            "table": "BaseItemTypes"
+          },
           "until": null,
           "file": null,
           "files": null,
@@ -140222,8 +140224,8 @@
           "interval": false
         },
         {
-          "name": null,
-          "description": null,
+          "name": "WeaponPassives",
+          "description": "Weapon set passive skill points the reward grants",
           "array": false,
           "type": "i32",
           "unique": false,
@@ -192622,7 +192624,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Width",
           "description": null,
           "array": false,
           "type": "i32",
@@ -192635,7 +192637,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Height",
           "description": null,
           "array": false,
           "type": "i32",
@@ -192648,7 +192650,20 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "X",
+          "description": "Pixels at the 1600 px reference height, as are Y and CellSize",
+          "array": false,
+          "type": "i32",
+          "unique": false,
+          "localized": false,
+          "references": null,
+          "until": null,
+          "file": null,
+          "files": null,
+          "interval": false
+        },
+        {
+          "name": "Y",
           "description": null,
           "array": false,
           "type": "i32",
@@ -192661,20 +192676,7 @@
           "interval": false
         },
         {
-          "name": null,
-          "description": null,
-          "array": false,
-          "type": "i32",
-          "unique": false,
-          "localized": false,
-          "references": null,
-          "until": null,
-          "file": null,
-          "files": null,
-          "interval": false
-        },
-        {
-          "name": null,
+          "name": "CellSize",
           "description": null,
           "array": false,
           "type": "i32",
@@ -201757,8 +201759,8 @@
           "interval": false
         },
         {
-          "name": null,
-          "description": null,
+          "name": "ItemClassFlag",
+          "description": "ItemClassFlags index the item class needs, 8 for none",
           "array": false,
           "type": "i32",
           "unique": false,

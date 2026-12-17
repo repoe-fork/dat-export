@@ -1,7 +1,8 @@
 # Added 4.1
 type QuestStaticRewards {
   QuestFlag: QuestFlags
-  _: i32
+  "Weapon set passive skill points the reward grants"
+  WeaponPassives: i32
   RewardStats: [Stats]
   RewardStatsValues: [i32]
   QuestKey: Quest

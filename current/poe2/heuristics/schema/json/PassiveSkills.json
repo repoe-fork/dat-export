@@ -687,7 +687,7 @@
     "size": 1
   },
   {
-    "name": "",
+    "name": "HideConnection",
     "offset": 326,
     "unknownArray": false,
     "unique": false,
@@ -992,7 +992,7 @@
     "size": 1
   },
   {
-    "name": "",
+    "name": "GrantedItem",
     "offset": 474,
     "unknownArray": false,
     "unique": false,
@@ -1000,7 +1000,8 @@
     "type": {
       "array": false,
       "key": {
-        "foreign": true
+        "foreign": true,
+        "table": "BaseItemTypes"
       }
     },
     "size": 16

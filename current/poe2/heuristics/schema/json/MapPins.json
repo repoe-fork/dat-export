@@ -317,5 +317,29 @@
       }
     },
     "size": 16
+  },
+  {
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true
+      }
+    },
+    "offset": 226,
+    "size": 16,
+    "unknownArray": true,
+    "unique": false
+  },
+  {
+    "type": {
+      "array": true,
+      "key": {
+        "foreign": true
+      }
+    },
+    "offset": 242,
+    "size": 16,
+    "unknownArray": true,
+    "unique": false
   }
 ]

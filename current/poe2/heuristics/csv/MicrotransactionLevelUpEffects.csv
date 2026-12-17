@@ -24,5 +24,5 @@
 22,"MTXGothicLevelUp","",1660,27966,"","","Delay( 2.0, { PlayEffectAttached( 'Metadata/Effects/Microtransactions/char_level_up/GothicActOne/levelUp_Burst.ao', 1, <root> ); } );\r\nPlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/GothicActOne/gothicLevelUp.ao' );","",1
 23,"MTXSpiderLevelUp","",1676,28314,"","","AddNamedTask( 'SpiderLevelUpEffect' );","",1
 24,"MTXGladiatorLevelUp","","",28379,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/Gladiator/gladiator_lvlup.ao' ); if( !GetStat( is_shapeshifted ) ) { AddEffectPack( 'MTXGladiatorLevelUp' ); }","",1
-25,"MTXNightfowlLevelUp",11964,"",28421,"","","","",1
-26,"MTXEdictofCorruptionLevelUp",12223,1737,29114,"","","","",""
+25,"MTXNightfowlLevelUp",11966,"",28421,"","","","",1
+26,"MTXEdictofCorruptionLevelUp",12225,1737,29114,"","","","",""
