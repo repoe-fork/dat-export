@@ -2,8 +2,8 @@
 type LabyrinthSection {
   Id: string @unique
   ExclusionGroup: LabyrinthExclusionGroups
+  Difficulty: i32
   _: i32
-  _: i32
-  _: i32
+  Section: i32
   _: i32
 }

@@ -89,7 +89,7 @@
     "size": 16
   },
   {
-    "name": "Float0",
+    "name": "X",
     "offset": 84,
     "unknownArray": false,
     "unique": false,
@@ -103,7 +103,7 @@
     "size": 4
   },
   {
-    "name": "Float1",
+    "name": "Y",
     "offset": 88,
     "unknownArray": false,
     "unique": false,

@@ -2,7 +2,7 @@
 type GrantedEffectLabels {
   Id: string @unique
   Text: string @localized
-  _: bool
-  _: bool
-  _: bool
+  Show: bool
+  PrimaryStatSetStats: bool
+  SkillDescription: bool
 }

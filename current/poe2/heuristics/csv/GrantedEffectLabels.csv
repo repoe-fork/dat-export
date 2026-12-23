@@ -1,4 +1,4 @@
-"rownum","Id","Text","Text (French)","Text (German)","Text (Japanese)","Text (Korean)","Text (Portuguese)","Text (Russian)","Text (Spanish)","Text (Thai)","Text (Traditional Chinese)","bool_16","bool_17","bool_18"
+"rownum","Id","Text","Text (French)","Text (German)","Text (Japanese)","Text (Korean)","Text (Portuguese)","Text (Russian)","Text (Spanish)","Text (Thai)","Text (Traditional Chinese)","Show","PrimaryStatSetStats","SkillDescription"
 0,"Hidden","Hidden","Caché","Versteckt","非表示","숨겨짐","Oculto","Скрыто","Oculto","ซ่อน","隱藏","","",1
 1,"Shown","Shown","Affiché","Angezeigt","表示","표시됨","Exibido","Показано","Mostrado","แสดง","顯示",1,1,1
 2,"Melee","Melee","Mêlée","Nahkampf","近接","근접","Corpo a Corpo","Ближний бой","Cuerpo a cuerpo","ประชิด","近戰",1,1,1

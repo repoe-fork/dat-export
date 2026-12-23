@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "createdAt": 1797503541,
+  "createdAt": 1798017392,
   "tables": [
     {
       "validFor": 1,
@@ -4599,7 +4599,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Difficulty",
           "description": null,
           "array": false,
           "type": "i32",
@@ -4625,7 +4625,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Section",
           "description": null,
           "array": false,
           "type": "i32",
@@ -4747,7 +4747,7 @@
           "interval": false
         },
         {
-          "name": "Float0",
+          "name": "X",
           "description": null,
           "array": false,
           "type": "f32",
@@ -4760,7 +4760,7 @@
           "interval": false
         },
         {
-          "name": "Float1",
+          "name": "Y",
           "description": null,
           "array": false,
           "type": "f32",
@@ -191577,7 +191577,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "Show",
           "description": null,
           "array": false,
           "type": "bool",
@@ -191590,7 +191590,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "PrimaryStatSetStats",
           "description": null,
           "array": false,
           "type": "bool",
@@ -191603,7 +191603,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "SkillDescription",
           "description": null,
           "array": false,
           "type": "bool",
