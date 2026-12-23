@@ -1,7 +1,7 @@
 # Added 3.11
 type MonsterPacks {
   Id: string @unique
-  _: i32
+  StaticCount: i32
   WorldAreasKeys: [WorldAreas]
   MinCount: i32
   MaxCount: i32

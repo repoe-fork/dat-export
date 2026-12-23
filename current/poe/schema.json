@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "createdAt": 1798017392,
+  "createdAt": 1798027214,
   "tables": [
     {
       "validFor": 1,
@@ -116460,7 +116460,7 @@
           "interval": false
         },
         {
-          "name": null,
+          "name": "StaticCount",
           "description": null,
           "array": false,
           "type": "i32",

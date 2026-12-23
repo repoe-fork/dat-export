@@ -12,7 +12,7 @@
     "size": 8
   },
   {
-    "name": "",
+    "name": "StaticCount",
     "offset": 8,
     "unknownArray": false,
     "unique": false,
