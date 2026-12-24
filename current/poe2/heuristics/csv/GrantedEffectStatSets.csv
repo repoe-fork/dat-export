@@ -9863,7 +9863,7 @@
 9861,"GSFleshOvermindEyeBlastBeamDamage","",[606],[],[],9,0.1,0.0175,[],"","","",""
 9862,"MPWMarakethWarriorAsalaBowBasicShot",3,"[488,4338,6579]",[],[],1,0.055,0,[],"","","",""
 9863,"MPWMarakethWarriorAsalaBowTornadoShot",3,"[488,4338,6579,4308]",[11087],[60],1,0.055,0,[],"","","",""
-9864,"MarakethWarriorAsalaBowTornado","","[488,17258,18193,4308]","[346,16887,21004,3065]","[2500,25,250,25]",4,0.1,0.0175,[],"","","",""
+9864,"MarakethWarriorAsalaBowTornado","","[488,17258,18193,4308,1762]","[346,16887,21004,3065,168]","[2500,25,250,25,2]",4,0.1,0.0175,[],"","","",""
 9865,"GAMarakethWarriorAsalaBowTornadoShotImpact","","[488,606,17977]",[],[],1,0.055,0,[],"","","",""
 9866,"CGEHeadBombDoryaniHeadBloodPool","",[606],"[13512,5447,346]","[1025,-20,4000]",10,0.1,0.0175,[],"","","",""
 9867,"GATwilightOrderAssassinCloneDamage","",[606],[],[],1,0.055,0,[],"","","",""
