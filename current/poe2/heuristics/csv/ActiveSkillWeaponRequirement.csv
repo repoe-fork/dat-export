@@ -1,11 +1,11 @@
 "rownum","Id","WieldableClasses","String","i32_40","Stat"
 0,"Unarmed",[0],"",-1,""
-1,"Any Mace","[5,10]","",-1,25318
-2,"One Hand Mace",[5],"",-1,25318
-3,"Two Hand Mace",[10],"",-1,25318
-4,"Any Sword","[3,8]","",-1,25317
-5,"One Hand Sword",[3],"",-1,25317
-6,"Two Hand Sword",[8],"",-1,25317
+1,"Any Mace","[5,10]","",-1,25322
+2,"One Hand Mace",[5],"",-1,25322
+3,"Two Hand Mace",[10],"",-1,25322
+4,"Any Sword","[3,8]","",-1,25321
+5,"One Hand Sword",[3],"",-1,25321
+6,"Two Hand Sword",[8],"",-1,25321
 7,"Any Axe","[4,9]","",-1,""
 8,"One Hand Axe",[4],"",-1,""
 9,"Two Hand Axe",[9],"",-1,""
@@ -13,12 +13,12 @@
 11,"One Hand MaceSwordAxe","[5,3,4]","",-1,""
 12,"Any MaceSwordAxeStaff","[5,10,3,8,4,9,7,16]","",-1,""
 13,"Any SwordAxe","[3,8,4,9]","",-1,""
-14,"Dagger",[1],"",-1,25320
+14,"Dagger",[1],"",-1,25324
 15,"Claw",[14],"",-1,""
 16,"DaggerClaw","[1,14]","",-1,""
 17,"One Hand Sharp","[1,14,3]","",-1,""
 18,"Any Blunt Weapon","[5,13,10,7,16]","",-1,""
-19,"Quarterstaff",[16],"",-1,19366
+19,"Quarterstaff",[16],"",-1,19367
 20,"Any Staff","[7,16]","",-1,""
 21,"Wand",[2],"",-1,""
 22,"Bow",[6],"",-1,""
@@ -59,7 +59,7 @@
 57,"Tower Shield or Thrown Shield","[12,27]","",-1,""
 58,"Dual or Two Hand Swords or Axes","[3,8,4,9]",9331,-1,""
 59,"BladedWeapon","[3,8,4,9,14,1]",9653,-1,""
-60,"Dual or Two Hand Swords","[3,8]",9330,-1,25317
+60,"Dual or Two Hand Swords","[3,8]",9330,-1,25321
 61,"Trap",[22],"",-1,""
 62,"Dagger and Parrying Offhand","[1,21,28]",9750,-1,""
-63,"Dual Swords","[3,8]",9813,-1,25317
+63,"Dual Swords","[3,8]",9813,-1,25321

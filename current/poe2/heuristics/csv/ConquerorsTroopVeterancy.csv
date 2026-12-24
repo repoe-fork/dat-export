@@ -1,4 +1,4 @@
-"rownum","Id","string_8"
-0,"Regular",""
-1,"Veteran","Art/2DArt/UIImages/InGame/Conquerors/IconRankVeteran"
-2,"Elite","Art/2DArt/UIImages/InGame/Conquerors/IconRankElite"
+"rownum","Id","string_8","string_16","string_16 (French)","string_16 (German)","string_16 (Japanese)","string_16 (Korean)","string_16 (Portuguese)","string_16 (Russian)","string_16 (Spanish)","string_16 (Thai)","string_16 (Traditional Chinese)"
+0,"Regular","","","","","","","","","","",""
+1,"Veteran","Art/2DArt/UIImages/InGame/Conquerors/IconRankVeteran","50% more Life and Damage","50% Davantage de Vie et de Dégâts","50% mehr Leben und Schaden","ライフおよびダメージが50%上昇する","생명력 및 피해 50% 증폭","ㅤ+50% de vida e dano","На 50% больше здоровья и урона","50% más de vida y de daño","เพิ่มพลังชีวิตและความเสียหาย อีก 50%","50%更多生命和傷害"
+2,"Elite","Art/2DArt/UIImages/InGame/Conquerors/IconRankElite","100% more Life and Damage","100% Davantage de Vie et de Dégâts","100% mehr Leben und Schaden","ライフおよびダメージが100%上昇する","생명력 및 피해 100% 증폭","ㅤ+100% de vida e dano","На 100% больше здоровья и урона","100% más de vida y de daño","เพิ่มพลังชีวิตและความเสียหาย อีก 100%","100%更多生命和傷害"

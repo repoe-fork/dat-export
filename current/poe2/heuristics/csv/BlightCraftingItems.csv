@@ -1,14 +1,14 @@
 "rownum","BaseItemType","Tier","Achievements","UseType","NameShort","NameShort (French)","NameShort (German)","NameShort (Japanese)","NameShort (Korean)","NameShort (Portuguese)","NameShort (Russian)","NameShort (Spanish)","NameShort (Thai)","NameShort (Traditional Chinese)","EnchantedMod"
-0,1122,1,[],0,"Ire","Ire","Zorn","怒り","진노","Ira","Гнев","Ira","Ire","怒意",5970
-1,1123,2,[],0,"Guilt","Culpabilité","Schuld","罪悪感","죄책감","Culpa","Вина","Culpa","Guilt","罪惡",5971
-2,1124,3,[],0,"Greed","Cupidité","Gier","貪欲","탐욕","Ganância","Жадность","Codicia","Greed","貪婪",5972
-3,1125,4,[],0,"Paranoia","Paranoïa","Paranoia","偏執症","집착","Paranoia","Паранойя","Paranoia","Paranoia","偏執",5973
-4,1126,5,[],0,"Envy","Jalousie","Neid","嫉妬","선망","Inveja","Зависть","Envidia","Envy","忌妒",5974
-5,1127,6,[],0,"Disgust","Dégoût","Ekel","嫌悪","혐오","Nojo","Отвращение","Asco","Disgust","厭惡",5975
-6,1128,7,[],0,"Despair","Désespoir","Verzweiflung","絶望","절망","Desespero","Отчаяние","Desesperación","Despair","絕望",5976
-7,1129,8,[],0,"Fear","Peur","Furcht","恐怖","두려움","Medo","Страх","Miedo","Fear","恐懼",5977
-8,1130,9,[],0,"Suffering","Souffrance","Leid","苦悩","고통","Sofrimento","Страдание","Sufrimiento","Suffering","苦難",5978
-9,1131,10,[],0,"Isolation","Isolement","Isolation","孤立感","고립","Isolamento","Отчуждение","Aislamiento","Isolation","孤立",5979
-10,1142,11,[],0,"Melancholy","Mélancolie","Melancholie","憂鬱","우울","Melancolia","Меланхолия","Melancolía","Melancholy","憂鬱",5979
-11,1143,12,[],0,"Ferocity","Férocité","Grausamkeit","獰猛","흉포함","Ferocidade","Свирепость","Ferocidad","Ferocity","蔑視",5979
-12,1144,13,[],0,"Contempt","Dédain","Groll","軽蔑","경멸","Desprezo","Презрение","Desprecio","Contempt","怨恨",5979
+0,1125,1,[],0,"Ire","Ire","Zorn","怒り","진노","Ira","Гнев","Ira","Ire","怒意",5978
+1,1126,2,[],0,"Guilt","Culpabilité","Schuld","罪悪感","죄책감","Culpa","Вина","Culpa","Guilt","罪惡",5979
+2,1127,3,[],0,"Greed","Cupidité","Gier","貪欲","탐욕","Ganância","Жадность","Codicia","Greed","貪婪",5980
+3,1128,4,[],0,"Paranoia","Paranoïa","Paranoia","偏執症","집착","Paranoia","Паранойя","Paranoia","Paranoia","偏執",5981
+4,1129,5,[],0,"Envy","Jalousie","Neid","嫉妬","선망","Inveja","Зависть","Envidia","Envy","忌妒",5982
+5,1130,6,[],0,"Disgust","Dégoût","Ekel","嫌悪","혐오","Nojo","Отвращение","Asco","Disgust","厭惡",5983
+6,1131,7,[],0,"Despair","Désespoir","Verzweiflung","絶望","절망","Desespero","Отчаяние","Desesperación","Despair","絕望",5984
+7,1132,8,[],0,"Fear","Peur","Angst","恐怖","두려움","Medo","Страх","Miedo","Fear","恐懼",5985
+8,1133,9,[],0,"Suffering","Souffrance","Leid","苦悩","고통","Sofrimento","Страдание","Sufrimiento","Suffering","苦難",5986
+9,1134,10,[],0,"Isolation","Isolement","Isolation","孤立感","고립","Isolamento","Отчуждение","Aislamiento","Isolation","孤立",5987
+10,1145,11,[],0,"Melancholy","Mélancolie","Melancholie","憂鬱","우울","Melancolia","Меланхолия","Melancolía","Melancholy","憂鬱",5987
+11,1146,12,[],0,"Ferocity","Férocité","Grausamkeit","獰猛","흉포함","Ferocidade","Свирепость","Ferocidad","Ferocity","蔑視",5987
+12,1147,13,[],0,"Contempt","Dédain","Groll","軽蔑","경멸","Desprezo","Презрение","Desprecio","Contempt","怨恨",5987

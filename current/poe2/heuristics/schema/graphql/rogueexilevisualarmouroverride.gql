@@ -1,0 +1,5 @@
+type rogueexilevisualarmouroverride {
+  _: rid
+  _: rid
+  _: i32 # All rows empty
+}

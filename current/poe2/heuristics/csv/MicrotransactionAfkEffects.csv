@@ -1,9 +1,9 @@
 "rownum","Id","Stat","ObjectTask","GrantedEffect","i32_56","i32_60","Stats","FlyingStat","bool_96","EffectPack","bool_113"
-0,"MtxKnightLord",15431,"",47739,3000,5000,[3],[23752],"","",""
-1,"MtxMarbleStatue",23905,"",47738,5000,5000,[3],[23752],"","",""
-2,"MtxEncaseInCrystal",15612,"",47740,3000,3000,"[1,2,3,4,5,6]",[23752],"","",""
-3,"MtxPrisonerPenitentBackAttachment",24970,200,"",2000,2000,[],[],1,"",""
-4,"MtxWendigoCrownOfHorns",26043,"","",5000,5000,"[1,2,3,4,5,6]",[],1,1493,1
-5,"MtxArbiterOfAshWaypointEffect","","","",0,0,"[1,2,3,4,5,6]",[],1,1480,1
-6,"MtxFireWaypointEffect","","","",0,0,[],[],1,1605,1
-7,"MtxIceWaypointEffect","","","",0,0,[],[],1,1606,1
+0,"MtxKnightLord",15432,"",47789,3000,5000,[3],[23753],"","",""
+1,"MtxMarbleStatue",23906,"",47788,5000,5000,[3],[23753],"","",""
+2,"MtxEncaseInCrystal",15613,"",47790,3000,3000,"[1,2,3,4,5,6]",[23753],"","",""
+3,"MtxPrisonerPenitentBackAttachment",24973,200,"",2000,2000,[],[],1,"",""
+4,"MtxWendigoCrownOfHorns",26047,"","",5000,5000,"[1,2,3,4,5,6]",[],1,1494,1
+5,"MtxArbiterOfAshWaypointEffect","","","",0,0,"[1,2,3,4,5,6]",[],1,1481,1
+6,"MtxFireWaypointEffect","","","",0,0,[],[],1,1606,1
+7,"MtxIceWaypointEffect","","","",0,0,[],[],1,1607,1

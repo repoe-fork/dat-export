@@ -11,4 +11,5 @@ type GraphicalItemExchange {
   ButtonLabel: ClientStrings2
   _: rid
   _: i32
+  _: rid
 }

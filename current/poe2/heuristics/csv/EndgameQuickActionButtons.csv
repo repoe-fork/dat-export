@@ -1,11 +1,13 @@
-"rownum","Id","QuickUseIcon","Description","ButtonArt","SoundEffectImpact","SoundEffectStart","bool_72","f32_73","i32_77"
-0,"Breach_Reveal","Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemIconBreachstone",598,"Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemButton",1406,1405,"",1,0
-1,"Forest_Reveal","Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemIconRitualKey",599,"Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemButton",1422,"","",1,0
-2,"Ocean_Reveal","Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemIconLogbook",600,"Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemButton",1409,1408,"",1,0
-3,"Tower_Reveal","",601,"Art/2DArt/UIImages/InGame/TowerActivationButton/TowerActivationButton",1349,1348,1,0.75,0
-4,"Build_Conqueors_Castle","Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasIconConstruct",1184,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60
-5,"View_Conqueors_Castle","Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasIconVisit",1185,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60
-6,"Station_Conquerors_Commander","Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasIconDefend",1421,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60
-7,"Replace_Conquerors_Commander_0","Art/2DArt/UIImages/InGame/Conquerors/CommanderButtonIconAlthea",1422,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60
-8,"Replace_Conquerors_Commander_1","Art/2DArt/UIImages/InGame/Conquerors/CommanderButtonIconVandros",1422,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60
-9,"Replace_Conquerors_Commander_2","Art/2DArt/UIImages/InGame/Conquerors/CommanderButtonIconCastrian",1422,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60
+"rownum","Id","QuickUseIcon","Description","ButtonArt","SoundEffectImpact","SoundEffectStart","bool_72","f32_73","i32_77","bool_81","string_82","string_82 (French)","string_82 (German)","string_82 (Japanese)","string_82 (Korean)","string_82 (Portuguese)","string_82 (Russian)","string_82 (Spanish)","string_82 (Thai)","string_82 (Traditional Chinese)"
+0,"Breach_Reveal","Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemIconBreachstone",598,"Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemButton",1407,1406,"",1,0,"","","","","","","","","","",""
+1,"Forest_Reveal","Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemIconRitualKey",599,"Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemButton",1423,"","",1,0,"","","","","","","","","","",""
+2,"Ocean_Reveal","Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemIconLogbook",600,"Art/2DArt/UIImages/InGame/MapQuickUseButton/QuickUseItemButton",1410,1409,"",1,0,"","","","","","","","","","",""
+3,"Tower_Reveal","",601,"Art/2DArt/UIImages/InGame/TowerActivationButton/TowerActivationButton",1350,1349,1,0.75,0,"","","","","","","","","","",""
+4,"Build_Conqueors_Castle","Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasIconConstruct",1184,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60,"","","","","","","","","","",""
+5,"View_Conqueors_Castle","Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasIconVisit",1185,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60,"","","","","","","","","","",""
+6,"Station_Conquerors_Commander","Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasIconDefend",1421,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60,"","","","","","","","","","",""
+7,"Replace_Conquerors_Commander_0","Art/2DArt/UIImages/InGame/Conquerors/CommanderButtonIconAlthea",1422,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60,"","","","","","","","","","",""
+8,"Replace_Conquerors_Commander_1","Art/2DArt/UIImages/InGame/Conquerors/CommanderButtonIconVandros",1422,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60,"","","","","","","","","","",""
+9,"Replace_Conquerors_Commander_2","Art/2DArt/UIImages/InGame/Conquerors/CommanderButtonIconCastrian",1422,"Art/2DArt/UIImages/InGame/MapQuickUseButton/CoWAtlasButton","","","",1,60,"","","","","","","","","","",""
+10,"Use_Weapon_Of_Castle_Destruction","",1450,"","","","",1,-120,1,"Fire Weapon","Faire tirer l'arme","Waffe abfeuern","兵器を発射する","무기 발사","Arma de Fogo","Выстрелить из оружия","Disparar arma","ยิงอาวุธทำลายล้าง","發射武器"
+11,"Apply_Weapon_Of_Castle_Destruction","",1451,"","","","",1,-120,1,"Destroy Castle","Détruire le Château","Burg zerstören","城を破壊する","성 파괴","Destruir Castelo","Уничтожить замок","Destruir castillo","ทำลายคฤหาสน์","摧毀城堡"

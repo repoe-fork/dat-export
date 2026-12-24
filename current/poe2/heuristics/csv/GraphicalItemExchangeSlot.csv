@@ -11,8 +11,9 @@
 9,3,1,126,0,0,2,4,181,359,78,1,"",[],"",1,"",1
 10,4,0,129,0,0,2,3,190,176,78,1,"",[17],"Art/2DArt/UIImages/InGame/UniqueExchange/5/Glow",0,"item_inserted",""
 11,4,1,130,0,0,2,4,190,137,78,1,"",[],"",1,"",1
-12,5,0,129,2,0,2,3,32,240,78,1,"",[21],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x3Glow",0,"item_1_inserted",""
-13,5,1,129,4,0,2,3,228,173,78,1,"",[22],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x3Glow",0,"item_2_inserted",""
-14,5,2,129,6,0,2,3,427,240,78,1,"",[23],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x3Glow",0,"item_3_inserted",""
-15,5,3,129,0,3,2,1,228,451,78,1,"",[24],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x1Glow",0,"item_4_inserted",""
-16,5,4,130,0,0,2,2,228,587,78,1,"",[],"",1,"output_inserted",1
+12,5,0,134,0,0,2,3,32,240,78,1,"",[21],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x3Glow",0,"item_1_inserted",""
+13,5,1,134,2,0,2,3,228,173,78,1,"",[22],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x3Glow",0,"item_2_inserted",""
+14,5,2,134,4,0,2,3,427,240,78,1,"",[23],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x3Glow",0,"item_3_inserted",""
+15,5,3,134,0,3,2,1,228,451,78,1,"",[24],"Art/2DArt/UIImages/InGame/UniqueExchange/6/2x1Glow",0,"item_4_inserted",""
+16,6,0,136,0,0,2,3,181,359,78,1,"",[31],"",0,"item_inserted",""
+17,6,1,137,0,0,2,3,181,359,78,1,"",[],"Art/2DArt/UIImages/InGame/UniqueExchange/4/Glow",1,"",1

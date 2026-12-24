@@ -7,7 +7,7 @@
 5,"Explosion","Explosion","Explosion","Explosion","爆発","폭파","Explosão","Взрыв","Explosión","ระเบิด","爆炸",1,1,1
 6,"FirstForm","First Form","Première forme","Erste Form","第一形態","1차 형태","Primeira Forma","Первая форма","Primera forma","ร่างแรก","第一型態",1,1,1
 7,"SecondForm","Second Form","Deuxième forme","Zweite Form","第二形態","2차 형태","Segunda Forma","Вторая форма","Segunda forma","ร่างสอง","第二型態",1,1,1
-8,"InitialStrike","Initial Strike","Frappe initiale","Erstschlag","第一ストライク","최초 타격","Golpe Inicial","Первый удар","Golpe inicial","ฟาดเริ่มแรก","首次打擊",1,1,1
+8,"InitialStrike","Initial Strike","Frappe initiale","Primärer Schlag","第一ストライク","최초 타격","Golpe Inicial","Первый удар","Golpe inicial","ฟาดเริ่มแรก","首次打擊",1,1,1
 9,"FinalStrike","Final Strike","Frappe finale","Finaler Schlag","最終ストライク","최후 타격","Golpe Final","Завершающий удар","Golpe final","ฟาดสุดท้าย","最終打擊",1,1,1
 10,"DamageOverTime","Damage over Time","Dégâts sur la durée","Schaden über Zeit","継続ダメージ","지속 피해","Dano Degenerativo","Постепенный урон","Daño degenerativo","ความเสียหายต่อเนื่อง","持續傷害",1,1,1
 11,"Beam","Beam","Rayon","Strahl","ビーム","광선","Feixe","Луч","Haz","ลำแสง","射線",1,1,1
@@ -43,7 +43,7 @@
 41,"Buff","Buff","Effet bénéfique","Stärkung","バフ","버프","Bônus","Положительный эффект","Efecto beneficioso","บัฟ","增益效果",1,1,1
 42,"HowlBuff","Howl Buff","Effet bénéfique de hurlement","Heulen-Stärkung","ハウルバフ","울부짖음 버프","Bônus de Uivo","Положительный эффект воя","Efecto del aullido","บัฟหอน","嚎叫增益",1,1,1
 43,"Hoofbeat","[DNT-UNUSED] Hoofbeat","[DNT-UNUSED] Hoofbeat","[DNT-UNUSED] Hoofbeat","[DNT-UNUSED] Hoofbeat","[DNT-UNUSED] Hoofbeat","WIP","[DNT-UNUSED] Hoofbeat","[DNT-UNUSED] Hoofbeat","DNT","[DNT-UNUSED] Hoofbeat",1,1,1
-44,"Crystal","Crystal","Cristal","Kristall","結晶","수정","Cristal","Кристалл","Cristal","ผลึก","水晶",1,1,1
+44,"Crystal","Crystal","Cristal","Kristall","結晶","수정","Cristal","Кристалл","Cristal","ผลึก","冰晶",1,1,1
 45,"FireRain","Fire Rain","Pluie de feu","Feuerregen","火の雨","불의 비","Chuva de Fogo","Огненный дождь","Lluvia de fuego","ฝนไฟ","火焰之雨",1,1,1
 46,"ChaosRain","Chaos Rain","Pluie de chaos","Chaosregen","混沌の雨","카오스의 비","Chuva de Caos","Дождь хаоса","Lluvia de caos","ฝนเคออส","混沌之雨",1,1,1
 47,"Slam","Slam","Fracas","Hieb","スラム","강타","Pancada","Мощный удар","Embate","ทุบ","重擊",1,1,1
@@ -116,7 +116,7 @@
 114,"Spin","Spin","Rotation","Drehen","スピン","회전","Giro","Вращение","Girar","หมุน","迴旋",1,1,1
 115,"Stab","Stab","Perforation","Stechen","スタブ","찌르기","Apunhalar","Укол","Apuñalar","แทง","刺擊",1,1,1
 116,"SecondSlash","Second Slash","Deuxième taillade","Zweiter Schlag","第二スラッシュ","2차 베기","Corte Secundário","Второй удар","Segundo corte","ฟันที่สอง","二度斬擊",1,1,1
-117,"Whirlwind","Whirlwind","Tourbillon","Wirbelwind","ワールウィンド","와류","Redemoinho","Вихрь","Remolino","ลมวน","旋風",1,1,1
+117,"Whirlwind","Whirlwind","Tourbillon","Wirbelwind","ワールウィンド","와류","Redemoinho","Вихрь","Remolino","ลมกรด","旋風",1,1,1
 118,"StrongExplosion","Strong Explosion","Explosion violente","Starke Explosion","強い爆発","강한 폭발","Explosão Forte","Сильный взрыв","Explosión fuerte","ระเบิดแรงกล้า","強力爆炸",1,1,1
 119,"Fireball","Fireball","Boule de feu","Feuerball","ファイヤーボール","화염구","Bola de Fogo","Огненный шар","Bola de fuego","บอลไฟ","火球",1,1,1
 120,"Wall1","Wall 1","Mur 1","Mauer 1","壁 1","벽 1","Parede 1","Стена 1","Muro 1","กำแพง 1","牆壁1",1,1,1
@@ -143,8 +143,8 @@
 141,"AnimatedWeaponMaceSlam","Slam (Mace)","Fracas (Masse)","Hieb (Streitkolben)","スラム (メイス )","강타 (철퇴)","Pancada (Maça)","Мощный удар (Булава)","Embate (maza)","การทุบ (กระบอง)","重擊(錘)",1,1,1
 142,"AnimatedWeaponStaffSpin","Sweep (Quarterstaff)","Balayage (Bâton de combat)","Schwung (Kampfstab)","スウィープ (クォータースタッフ )","휩쓸기 (육척봉)","Varrida (Bastão)","Взмах (Боевой посох)","Barrido (bastón)","การเหวี่ยง (ไม้พลองวรยุทธ์)","橫掃(細杖)",1,1,1
 143,"AnimatedWeaponTalismanRake","Rake (Talisman)","Râtissage (Talisman)","Beharken (Talisman)","レイク (タリスマン)","갈퀴질 (부적)","Estraçalhar (Talismã)","Выпад (Талисман)","Tajo (talismán)","ตะปบ (เครื่องราง)","撕扯(魔符)",1,1,1
-144,"AnimatedWeaponSwordEcho","Echo Slash (Sword)","Echo Slash (Sword)","Echo-Stich (Schwert)","エコーする斬撃 (剣)","메아리 베기 (검)","Corte de Eco (Espada)","Echo Slash (Sword)","Corte resonante (espada)","Echo Slash (Sword)","迴響斬擊(劍)",1,1,1
-145,"AnimatedWeaponDaggerStab","Defile (Dagger)","Defile (Dagger)","Schänden (Dolch)","冒涜 (短剣)","더럽히기 (단검)","Mácula (Adaga)","Defile (Dagger)","Profanar (daga)","Defile (Dagger)","玷污(匕首)",1,1,1
+144,"AnimatedWeaponSwordEcho","Echo Slash (Sword)","Echo Slash (Sword)","Echo-Stich (Schwert)","エコーする斬撃 (剣)","메아리 베기 (검)","Corte de Eco (Espada)","Эхо-удар (Меч)","Corte resonante (espada)","ฟันสะท้อน (ดาบ)","迴響斬擊(劍)",1,1,1
+145,"AnimatedWeaponDaggerStab","Defile (Dagger)","Defile (Dagger)","Schänden (Dolch)","冒涜 (短剣)","더럽히기 (단검)","Mácula (Adaga)","Осквернение (Кинжал)","Profanar (daga)","ก่อมลทิน (มีด)","玷污(匕首)",1,1,1
 146,"Pustules","Pustules","Pustules","Pusteln","膿疱","농포","Pústulas","Пустулы","Pústulas","ตุ่มพิษ","膿包",1,1,1
 147,"Enraged","Enraged","Enragé","Wütend","激怒状態","격앙됨","Enfurecido","Исступление","Enfurecido","คลั่ง","狂怒",1,1,1
 148,"Orb","Orb","Orbe","Sphäre","オーブ","보주","Orbe","Сфера","Orbe","ลูกแก้ว","球體",1,1,1

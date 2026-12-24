@@ -785,7 +785,7 @@
 783,"MournersPathVaseLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 784,"MastodonBadlandsEffigyLandmarkActive",2,2,"","",250,0,"Fossilised Memorial","Monument fossilisé","Versteinerte Gedenkstätte","化石化した記念碑","화석화된 기념비","Memorial Fossilizado","Окаменевший памятник","Monumento fosilizado","อนุสรณ์ฟอสซิล","化石紀念品",2,0
 785,"MastodonBadlandsEffigyLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-786,"OldForestWitchHutLandmarkActive",2,2,"","",250,0,"Areagne's Hut","Cabane d'Aréagne","Areagnes Hütte","アリアグネの小屋","아리아그네의 오두막","Cabana de Areagne","Хижина Ареагны","Cabaña de Areagne","กระท่อมของอาเรียกน์","艾列格尼的小屋",2,0
+786,"OldForestWitchHutLandmarkActive",2,2,"","",250,0,"Areagne's Hut","Cabane d'Aréagne","Areagnes Hütte","アリアグネの小屋","아리아그네의 오두막","Cabana de Areagne","Хижина Ареагны","Cabaña de Areagne","กระท่อมของอาเรียกน์","阿瑞涅的小屋",2,0
 787,"OldForestWitchHutLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 788,"LostCityOfKethShrineLandmarkActive",2,2,"","",250,0,"Abandoned Prayer","Prière abandonnée","Verlassene Gebetsstätte","放棄された祈り","버려진 기도","Prece Abandonada","Заброшенная святыня","Plegaria abandonada","บทภาวนาที่ถูกทอดทิ้ง","遺棄祈禱",2,0
 789,"LostCityOfKethShrineLandmarkInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -929,7 +929,7 @@
 927,"G4_8b_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 928,"P2_7_WellActive",2,2,"","",250,0,"","","","","","","","","","",2,0
 929,"P2_7_WellInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-930,"AbyssWellOfSouls",2,2,"","",250,0,"The Well of Souls","Le Puits des âmes","Der Brunnen der Seelen","魂の井戸","영혼의 우물","O Poço das Almas","Колодец душ","El pozo de las almas","บ่อวิญญาณ","靈魂深井",2,0
+930,"AbyssWellOfSouls",2,2,"","",250,0,"The Well of Souls","Le Puits des âmes","Der Brunnen der Seelen","魂の井戸","영혼의 우물","O Poço das Almas","Колодец душ","El pozo de las almas","บ่อวิญญาณ","靈魂之井",2,0
 931,"P2_1_TitansHeadAnvilActive",2,2,"","",250,0,"Titan's Head Anvil","Enclume de la Tête de Titan","Titanenkopf-Amboss","タイタンの頭の金床","거신의 머리 모루","Bigorna da Cabeça do Titã","Наковальня из головы Титана","Yunque de cabeza de titán","ทั่งหัวไททัน","泰坦之首鐵砧",2,0
 932,"P2_1_TitansHeadAnvilInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 933,"AtlasAnomalyEzomyte",2,2,1,1,250,0,"Draiocht Hengestone","Pierre de cromlech Draiocht","Draíocht-Henge-Stein","ドリオクトのヘンジストーン","Draiocht Hengestone","Pedra-henge Draíocht","Хендж Дриохт","Megalito de la Draiocht","วงศิลาดรีออกต์","魔幻石陣",2,0
@@ -1056,7 +1056,7 @@
 1054,"G5_6_RareBeastsInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1055,"G5_4_BossActive",2,2,"","",250,0,"Stage of Debauchery","Scène de débauche","Bühne der Ausschweifung","退廃の舞台","방탕의 무대","Palco da Devassidão","Театр распутства","Escenario de depravación","เวทีต่ำทราม","放蕩舞台",2,0
 1056,"G5_4_BossInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-1057,"G5_4_DominatrixActive",2,2,"","",250,0,"Madam's Quarters","Quartiers de la maquerelle","Gemächer der Madame","女主人の私室","부인의 숙소","Alojamentos da Cafetina","Покои мадам","Aposentos de la madama","ห้องคุณนาย","女士寢宮",2,0
+1057,"G5_4_DominatrixActive",2,2,"","",250,0,"Madam's Quarters","Quartiers de la Maquerelle","Gemächer der Madame","女主人の私室","부인의 숙소","Alojamentos da Cafetina","Покои мадам","Aposentos de la madama","ห้องคุณนาย","女士寢宮",2,0
 1058,"G5_4_DominatrixInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1059,"G5_9_MazeActive",2,2,"","",250,0,"Hedge Maze","Labyrinthe de haies","Heckenlabyrinth","生垣の迷路","장벽 미로","Labirinto de Sebes","Лабиринт из живой изгороди","Laberinto de setos","เขาวงกตพุ่มไม้","樹籬迷宮",2,0
 1060,"G5_9_MazeInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -1210,9 +1210,9 @@
 1208,"G2_10_1_RashidaInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1209,"CorruptedPrecursorBeacon",2,2,"","",250,0,"Corrupted Precursor Beacon","Corrupted Precursor Beacon","Verderbtes Wegbereiter-Leuchtfeuer","穢れの先人のビーコン","타락한 선도자 봉화","Farol Precursor Corrompido","Осквернённый маяк Предтеч","Faro precursor corrupto","สัญญาณไฟก่อนกาลอาบมลทิน","腐化先行者烽塔",2,0
 1210,"ConquerorsEncounterInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-1211,"ConquerorsCraftingBench",2,2,"","",250,0,"Reforging Bench","Reforging Bench","Umschiedewerkbank","リフォージベンチ","재련 작업대","Bancada de Reforja","Верстак для перековки","Mesa de reforja","โต๊ะหลอม","鑄匠台",2,0
+1211,"ConquerorsCraftingBench",2,2,"","",250,0,"Reforging Bench","Reforging Bench","Umschiedewerkbank","リフォージベンチ","재련 작업대","Bancada de Reforja","Верстак для перековки","Mesa de reforja","โต๊ะหลอม","重鑄台",2,0
 1212,"G1_7_KnightGraveActive",2,2,"","",250,0,"Knight's Grave","Knight's Grave","Rittergrab","騎士の墓","기사의 무덤","Túmulo do Cavaleiro","Могила рыцаря","Tumba del caballero","หลุมศพอัศวิน","騎士之墓",2,0
-1213,"ConquerorsOghamPrisonTreasuryActive",2,2,"","",250,0,"Treasury Vault","Treasury Vault","Schatzkammer","宝物庫","보물 창고 금고","Cofre do Acervo","Сокровищница","Sala del tesoro","ห้องพระคลังสมบัติ","寶庫",2,0
+1213,"ConquerorsOghamPrisonTreasuryActive",2,2,"","",250,0,"Treasury Vault","Treasury Vault","Schatzkammer","宝物庫","보물 창고 금고","Cofre do Acervo","Сокровищница","Sala del tesoro","คลังสมบัติ","寶庫",2,0
 1214,"ConquerorsOghamPrisonTreasuryInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1215,"G1_7_KnightGraveInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1216,"ConquerorsBossActive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -1221,13 +1221,13 @@
 1219,"G1_8_BloodBasinInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1220,"G1_4_DeadMessengerActive",2,2,"","",250,0,"Dead Courier","Dead Courier","Toter Kurier","息絶えた使者","죽은 배달부","Mensageiro Morto","Мёртвый посыльный","Mensajero muerto","ผู้ส่งข่าวที่สิ้นลม","死去的信使",2,0
 1221,"G1_4_DeadMessengerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-1222,"G1_5_AttackedCampActive",2,2,"","",250,0,"Tarnished Skeletons","Tarnished Skeletons","Verfärbte Skelette","くすんだ骸骨たち","변색된 해골들","Esqueletos Manchados","Tarnished Skeletons","Esqueletos dañados","โครงกระดูกมัวหมอง","鏽蝕骷髏",2,0
+1222,"G1_5_AttackedCampActive",2,2,"","",250,0,"Tarnished Skeletons","Tarnished Skeletons","Verfärbte Skelette","くすんだ骸骨たち","변색된 해골들","Esqueletos Manchados","Истёртые скелеты","Esqueletos dañados","โครงกระดูกมัวหมอง","鏽蝕骷髏",2,0
 1223,"G1_5_AttackedCampInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1224,"G1_13_1_FrostwolfActive",2,2,"","",250,0,"The Winter Henge","The Winter Henge","Das Winter-Henge","冬のストーンヘンジ","겨울 헨지","O Henge do Inverno","Зимний круг","Crómlech invernal","เฮนจ์เหมันต์","寒冬石陣",2,0
 1225,"G1_13_1_FrostwolfInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1226,"G2_4_1_MerchantRescueActive",2,2,"","",250,0,"Imperilled Merchant","Imperilled Merchant","Gefährdeter Händler","危機に瀕した商人","위험에 처한 상인","Comerciante em Perigo","Торговец в беде","Mercader en peligro","พ่อค้าประสบภัย","危難中的商人",2,0
 1227,"G2_4_1_MerchantRescueInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
-1228,"G2_10_2_SealedVampireActive",2,2,"","",250,0,"Entombed Acolyte","Entombed Acolyte","Begrabener Akolyth","墓に封じられた侍祭","매장된 조수","Acólito Sepultado","Entombed Acolyte","Acólito sepultado","ศิษย์ในหลุมศพ","遭封葬的侍僧",2,0
+1228,"G2_10_2_SealedVampireActive",2,2,"","",250,0,"Entombed Acolyte","Entombed Acolyte","Begrabener Akolyth","墓に封じられた侍祭","매장된 조수","Acólito Sepultado","Погребённый служитель","Acólito sepultado","ศิษย์ในหลุมศพ","遭封葬的侍僧",2,0
 1229,"G2_10_2_SealedVampireInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1230,"G2_5_1_OgTheManglerActive",2,2,"","",250,0,"Mangling Grounds","Mangling Grounds","Verstümmlergründe","めった切りの場","파괴의 터","Campos de Esquartejamento","Место истязаний","Terrenos de mutilación","ถิ่นทุบร่าง","撕裂之地",2,0
 1231,"G2_5_1_OgTheManglerInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
@@ -1243,3 +1243,7 @@
 1241,"G4_5_1_ChattersawInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
 1242,"G4_5_2_SealedVampireActive",2,2,"","",250,0,"Ichor of Isolation","Ichor of Isolation","Ichor der Isolation","孤絶の霊液","고립의 영액","Icor do Isolamento","Ichor of Isolation","Icor de aislamiento","โลหิตเดียวดาย","孤立靈液",2,0
 1243,"G4_5_2_SealedVampireInactive",2,2,"","",250,0,"","","","","","","","","","",2,0
+1244,"HideoutBigSnake",2,2,1,"",250,0,"","","","","","","","","","",2,0
+1245,"HideoutBigBird",2,2,1,"",250,0,"","","","","","","","","","",2,0
+1246,"ConquerorsCastleThrone",2,2,"","",250,0,"Throne","Throne","Thron","玉座","옥좌","Trono","Трон","Trono","บัลลังก์","王座",2,0
+1247,"ConquerorsVampireSpiritActivated",2,2,1,"",250,0,"","","","","","","","","","",2,0

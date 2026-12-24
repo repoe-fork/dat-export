@@ -9,4 +9,6 @@ type EndgameQuickActionButtons {
   _: bool
   _: f32
   _: i32
+  _: bool
+  _: string @localized
 }

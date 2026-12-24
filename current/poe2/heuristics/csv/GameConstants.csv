@@ -172,7 +172,7 @@
 170,"TrapBaseArmingTimeMs",400,1
 171,"TrapBaseExpirationDurationMs",0,1
 172,"TrapBaseDetectionRadius",16,1
-173,"TrapBaseLimit",5,1
+173,"TrapBaseLimit",7,1
 174,"LinkSkillMaxLinks",5,1
 175,"FortifiedDurationAfterBeingHitMs",4000,1
 176,"FortifiedLostRecentlyDurationMs",4000,1
@@ -246,7 +246,7 @@
 244,"HauntedMoreDamagingAilmentEffectOnSelf",10,1
 245,"BaseComboStacksDecayDelayMs",6000,1
 246,"SpectralShadePhysicalDamagePercentToConvertToChaos",100,1
-247,"ReapersTouchDuration",6,1
+247,"ReapersTouchDuration",15,1
 248,"ViperBiteIndicatorRange",80,1
 249,"ViperBiteIndicatorDelayMs",2000,1
 250,"FesteringWoundsPoisonMagnitude",2,1
@@ -256,3 +256,7 @@
 254,"SlamsDestroyCorpsesBloodGroundRadius",15,1
 255,"SlamsDestroyCorpsesBloodGroundBaseDurationMs",4000,1
 256,"ConquerorsCommanderStationingSupplyCost",20000,1
+257,"BatIdolSoulCorePercentageOfMaxLifeToBloodGroundDamagePerSecond",25,1
+258,"BatIdolSoulCoreBloodGroundDurationMs",4000,1
+259,"ElectrifiedImpaleExtractionBeamTargetRadius",80,1
+260,"ElectrifiedImpaleExtractionBeamDuration",200,1000

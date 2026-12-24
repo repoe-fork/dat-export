@@ -133,3 +133,7 @@
 131,"ConquerorsBench",15,2,1,"",4,"",31,"",[]
 132,"AssassinCoins1",75,4,"",1,1,"",31,"",[]
 133,"Uncutting",15,1,1,"",1,"",31,"",[]
+134,"UniqueExchange6Input",15,6,"","",4,1,31,"",[]
+135,"UniqueExchange6Output",15,2,1,"",4,1,31,"",[]
+136,"UniqueExchange7Input",15,2,1,"",4,1,31,"",[]
+137,"UniqueExchange7Output",15,2,1,"",4,1,31,"",[]

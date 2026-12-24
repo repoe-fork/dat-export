@@ -47,6 +47,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "AchievementOmenTypes": [
@@ -93,6 +97,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "14"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 14
     }
   ],
   "ActiveSettings": [
@@ -137,6 +145,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "348"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 348
     }
   ],
   "ActiveSkillType": [
@@ -463,6 +475,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "114"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 114
     }
   ],
   "ApplyDamageFunctions": [
@@ -509,6 +525,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "63"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 63
     }
   ],
   "ArchnemesisModsFromChestMods": [
@@ -573,6 +593,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "40"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 40
     }
   ],
   "ArrowSpearOverride": [
@@ -607,6 +631,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "88"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 88
     }
   ],
   "AtlasClassPassiveClasses": [
@@ -801,6 +829,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "28"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 28
     }
   ],
   "AudioCharacterClass": [
@@ -827,10 +859,20 @@
       "row_width": "108"
     }
   ],
+  "azmeriartvariations": [
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 72
+    }
+  ],
   "AzmeriFeatureRooms": [
     {
       "version": "4.2.0.1",
       "row_width": "41"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 41
     }
   ],
   "AzmeriWoodsDustType": [
@@ -847,6 +889,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "16"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 16
     }
   ],
   "BallisticBounceBehaviour": [
@@ -877,6 +923,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "365"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 365
     }
   ],
   "BattlePasses": [
@@ -1301,6 +1351,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "367"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 367
     }
   ],
   "BuffTemplates": [
@@ -1311,6 +1365,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "155"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 155
     }
   ],
   "BuffVisualOrbArt": [
@@ -1371,12 +1429,20 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "312"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 312
     }
   ],
   "BuffVisualsArtVariations": [
     {
       "version": "4.1.0.10.2",
       "row_width": "28"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 28
     }
   ],
   "BuffVisualSetEntries": [
@@ -1447,6 +1513,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "200"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 200
     }
   ],
   "CharacterCreationButton": [
@@ -1475,6 +1545,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "68"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 68
     }
   ],
   "CharacterMeleeSkills": [
@@ -1509,6 +1583,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "171"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 171
     }
   ],
   "CharacterPanelTabs": [
@@ -1581,6 +1659,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "40"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 40
     }
   ],
   "CharacterVariationGroups": [
@@ -1621,6 +1703,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "410"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 410
     }
   ],
   "ChooseOneUniqueNPCs": [
@@ -1645,12 +1731,20 @@
     {
       "version": "4.2.0.13",
       "row_width": "52"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 52
     }
   ],
   "ClientStrings2": [
     {
       "version": "4.1.0.10.2",
       "row_width": "52"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 52
     }
   ],
   "CloneShot": [
@@ -1767,6 +1861,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "77"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 77
     }
   ],
   "ConquerorsEndgameCastleBalance": [
@@ -1827,6 +1925,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "40"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 40
     }
   ],
   "ConquerorsRecruits": [
@@ -1881,12 +1983,20 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "310"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 310
     }
   ],
   "ConquerorsTroopVeterancy": [
     {
       "version": "1.0.0.2.4",
       "row_width": "16"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 24
     }
   ],
   "ConquerorsUnitLocation": [
@@ -2087,6 +2197,10 @@
     {
       "version": "4.5.1.1",
       "row_width": "56"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 56
     }
   ],
   "CurrencyExchangeCategories": [
@@ -2115,6 +2229,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "225"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 225
     }
   ],
   "CurrencyPerItemClassConditions": [
@@ -2167,6 +2285,10 @@
     {
       "version": "4.4.0.4",
       "row_width": "24"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 24
     }
   ],
   "DaemonSpawningData": [
@@ -2205,12 +2327,20 @@
     {
       "version": "4.5.0.2",
       "row_width": "98"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 98
     }
   ],
   "DamageHitEffects": [
     {
       "version": "4.1.0.10.2",
       "row_width": "44"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 44
     }
   ],
   "DamageParticleEffects": [
@@ -2457,6 +2587,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "111"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 110
     }
   ],
   "DuplicantVarieties": [
@@ -2633,6 +2767,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "97"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 97
     }
   ],
   "EndgameMapContentAddition": [
@@ -2793,12 +2931,20 @@
     {
       "version": "0.5.5.7",
       "row_width": "75"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 75
     }
   ],
   "EndgameQuickActionButtons": [
     {
       "version": "1.0.0.2.4",
       "row_width": "81"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 90
     }
   ],
   "EndgameQuickActionButtonsRequiredQuestFlags": [
@@ -2821,6 +2967,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "117"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 117
     }
   ],
   "EndgameSplinterInfoDisplay": [
@@ -2849,6 +2999,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "117"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 117
     }
   ],
   "EnvironmentTransitions": [
@@ -2875,6 +3029,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "105"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 105
     }
   ],
   "EssenceReplacementType": [
@@ -2899,12 +3057,20 @@
     {
       "version": "4.5.0.2",
       "row_width": "161"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 161
     }
   ],
   "EssenceStashTabLayout": [
     {
       "version": "4.1.0.10.2",
       "row_width": "65"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 65
     }
   ],
   "EssenceTargetItemCategories": [
@@ -2935,6 +3101,10 @@
     {
       "version": "4.1.0.11",
       "row_width": "223"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 223
     }
   ],
   "ExpandingPulse": [
@@ -3033,6 +3203,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "132"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 132
     }
   ],
   "Expedition2WarpingRuneStatToTag": [
@@ -3229,6 +3403,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "18"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 18
     }
   ],
   "FlavourTextDialogue": [
@@ -3247,6 +3425,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "12"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 12
     }
   ],
   "FragmentStashTabLayout": [
@@ -3269,6 +3451,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "16"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 16
     }
   ],
   "GameLogos": [
@@ -3281,6 +3467,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "12"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 12
     }
   ],
   "GameObjectTasksFromStats": [
@@ -3291,6 +3481,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "42"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 42
     }
   ],
   "GamepadButton": [
@@ -3347,6 +3541,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "146"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 146
     }
   ],
   "GemTags": [
@@ -3427,6 +3625,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "342"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 342
     }
   ],
   "GeometryChannel": [
@@ -3443,6 +3645,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "128"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 128
     }
   ],
   "GeometryTrigger": [
@@ -3453,6 +3659,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "234"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 234
     }
   ],
   "GiftWrapArtVariations": [
@@ -3471,6 +3681,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "20"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 20
     }
   ],
   "GoldInherentSkillPricesPerLevel": [
@@ -3487,6 +3701,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "64"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 64
     }
   ],
   "GoldRespecPrices": [
@@ -3539,6 +3757,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "298"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 298
     }
   ],
   "GrantedEffectsPerLevel": [
@@ -3549,6 +3771,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "120"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 120
     }
   ],
   "GrantedEffectStatSets": [
@@ -3559,12 +3785,20 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "125"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 125
     }
   ],
   "GrantedEffectStatSetsBooleanTemplates": [
     {
       "version": "1.0.0.2.4",
       "row_width": "24"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 24
     }
   ],
   "GrantedEffectStatSetsPerLevel": [
@@ -3575,6 +3809,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "180"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 180
     }
   ],
   "GrantedSkillSocketNumbers": [
@@ -3587,6 +3825,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "76"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 92
     }
   ],
   "GraphicalItemExchangeSlot": [
@@ -3597,6 +3839,10 @@
     {
       "version": "4.5.1.1",
       "row_width": "103"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 103
     }
   ],
   "GraphicalItemReceptacle": [
@@ -3615,6 +3861,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "148"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 148
     }
   ],
   "GraphicalItemReceptacleAdditionalButton": [
@@ -3627,6 +3877,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "96"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 96
     }
   ],
   "GroundEffects": [
@@ -3637,6 +3891,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "237"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 237
     }
   ],
   "GroundEffectTypes": [
@@ -3997,6 +4255,10 @@
     {
       "version": "0.5.5.7",
       "row_width": "173"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 173
     }
   ],
   "HideoutDoodadTags": [
@@ -4167,6 +4429,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "24"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 24
     }
   ],
   "Incursion2RoomPerLevel": [
@@ -4263,6 +4529,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "InterpolateBuffEffect": [
@@ -4291,6 +4561,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "59"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 59
     }
   ],
   "IslandCompleteFlags": [
@@ -4337,6 +4611,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "89"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 89
     }
   ],
   "ItemDisenchantValues": [
@@ -4393,6 +4671,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "283"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 283
     }
   ],
   "ItemisedVisualEffectExclusiveTypes": [
@@ -4453,6 +4735,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "196"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 196
     }
   ],
   "ItemVisualHeldBodyModel": [
@@ -4495,6 +4781,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "1033"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 1033
     }
   ],
   "ItemVisualReplacement": [
@@ -4541,6 +4831,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "93"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 93
     }
   ],
   "KeywordPopupModReference": [
@@ -4561,6 +4855,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "72"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 72
     }
   ],
   "KillstreakThresholds": [
@@ -4571,6 +4869,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "84"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 84
     }
   ],
   "KioskModeCharacterTutorials": [
@@ -4825,6 +5127,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "MapPinLogicTypes": [
@@ -5263,6 +5569,10 @@
     {
       "version": "4.5.5.1",
       "row_width": "42"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 42
     }
   ],
   "MinionCommands": [
@@ -5285,6 +5595,10 @@
     {
       "version": "4.2.0.1",
       "row_width": "66"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 66
     }
   ],
   "MinionType": [
@@ -5323,12 +5637,20 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "44"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 44
     }
   ],
   "MiscAnimatedArtVariations": [
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "MiscBeams": [
@@ -5339,12 +5661,20 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "52"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 52
     }
   ],
   "MiscBeamsArtVariations": [
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "MiscCooldowns": [
@@ -5361,6 +5691,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "58"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 58
     }
   ],
   "MiscEffectPacksArtVariations": [
@@ -5373,12 +5707,20 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "44"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 44
     }
   ],
   "MiscObjectsArtVariations": [
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "MiscParticles": [
@@ -5515,6 +5857,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "8"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 8
     }
   ],
   "ModGrantedSkills": [
@@ -5539,6 +5885,10 @@
     {
       "version": "4.5.5.1",
       "row_width": "693"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 693
     }
   ],
   "ModSellPriceTypes": [
@@ -5555,6 +5905,10 @@
     {
       "version": "4.3.0.1",
       "row_width": "41"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 41
     }
   ],
   "MonsterAggroAudio": [
@@ -5565,6 +5919,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "MonsterArmours": [
@@ -5627,6 +5985,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "28"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 28
     }
   ],
   "MonsterHeightBrackets": [
@@ -5639,6 +6001,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "44"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 44
     }
   ],
   "MonsterMapBossDifficulty": [
@@ -5669,6 +6035,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "53"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 53
     }
   ],
   "MonsterPacks": [
@@ -5683,6 +6053,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "227"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 227
     }
   ],
   "MonsterProjectileAttack": [
@@ -5693,6 +6067,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "27"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 27
     }
   ],
   "MonsterProjectileSpell": [
@@ -5703,6 +6081,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "42"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 42
     }
   ],
   "MonsterResistances": [
@@ -5749,6 +6131,10 @@
     {
       "version": "4.3.0.1",
       "row_width": "50"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 50
     }
   ],
   "MonsterVarieties": [
@@ -5775,6 +6161,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "1046"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 1046
     }
   ],
   "MonsterVarietiesArtVariations": [
@@ -5801,6 +6191,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "144"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 144
     }
   ],
   "MtxPreviewCameras": [
@@ -5823,6 +6217,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "69"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 69
     }
   ],
   "MtxTypes": [
@@ -5837,6 +6235,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "180"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 180
     }
   ],
   "MultiPartAchievementAreas": [
@@ -5869,6 +6271,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "66"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 66
     }
   ],
   "MusicCategories": [
@@ -6049,6 +6455,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "483"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 483
     }
   ],
   "NPCTalkCategory": [
@@ -6095,6 +6505,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "304"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 304
     }
   ],
   "NPCTalkMobileGroup": [
@@ -6117,6 +6531,10 @@
     {
       "version": "4.3.0.1",
       "row_width": "143"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 143
     }
   ],
   "NPCType": [
@@ -6153,6 +6571,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "113"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 113
     }
   ],
   "OngoingTriggerVariations": [
@@ -6195,6 +6617,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 56
     }
   ],
   "PassiveJewelNodeModifyingStats": [
@@ -6325,6 +6751,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "500"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 500
     }
   ],
   "PassiveSkillStatCategories": [
@@ -6397,12 +6827,20 @@
     {
       "version": "4.5.0.2",
       "row_width": "32"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 32
     }
   ],
   "PassiveSkillVariantTypes": [
     {
       "version": "4.5.0.2",
       "row_width": "10"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 10
     }
   ],
   "PassiveTreeDecorators": [
@@ -6465,6 +6903,10 @@
     {
       "version": "4.5.4.4",
       "row_width": "131"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 131
     }
   ],
   "PlacementLocationDialogue": [
@@ -6569,12 +7011,20 @@
     {
       "version": "4.3.0.1",
       "row_width": "368"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 368
     }
   ],
   "ProjectilesArtVariations": [
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "PVPTypes": [
@@ -6595,6 +7045,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "119"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 119
     }
   ],
   "QuestAchievements": [
@@ -6685,6 +7139,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "225"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 225
     }
   ],
   "QuestStaticRewards": [
@@ -6925,6 +7383,16 @@
     {
       "version": "4.5.2.1.2",
       "row_width": "256"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 272
+    }
+  ],
+  "rogueexilevisualarmouroverride": [
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 36
     }
   ],
   "Rulesets": [
@@ -7209,6 +7677,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "298"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 298
     }
   ],
   "ShrineSounds": [
@@ -7227,6 +7699,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "36"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 0
     }
   ],
   "SigilDisplay": [
@@ -7265,6 +7741,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "316"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 316
     }
   ],
   "SkillCraftingData": [
@@ -7283,6 +7763,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "SkillGemGoldPricePerLevel": [
@@ -7329,6 +7813,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "250"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 250
     }
   ],
   "SkillGemSearchTerms": [
@@ -7351,6 +7839,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "32"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 32
     }
   ],
   "SkillMineVariations": [
@@ -7451,6 +7943,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "81"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 81
     }
   ],
   "SocketableStashTabSubGroup": [
@@ -7513,6 +8009,10 @@
     {
       "version": "4.5.4.1",
       "row_width": "98"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 98
     }
   ],
   "SoulCoreStatCategories": [
@@ -7525,6 +8025,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "96"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 96
     }
   ],
   "SoulCoreTypes": [
@@ -7537,6 +8041,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "33"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 33
     }
   ],
   "SpawnAdditionalChestsOrClusters": [
@@ -7549,6 +8057,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "86"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 86
     }
   ],
   "specialareabonusmapstats": [
@@ -7579,12 +8091,20 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "48"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 48
     }
   ],
   "StandaloneBosses": [
     {
       "version": "4.5.0.2",
       "row_width": "53"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 53
     }
   ],
   "StandaloneOverride": [
@@ -7595,6 +8115,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "33"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 33
     }
   ],
   "StartingPassiveSkills": [
@@ -7753,6 +8277,10 @@
     {
       "version": "4.5.4.5",
       "row_width": "92"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 92
     }
   ],
   "Stats": [
@@ -7763,6 +8291,10 @@
     {
       "version": "4.4.0.1.3",
       "row_width": "106"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 106
     }
   ],
   "StatsAffectingGeneration": [
@@ -7841,6 +8373,10 @@
     {
       "version": "4.3.0.1",
       "row_width": "16"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 16
     }
   ],
   "SupportGems": [
@@ -7855,6 +8391,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "94"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 94
     }
   ],
   "SupportGemSocketedVisualIdentity": [
@@ -7895,6 +8435,10 @@
     {
       "version": "4.5.3.1",
       "row_width": "191"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 191
     }
   ],
   "TacticianTotemBuffs": [
@@ -7907,6 +8451,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "44"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 44
     }
   ],
   "TalismanMonsterMods": [
@@ -7967,6 +8515,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "44"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 44
     }
   ],
   "TencentAutoLootPetCurrenciesExcludable": [
@@ -7999,6 +8551,10 @@
     {
       "version": "4.3.1.2",
       "row_width": "76"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 76
     }
   ],
   "TieredCurrency": [
@@ -8015,6 +8571,10 @@
     {
       "version": "4.2.1.1",
       "row_width": "167"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 167
     }
   ],
   "TieredMicrotransactionsVisuals": [
@@ -8091,6 +8651,10 @@
     {
       "version": "1.0.0.2.4",
       "row_width": "388"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 388
     }
   ],
   "TotemDefenderVarieties": [
@@ -8153,6 +8717,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "20"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 20
     }
   ],
   "TryTheNewLeagueVersions": [
@@ -8281,6 +8849,10 @@
     {
       "version": "4.3.0.1",
       "row_width": "20"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 20
     }
   ],
   "UniqueJewelLimits": [
@@ -8327,6 +8899,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "83"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 83
     }
   ],
   "UniqueStashTypes": [
@@ -8435,6 +9011,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "56"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 56
     }
   ],
   "WieldableClasses": [
@@ -8457,6 +9037,10 @@
     {
       "version": "4.1.0.10.2",
       "row_width": "64"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 64
     }
   ],
   "WorldAreaLeagueChances": [
@@ -8509,6 +9093,10 @@
     {
       "version": "4.5.5.1",
       "row_width": "736"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 736
     }
   ],
   "WorldDescriptionButton": [
@@ -8541,6 +9129,10 @@
     {
       "version": "4.5.0.2",
       "row_width": "65"
+    },
+    {
+      "version": "1.0.1.1.2",
+      "row_width": 65
     }
   ],
   "WorldObjectDisplayedApplicableItems": [

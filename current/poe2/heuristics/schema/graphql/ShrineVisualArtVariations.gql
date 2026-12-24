@@ -1,6 +1,1 @@
-# Added 4.1
-type ShrineVisualArtVariations {
-  Shrine: Shrines @unique
-  _: i32
-  Visual: BuffVisuals
-}
+enum ShrineVisualArtVariations @indexing(first: 0) { _ }

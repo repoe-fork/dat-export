@@ -1,98 +1,98 @@
-"rownum","AffinityTier","Key","Id","AffinityType","Stat1","Stat2","Stat3","Stat4","Stat5","Stat6","Stat7","Value1","Value2","Value3","Value4","Value5","Value6","Value7"
-0,0,1,"Lesser Molten Affinity",0,42,139,942,"","","","",10,12,1,0,0,0,0
-1,0,2,"Lesser Glacial Affinity",1,49,141,943,"","","","",10,12,1,0,0,0,0
-2,0,3,"Lesser Fulmination Affinity",2,56,143,944,"","","","",10,12,1,0,0,0,0
-3,0,4,"Lesser Entropy Affinity",3,145,945,1048,"","","","",11,1,5,0,0,0,0
-4,0,5,"Lesser Impact Affinity",4,26,17238,29738,"","","","",12,20,1,0,0,0,0
-5,0,6,"Lesser Leadership Affinity",5,2059,477,17761,"","","","",12,12,8,0,0,0,0
-6,0,7,"Lesser Vitae Affinity",6,117,8817,440,"","","","",30,8,12,0,0,0,0
-7,0,8,"Lesser Anima Affinity",7,121,1065,124,"","","","",30,8,20,0,0,0,0
-8,0,9,"Lesser Resilience Affinity",8,111,110,18529,"","","","",12,100,2,0,0,0,0
-9,0,10,"Lesser Elusion Affinity",9,114,113,17273,"","","","",12,100,12,0,0,0,0
-10,0,11,"Lesser Aegis Affinity",10,129,128,134,"","","","",12,50,8,0,0,0,0
-11,0,12,"Lesser Menace Affinity",11,95,97,543,"","","","",10,15,8,0,0,0,0
-12,0,13,"Lesser Agility Affinity",12,19623,172,3194,"","","","",4,2,8,0,0,0,0
-13,0,14,"Lesser Influence Affinity",13,17984,29510,1899,"","","","",12,4,8,0,0,0,0
-14,0,15,"Lesser Assault Affinity",14,2519,70,22638,"","","","",8,2,8,0,0,0,0
-15,0,16,"Lesser Arcana Affinity",15,214,25,26050,"","","","",2,8,8,0,0,0,0
-16,0,17,"Lesser Defiance Affinity",16,136,9686,145,"","","","",8,14,11,0,0,0,0
-17,0,18,"Lesser Wasting Affinity",17,18758,18718,9690,"","","","",12,8,6,0,0,0,0
-18,0,19,"Lesser Bewitchment Affinity",18,1264,19087,2039,"","","","",-25,-8,10,0,0,0,0
-19,1,1,"Moderate Molten Affinity",0,942,3412,10627,42,27409,"","",1,-20,5,12,1,0,0
-20,1,2,"Moderate Scorching Affinity",0,942,3412,1314,200,7225,"","",1,-20,12,12,-5,0,0
-21,1,3,"Moderate Infernal Affinity",0,942,3412,20943,42,20686,"","",1,-20,20,12,1,0,0
-22,1,4,"Moderate Glacial Affinity",1,943,204,17766,199,29721,"","",1,20,20,12,1,0,0
-23,1,5,"Moderate Arctic Affinity",1,943,2511,197,3385,16528,"","",1,-20,20,30,2,0,0
-24,1,6,"Moderate Gelid Affinity",1,943,204,20943,49,20685,"","",1,20,20,12,1,0,0
-25,1,7,"Moderate Fulmination Affinity",2,944,3413,10629,56,29904,"","",1,-20,5,12,5,0,0
-26,1,8,"Moderate Static Affinity",2,944,3413,17572,3386,29800,"","",1,-20,20,20,1,0,0
-27,1,9,"Moderate Charged Affinity",2,944,3413,20943,56,20687,"","",1,-20,20,12,1,0,0
-28,1,10,"Moderate Entropy Affinity",3,945,145,27466,10985,21952,"","",1,13,23,11,1,0,0
-29,1,11,"Moderate Viscera Affinity",4,3390,26,9355,8419,29739,"","",25,12,12,12,1,0,0
-30,1,12,"Moderate Lancing Affinity",4,28853,26,7836,28301,28295,"","",4000,12,12,3,50,0,0
-31,1,13,"Moderate Subdual Affinity",4,18764,26,18763,23089,29742,"","",4,12,33,12,1,0,0
-32,1,14,"Moderate Crushing Affinity",4,18713,26,17238,21862,18941,"","",30,12,30,20,33,0,0
-33,1,15,"Moderate Osteomancy Affinity",4,29755,26,29507,29756,29807,"","",10,12,12,2,10,0,0
-34,1,16,"Moderate Root Affinity",4,26352,26,24369,24370,29508,"","",12,12,12,12,1,0,0
-35,1,17,"Moderate Leadership Affinity",5,154,3534,2058,2060,22389,"","",12,15,60,11,12,0,0
-36,1,18,"Moderate Horde Affinity",5,4235,605,23433,477,23433,"","",20,12,1,20,2,0,0
-37,1,19,"Moderate Bond Affinity",5,26296,21714,21540,22962,29801,"","",5,22,30,18,15,0,0
-38,1,20,"Moderate Adjuration Affinity",5,22249,26318,26317,22249,26321,"","",20,20,35,12,1,0,0
-39,1,21,"Moderate Vitae Affinity",6,440,118,8817,2327,29744,"","",30,4,10,25,1,0,0
-40,1,22,"Moderate Thirst Affinity",6,390,118,20383,2327,19130,"","",20,4,33,25,60,0,0
-41,1,23,"Moderate Hunger Affinity",6,18624,118,3165,8390,590,"","",33,4,2,30,12,0,0
-42,1,24,"Moderate Sanguimancy Affinity",6,17628,118,8817,2327,22613,"","",25,4,10,25,20,0,0
-43,1,25,"Moderate Anima Affinity",7,22614,122,1890,2709,29746,"","",12,4,8,8,1,0,0
-44,1,26,"Moderate Welling Affinity",7,391,122,20384,124,19129,"","",20,4,33,30,60,0,0
-45,1,27,"Moderate Satiety Affinity",7,18625,122,5885,8391,591,"","",33,4,2,30,12,0,0
-46,1,28,"Moderate Resilience Affinity",8,15456,111,3308,18523,29735,"","",12,16,30,30,150,0,0
-47,1,29,"Moderate Elusion Affinity",9,17273,114,17277,14114,29802,"","",16,16,1,30,2,0,0
-48,1,30,"Moderate Aegis Affinity",10,134,129,22025,18709,29733,"","",12,16,20,20,10,0,0
-49,1,31,"Moderate Initiative Affinity",11,28652,97,28306,95,29736,"","",15,20,12,15,200,0,0
-50,1,32,"Moderate Marksman Affinity",11,12217,97,95,29737,29918,"","",15,20,15,100,7,0,0
-51,1,33,"Moderate Reaper Affinity",11,29517,97,29516,18737,29518,"","",15,20,15,12,1,0,0
-52,1,34,"Moderate Skulking Affinity",11,28198,97,28197,95,28963,"","",15,20,15,12,200,0,0
-53,1,35,"Moderate Agility Affinity",12,172,11931,29909,22115,29808,"","",3,-5,1,8,1,0,0
-54,1,36,"Moderate Tumble Affinity",12,172,29749,29910,22272,29520,"","",3,12,1,10,1,0,0
-55,1,37,"Moderate Alacrity Affinity",12,172,18030,3194,29913,29914,"","",3,-10,10,5,10,0,0
-56,1,38,"Moderate Influence Affinity",13,29510,1899,29724,17984,17568,"","",6,12,11,16,12,0,0
-57,1,39,"Moderate Vigour Affinity",13,29510,1899,29511,17984,20299,"","",6,12,60,16,60,0,0
-58,1,40,"Moderate Morale Affinity",13,29510,1899,29512,17984,29725,"","",6,12,50,16,50,0,0
-59,1,41,"Moderate Enhancement Affinity",14,2519,1218,70,1218,1235,"","",14,1,4,2,1,0,0
-60,1,42,"Moderate Bastion Affinity",14,2503,18710,70,480,29751,"","",15,25,4,1,30,0,0
-61,1,43,"Moderate Berserk Affinity",14,18916,18905,18917,6915,29509,"","",5,2,6,3,6,0,0
-62,1,44,"Moderate Flow Affinity",14,20493,20040,70,29810,29804,"","",-20,20,4,4,1,0,0
-63,1,45,"Moderate Boast Affinity",14,11056,11060,13224,10077,29519,"","",20,12,1,20,8,0,0
-64,1,46,"Moderate Monument Affinity",14,22638,1812,28403,29514,4489,"","",12,6,6,12,1,0,0
-65,1,47,"Moderate Siege Affinity",15,8532,214,10477,18796,29754,"","",12,4,20,12,30,0,0
-66,1,48,"Moderate Slinger Affinity",15,18797,214,18798,25,7994,"","",15,4,15,12,1,0,0
-67,1,49,"Moderate Idolatry Affinity",15,26050,1811,29513,29515,23680,"","",12,6,6,12,1,0,0
-68,1,50,"Moderate Principle Affinity",15,18791,23442,23438,23439,23437,"","",12,12,20,12,20,0,0
-69,1,51,"Moderate Dispersion Affinity",16,139,942,3412,9686,29523,"","",15,1,-30,16,5,0,0
-70,1,52,"Moderate Insulation Affinity",16,141,943,2511,9686,29524,"","",15,1,-30,16,5,0,0
-71,1,53,"Moderate Conduction Affinity",16,143,944,3413,9686,29525,"","",15,1,-30,16,5,0,0
-72,1,54,"Moderate Order Affinity",16,145,945,16503,9686,25112,"","",13,1,-30,16,5,0,0
-73,1,55,"Moderate Virulence Affinity",17,3221,3218,9357,15596,18428,"","",20,12,8,-12,1,0,0
-74,1,56,"Moderate Anemia Affinity",17,8419,5060,9355,15596,19053,"","",8,12,8,-12,20,0,0
-75,1,57,"Moderate Bewitchment Affinity",18,22617,850,29920,1372,746,"","",12,12,-5,12,1,0,0
-76,1,58,"Moderate Ruination Affinity",18,19087,850,29723,1372,29722,"","",-15,12,-20,12,1,0,0
-77,1,59,"Moderate Liturgy Affinity",18,22617,2039,29719,1372,29922,"","",12,12,1,12,1,0,0
-78,2,1,"Greater Molten Affinity",0,139,3412,942,17448,22678,30031,9801,20,-33,1,10,1,4,1
-79,2,2,"Greater Glacial Affinity",1,141,204,943,17449,29729,1074,9802,20,33,1,10,1,12,1
-80,2,3,"Greater Fulmination Affinity",2,143,3413,944,17450,29731,29743,9803,20,-33,1,10,1,1,1
-81,2,4,"Greater Entropy Affinity",3,10985,145,945,17451,27466,29805,9804,11,17,1,11,37,1,1
-82,2,5,"Greater Impact Affinity",4,13627,17238,26,17447,17111,3308,9805,-50,40,20,10,20,30,1
-83,2,6,"Greater Leadership Affinity",5,2059,154,477,17761,29758,22389,23434,20,16,18,12,1,6,1
-84,2,7,"Greater Vitae Affinity",6,117,8817,440,20819,118,16446,29906,60,12,60,3,6,2,100
-85,2,8,"Greater Anima Affinity",7,121,1065,1890,29748,122,2709,29908,60,20,12,3,6,20,100
-86,2,9,"Greater Resilience Affinity",8,16572,110,716,18109,29522,18523,29806,20,200,1,300,20,50,6
-87,2,10,"Greater Elusion Affinity",9,13669,113,23298,17277,29915,14114,30030,30,200,10,2,5,50,400
-88,2,11,"Greater Aegis Affinity",10,19676,128,133,134,30029,7592,30028,15,100,20,16,-300,70,3
-89,2,12,"Greater Menace Affinity",11,97,543,84,95,29521,557,2009,25,12,20,12,333,200,1
-90,2,13,"Greater Agility Affinity",12,18030,5887,172,11931,716,19623,29803,-15,20,4,-10,1,6,1
-91,2,14,"Greater Influence Affinity",13,29726,17984,29727,29510,29728,1899,22604,-50,20,50,8,2,16,1
-92,2,15,"Greater Assault Affinity",14,2519,22638,84,4651,29911,29752,22603,16,16,20,12,1,1,1
-93,2,16,"Greater Arcana Affinity",15,25,26050,214,213,23359,30025,9367,16,16,8,16,4,7000,1
-94,2,17,"Greater Defiance Affinity",16,136,9686,946,15596,16504,11891,7838,12,20,1,-30,1,33,5
-95,2,18,"Greater Wasting Affinity",17,15596,9690,18758,19024,29740,29907,29741,-18,10,12,20,33,1,33
-96,2,19,"Greater Bewitchment Affinity",18,22617,1264,1372,29921,2039,29720,16117,15,-35,12,1,18,2,1
+"rownum","AffinityTier","Key","Id","Id (French)","Id (German)","Id (Japanese)","Id (Korean)","Id (Portuguese)","Id (Russian)","Id (Spanish)","Id (Thai)","Id (Traditional Chinese)","AffinityType","Stat1","Stat2","Stat3","Stat4","Stat5","Stat6","Stat7","Value1","Value2","Value3","Value4","Value5","Value6","Value7"
+0,0,1,"Lesser Molten Affinity","Lesser Molten Affinity","Geringe Affinität – Geschmolzen","溶融アフィニティー (下級)","하위 용암 친화력","Afinidade Ígnea Menor","Lesser Molten Affinity","Afinidad fundida menor","พลังประสาน Molten ชั้นต่ำ","低階熔火親和",0,42,139,942,"","","","",10,12,1,0,0,0,0
+1,0,2,"Lesser Glacial Affinity","Lesser Glacial Affinity","Geringe Affinität – Glazial","氷河アフィニティー (下級)","하위 빙하 친화력","Afinidade Glacial Menor","Lesser Glacial Affinity","Afinidad glacial menor","พลังประสาน Glacial ชั้นต่ำ","低階冰川親和",1,49,141,943,"","","","",10,12,1,0,0,0,0
+2,0,3,"Lesser Fulmination Affinity","Lesser Fulmination Affinity","Geringe Affinität – Wutausbruch","雷撃アフィニティー (下級)","하위 뇌전 친화력","Afinidade de Fulminação Menor","Lesser Fulmination Affinity","Afinidad de fulminación menor","พลังประสาน Fulmination ชั้นต่ำ","低階雷鳴親和",2,56,143,944,"","","","",10,12,1,0,0,0,0
+3,0,4,"Lesser Entropy Affinity","Lesser Entropy Affinity","Geringe Affinität – Entropie","崩壊アフィニティー (下級)","하위 엔트로피 친화력","Afinidade de Entropia Menor","Lesser Entropy Affinity","Afinidad de entropía menor","พลังประสาน Entropy ชั้นต่ำ","低階熵滅親和",3,145,945,1049,"","","","",11,1,5,0,0,0,0
+4,0,5,"Lesser Impact Affinity","Lesser Impact Affinity","Geringe Affinität – Einschlag","衝撃アフィニティー (下級)","하위 충격 친화력","Afinidade de Impacto Menor","Lesser Impact Affinity","Afinidad de impacto menor","พลังประสาน Impact ชั้นต่ำ","低階衝擊親和",4,26,17239,29744,"","","","",12,20,1,0,0,0,0
+5,0,6,"Lesser Leadership Affinity","Lesser Leadership Affinity","Geringe Affinität – Führung","統率アフィニティー (下級)","하위 통솔력 친화력","Afinidade de Liderança Menor","Lesser Leadership Affinity","Afinidad de liderazgo menor","พลังประสาน Leadership ชั้นต่ำ","低階領導親和",5,2060,477,17762,"","","","",12,12,8,0,0,0,0
+6,0,7,"Lesser Vitae Affinity","Lesser Vitae Affinity","Geringe Affinität – Laufbahn","生命アフィニティー (下級)","하위 활력 친화력","Afinidade de Vida Menor","Lesser Vitae Affinity","Afinidad vital menor","พลังประสาน Vitae ชั้นต่ำ","低階生命親和",6,117,8818,440,"","","","",30,8,12,0,0,0,0
+7,0,8,"Lesser Anima Affinity","Lesser Anima Affinity","Geringe Affinität – Seele","霊魂アフィニティー (下級)","하위 아니무스 친화력","Afinidade de Alma Menor","Lesser Anima Affinity","Afinidad de ánima menor","พลังประสาน Anima ชั้นต่ำ","低階靈魂親和",7,121,1066,124,"","","","",30,8,20,0,0,0,0
+8,0,9,"Lesser Resilience Affinity","Lesser Resilience Affinity","Geringe Affinität – Belastbarkeit","強靭アフィニティー (下級)","하위 탄력성 친화력","Afinidade de Resiliência Menor","Lesser Resilience Affinity","Afinidad de resiliencia menor","พลังประสาน Resilience ชั้นต่ำ","低階韌性親和",8,111,110,18530,"","","","",12,100,2,0,0,0,0
+9,0,10,"Lesser Elusion Affinity","Lesser Elusion Affinity","Geringe Affinität – Entkommen","回避アフィニティー (下級)","하위 도피 친화력","Afinidade de Evasão Menor","Lesser Elusion Affinity","Afinidad elusiva menor","พลังประสาน Elusion ชั้นต่ำ","低階閃避親和",9,114,113,17274,"","","","",12,100,12,0,0,0,0
+10,0,11,"Lesser Aegis Affinity","Lesser Aegis Affinity","Geringe Affinität – Obhut","防護アフィニティー (下級)","하위 비호 친화력","Afinidade de Égide Menor","Lesser Aegis Affinity","Afinidad de égida menor","พลังประสาน Aegis ชั้นต่ำ","低階神盾親和",10,129,128,134,"","","","",12,50,8,0,0,0,0
+11,0,12,"Lesser Menace Affinity","Lesser Menace Affinity","Geringe Affinität – Bedrohung","脅威アフィニティー (下級)","하위 위협 친화력","Afinidade de Ameaça Menor","Lesser Menace Affinity","Afinidad de amenaza menor","พลังประสาน Menace ชั้นต่ำ","低階威脅親和",11,95,97,543,"","","","",10,15,8,0,0,0,0
+12,0,13,"Lesser Agility Affinity","Lesser Agility Affinity","Geringe Affinität – Agilität","俊敏アフィニティー (下級)","하위 날렵함 친화력","Afinidade de Agilidade Menor","Lesser Agility Affinity","Afinidad de agilidad menor","พลังประสาน Agility ชั้นต่ำ","低階敏捷親和",12,19625,172,3195,"","","","",4,2,8,0,0,0,0
+13,0,14,"Lesser Influence Affinity","Lesser Influence Affinity","Geringe Affinität – Einfluss","威光アフィニティー (下級)","하위 영향력 친화력","Afinidade de Influência Menor","Lesser Influence Affinity","Afinidad de influencia menor","พลังประสาน Influence ชั้นต่ำ","低階影響親和",13,17985,29516,1900,"","","","",12,4,8,0,0,0,0
+14,0,15,"Lesser Assault Affinity","Lesser Assault Affinity","Geringe Affinität – Angriff","攻撃アフィニティー (下級)","하위 습격 친화력","Afinidade de Ataque Menor","Lesser Assault Affinity","Afinidad de asalto menor","พลังประสาน Assault ชั้นต่ำ","低階突襲親和",14,2520,70,22639,"","","","",8,2,8,0,0,0,0
+15,0,16,"Lesser Arcana Affinity","Lesser Arcana Affinity","Geringe Affinität – Arkanes","秘術アフィニティー (下級)","하위 비전 친화력","Afinidade Arcana Menor","Lesser Arcana Affinity","Afinidad arcana menor","พลังประสาน Arcana ชั้นต่ำ","低階奧術親和",15,214,25,26054,"","","","",2,8,8,0,0,0,0
+16,0,17,"Lesser Defiance Affinity","Lesser Defiance Affinity","Geringe Affinität – Trotz","抵抗アフィニティー (下級)","하위 반항 친화력","Afinidade de Desafio Menor","Lesser Defiance Affinity","Afinidad de desafío menor","พลังประสาน Defiance ชั้นต่ำ","低階不屈親和",16,136,9687,145,"","","","",8,14,11,0,0,0,0
+17,0,18,"Lesser Wasting Affinity","Lesser Wasting Affinity","Geringe Affinität – Verwüstung","衰弱アフィニティー (下級)","하위 피폐 친화력","Afinidade de Assolamento Menor","Lesser Wasting Affinity","Afinidad de desgaste menor","พลังประสาน Wasting ชั้นต่ำ","低階凋零親和",17,18759,18719,9691,"","","","",12,8,6,0,0,0,0
+18,0,19,"Lesser Bewitchment Affinity","Lesser Bewitchment Affinity","Geringe Affinität – Verzauberung","呪術アフィニティー (下級)","하위 마술 친화력","Afinidade de Bruxaria Menor","Lesser Bewitchment Affinity","Afinidad de embrujo menor","พลังประสาน Bewitchment ชั้นต่ำ","低階巫幻親和",18,1265,19088,2040,"","","","",-25,-8,10,0,0,0,0
+19,1,1,"Moderate Molten Affinity","Moderate Molten Affinity","Mittlere Affinität – Geschmolzen","溶融アフィニティー (中級)","중위 용암 친화력","Afinidade Ígnea Moderada","Moderate Molten Affinity","Afinidad fundida moderada","พลังประสาน Molten ชั้นกลาง","中階熔火親和",0,942,3413,10628,42,27413,"","",1,-20,5,12,1,0,0
+20,1,2,"Moderate Scorching Affinity","Moderate Scorching Affinity","Mittlere Affinität – Sengend","灼熱アフィニティー (中級)","중위 작열 친화력","Afinidade Calcinante Moderada","Moderate Scorching Affinity","Afinidad abrasadora moderada","พลังประสาน Scorching ชั้นกลาง","中階灼熱親和",0,942,3413,1315,200,7226,"","",1,-20,12,12,-5,0,0
+21,1,3,"Moderate Infernal Affinity","Moderate Infernal Affinity","Mittlere Affinität – Höllisch","業火アフィニティー (中級)","중위 지옥불 친화력","Afinidade Infernal Moderada","Moderate Infernal Affinity","Afinidad infernal moderada","พลังประสาน Infernal ชั้นกลาง","中階煉獄親和",0,942,3413,20945,42,20688,"","",1,-20,20,12,1,0,0
+22,1,4,"Moderate Glacial Affinity","Moderate Glacial Affinity","Mittlere Affinität – Glazial","氷河アフィニティー (中級)","중위 빙하 친화력","Afinidade Glacial Moderada","Moderate Glacial Affinity","Afinidad glacial moderada","พลังประสาน Glacial ชั้นกลาง","中階冰川親和",1,943,204,17767,199,29727,"","",1,20,20,12,1,0,0
+23,1,5,"Moderate Arctic Affinity","Moderate Arctic Affinity","Mittlere Affinität – Arktisch","極寒アフィニティー (中級)","중위 한기 친화력","Afinidade Ártica Moderada","Moderate Arctic Affinity","Afinidad ártica moderada","พลังประสาน Arctic ชั้นกลาง","中階極地親和",1,943,2512,197,3386,16529,"","",1,-20,20,30,2,0,0
+24,1,6,"Moderate Gelid Affinity","Moderate Gelid Affinity","Mittlere Affinität – Eiskalt","氷結アフィニティー (中級)","중위 극한 친화력","Afinidade Gélida Moderada","Moderate Gelid Affinity","Afinidad gélida moderada","พลังประสาน Gelid ชั้นกลาง","中階冰冷親和",1,943,204,20945,49,20687,"","",1,20,20,12,1,0,0
+25,1,7,"Moderate Fulmination Affinity","Moderate Fulmination Affinity","Mittlere Affinität – Wutausbruch","雷撃アフィニティー (中級)","중위 뇌전 친화력","Afinidade de Fulminação Moderada","Moderate Fulmination Affinity","Afinidad de fulminación menor","พลังประสาน Fulmination ชั้นกลาง","中階雷鳴親和",2,944,3414,10630,56,29913,"","",1,-20,5,12,5,0,0
+26,1,8,"Moderate Static Affinity","Moderate Static Affinity","Mittlere Affinität – Statik","静電アフィニティー (中級)","중위 정전기 친화력","Afinidade Estática Moderada","Moderate Static Affinity","Afinidad de estática moderada","พลังประสาน Static ชั้นกลาง","中階靜電親和",2,944,3414,17573,3387,29806,"","",1,-20,20,20,1,0,0
+27,1,9,"Moderate Charged Affinity","Moderate Charged Affinity","Mittlere Affinität – Aufgeladen","帯電アフィニティー (中級)","중위 충전 친화력","Afinidade Carregada Moderada","Moderate Charged Affinity","Afinidad cargada moderada","พลังประสาน Charged ชั้นกลาง","中階充能親和",2,944,3414,20945,56,20689,"","",1,-20,20,12,1,0,0
+28,1,10,"Moderate Entropy Affinity","Moderate Entropy Affinity","Mittlere Affinität – Entropie","崩壊アフィニティー (中級)","중위 엔트로피 친화력","Afinidade de Entropia Moderada","Moderate Entropy Affinity","Afinidad de entropía moderada","พลังประสาน Entropy ชั้นกลาง","中階熵滅親和",3,945,145,27470,10986,21955,"","",1,13,23,11,1,0,0
+29,1,11,"Moderate Viscera Affinity","Moderate Viscera Affinity","Mittlere Affinität – Innereien","臓腑アフィニティー (中級)","중위 살덩이 친화력","Afinidade de Vísceras Moderada","Moderate Viscera Affinity","Afinidad de vísceras moderada","พลังประสาน Viscera ชั้นกลาง","中階內臟親和",4,3391,26,9356,8420,29745,"","",25,12,12,12,1,0,0
+30,1,12,"Moderate Lancing Affinity","Moderate Lancing Affinity","Mittlere Affinität – Durchbohrend","刺突アフィニティー (中級)","중위 자창 친화력","Afinidade de Lancetagem Moderada","Moderate Lancing Affinity","Afinidad de lanzada moderada","พลังประสาน Lancing ชั้นกลาง","中階貫穿親和",4,28857,26,7837,28305,28299,"","",4000,12,12,3,50,0,0
+31,1,13,"Moderate Subdual Affinity","Moderate Subdual Affinity","Mittlere Affinität – Unterwerfend","制圧アフィニティー (中級)","중위 진압 친화력","Afinidade de Sujeição Moderada","Moderate Subdual Affinity","Afinidad de subyugación moderada","พลังประสาน Subdual ชั้นกลาง","中階制服親和",4,18765,26,18764,23090,29748,"","",4,12,33,12,1,0,0
+32,1,14,"Moderate Crushing Affinity","Moderate Crushing Affinity","Mittlere Affinität – Zermalmend","粉砕アフィニティー (中級)","중위 타쇄 친화력","Afinidade de Devastação Moderada","Moderate Crushing Affinity","Afinidad aplastante moderada","พลังประสาน Crushing ชั้นกลาง","中階粉碎親和",4,18714,26,17239,21865,18942,"","",30,12,30,20,33,0,0
+33,1,15,"Moderate Osteomancy Affinity","Moderate Osteomancy Affinity","Mittlere Affinität – Osteomantie","骨術アフィニティー (中級)","중위 뼈점술 친화력","Afinidade de Osteomancia Moderada","Moderate Osteomancy Affinity","Afinidad de osteomancia moderada","พลังประสาน Osteomancy ชั้นกลาง","中階骨術親和",4,29761,26,29513,29762,29813,"","",10,12,12,2,10,0,0
+34,1,16,"Moderate Root Affinity","Moderate Root Affinity","Mittlere Affinität – Wurzeln","根茎アフィニティー (中級)","중위 뿌리 친화력","Afinidade de Raiz Moderada","Moderate Root Affinity","Afinidad de raíces moderada","พลังประสาน Root ชั้นกลาง","中階根源親和",4,26356,26,24372,24373,29514,"","",12,12,12,12,1,0,0
+35,1,17,"Moderate Leadership Affinity","Moderate Leadership Affinity","Mittlere Affinität – Führung","統率アフィニティー (中級)","중위 통솔력 친화력","Afinidade de Liderança Moderada","Moderate Leadership Affinity","Afinidad de liderazgo moderada","พลังประสาน Leadership ชั้นกลาง","中階領導親和",5,154,3535,2059,2061,22390,"","",12,15,60,11,12,0,0
+36,1,18,"Moderate Horde Affinity","Moderate Horde Affinity","Mittlere Affinität – Horde","大群アフィニティー (中級)","중위 떼 친화력","Afinidade de Horda Moderada","Moderate Horde Affinity","Afinidad de la horda moderada","พลังประสาน Horde ชั้นกลาง","中階群體親和",5,4236,605,23434,477,23434,"","",20,12,1,20,2,0,0
+37,1,19,"Moderate Bond Affinity","Moderate Bond Affinity","Mittlere Affinität – Bund","絆アフィニティー (中級)","중위 결속 친화력","Afinidade de Vínculo Moderada","Moderate Bond Affinity","Afinidad de vínculo moderada","พลังประสาน Bond ชั้นกลาง","中階羈絆親和",5,26300,21717,21543,22963,29807,"","",5,22,30,18,15,0,0
+38,1,20,"Moderate Adjuration Affinity","Moderate Adjuration Affinity","Mittlere Affinität – Beschwörung","号令アフィニティー (中級)","중위 포기 친화력","Afinidade de Adjuração Moderada","Moderate Adjuration Affinity","Afinidad de adjuración moderada","พลังประสาน Adjuration ชั้นกลาง","中階懇求親和",5,22250,26322,26321,22250,26325,"","",20,20,35,12,1,0,0
+39,1,21,"Moderate Vitae Affinity","Moderate Vitae Affinity","Mittlere Affinität – Laufbahn","生命アフィニティー (中級)","중위 활력 친화력","Afinidade de Vida Moderada","Moderate Vitae Affinity","Afinidad vital moderada","พลังประสาน Vitae ชั้นกลาง","中階生命親和",6,440,118,8818,2328,29750,"","",30,4,10,25,1,0,0
+40,1,22,"Moderate Thirst Affinity","Moderate Thirst Affinity","Mittlere Affinität – Durst","渇きアフィニティー (中級)","중위 갈증 친화력","Afinidade de Sede Moderada","Moderate Thirst Affinity","Afinidad de sed moderada","พลังประสาน Thirst ชั้นกลาง","中階渴望親和",6,390,118,20385,2328,19131,"","",20,4,33,25,60,0,0
+41,1,23,"Moderate Hunger Affinity","Moderate Hunger Affinity","Mittlere Affinität – Hunger","飢餓アフィニティー (中級)","중위 허기 친화력","Afinidade de Fome Moderada","Moderate Hunger Affinity","Afinidad de hambre moderada","พลังประสาน Hunger ชั้นกลาง","中階飢餓親和",6,18625,118,3166,8391,590,"","",33,4,2,30,12,0,0
+42,1,24,"Moderate Sanguimancy Affinity","Moderate Sanguimancy Affinity","Mittlere Affinität – Blutmagie","血術アフィニティー (中級)","중위 혈액술 친화력","Afinidade de Sanguimancia Moderada","Moderate Sanguimancy Affinity","Afinidad de sanguimancia moderada","พลังประสาน Sanguimancy ชั้นกลาง","中階血術親和",6,17629,118,8818,2328,22614,"","",25,4,10,25,20,0,0
+43,1,25,"Moderate Anima Affinity","Moderate Anima Affinity","Mittlere Affinität – Seele","霊魂アフィニティー (中級)","중위 아니무스 친화력","Afinidade de Alma Moderada","Moderate Anima Affinity","Afinidad de ánima moderada","พลังประสาน Anima ชั้นกลาง","中階靈魂親和",7,22615,122,1891,2710,29752,"","",12,4,8,8,1,0,0
+44,1,26,"Moderate Welling Affinity","Moderate Welling Affinity","Mittlere Affinität – Quellen","湧出アフィニティー (中級)","중위 용출 친화력","Afinidade Crescente Moderada","Moderate Welling Affinity","Afinidad de afloramiento moderada","พลังประสาน Welling ชั้นกลาง","中階湧動親和",7,391,122,20386,124,19130,"","",20,4,33,30,60,0,0
+45,1,27,"Moderate Satiety Affinity","Moderate Satiety Affinity","Mittlere Affinität – Sättigung","豊満アフィニティー (中級)","중위 포만감 친화력","Afinidade de Saciedade Moderada","Moderate Satiety Affinity","Afinidad de saciedad moderada","พลังประสาน Satiety ชั้นกลาง","中階飽足親和",7,18626,122,5886,8392,591,"","",33,4,2,30,12,0,0
+46,1,28,"Moderate Resilience Affinity","Moderate Resilience Affinity","Mittlere Affinität – Belastbarkeit","強靭アフィニティー (中級)","중위 탄력성 친화력","Afinidade de Resiliência Moderada","Moderate Resilience Affinity","Afinidad de resiliencia moderada","พลังประสาน Resilience ชั้นกลาง","中階韌性親和",8,15457,111,3309,18524,29741,"","",12,16,30,30,150,0,0
+47,1,29,"Moderate Elusion Affinity","Moderate Elusion Affinity","Mittlere Affinität – Entkommen","回避アフィニティー (中級)","중위 도피 친화력","Afinidade de Evasão Moderada","Moderate Elusion Affinity","Afinidad elusiva moderada","พลังประสาน Elusion ชั้นกลาง","中階閃避親和",9,17274,114,17278,14115,29808,"","",16,16,1,30,2,0,0
+48,1,30,"Moderate Aegis Affinity","Moderate Aegis Affinity","Mittlere Affinität – Obhut","防護アフィニティー (中級)","중위 비호 친화력","Afinidade de Égide Moderada","Moderate Aegis Affinity","Afinidad de égida moderada","พลังประสาน Aegis ชั้นกลาง","中階神盾親和",10,134,129,22028,18710,29739,"","",12,16,20,20,10,0,0
+49,1,31,"Moderate Initiative Affinity","Moderate Initiative Affinity","Mittlere Affinität – Initiative","先制アフィニティー (中級)","중위 선제공격 친화력","Afinidade de Iniciativa Moderada","Moderate Initiative Affinity","Afinidad de iniciativa moderada","พลังประสาน Initiative ชั้นกลาง","中階先手親和",11,28656,97,28310,95,29742,"","",15,20,12,15,200,0,0
+50,1,32,"Moderate Marksman Affinity","Moderate Marksman Affinity","Mittlere Affinität – Meisterschütze","射手アフィニティー (中級)","중위 지정사수 친화력","Afinidade de Atirador Moderada","Moderate Marksman Affinity","Afinidad del tirador moderada","พลังประสาน Marksman ชั้นกลาง","中階射手親和",11,12218,97,95,29743,29927,"","",15,20,15,100,7,0,0
+51,1,33,"Moderate Reaper Affinity","Moderate Reaper Affinity","Mittlere Affinität – Schnitter","死神アフィニティー (中級)","중위 수확자 친화력","Afinidade de Ceifador Moderada","Moderate Reaper Affinity","Afinidad del segador moderada","พลังประสาน Reaper ชั้นกลาง","中階收割親和",11,29523,97,29522,18738,29524,"","",15,20,15,12,1,0,0
+52,1,34,"Moderate Skulking Affinity","Moderate Skulking Affinity","Mittlere Affinität – Schleichen","潜伏アフィニティー (中級)","중위 은밀함 친화력","Afinidade Sorrateira Moderada","Moderate Skulking Affinity","Afinidad del merodeador moderada","พลังประสาน Skulking ชั้นกลาง","中階潛行親和",11,28202,97,28201,95,28967,"","",15,20,15,12,200,0,0
+53,1,35,"Moderate Agility Affinity","Moderate Agility Affinity","Mittlere Affinität – Agilität","俊敏アフィニティー (中級)","중위 날렵함 친화력","Afinidade de Agilidade Moderada","Moderate Agility Affinity","Afinidad de agilidad moderada","พลังประสาน Agility ชั้นกลาง","中階敏捷親和",12,172,11932,29918,22118,29814,"","",3,-5,1,8,1,0,0
+54,1,36,"Moderate Tumble Affinity","Moderate Tumble Affinity","Mittlere Affinität – Taumeln","転身アフィニティー (中級)","중위 구르기 친화력","Afinidade de Tombo Moderada","Moderate Tumble Affinity","Afinidad de rodamiento moderada","พลังประสาน Tumble ชั้นกลาง","中階翻滾親和",12,172,29755,29919,22273,29526,"","",3,12,1,10,1,0,0
+55,1,37,"Moderate Alacrity Affinity","Moderate Alacrity Affinity","Mittlere Affinität – Schnelligkeit","機敏アフィニティー (中級)","중위 기민성 친화력","Afinidade de Diligência Moderada","Moderate Alacrity Affinity","Afinidad de presteza moderada","พลังประสาน Alacrity ชั้นกลาง","中階迅捷親和",12,172,18031,3195,29922,29923,"","",3,-10,10,5,10,0,0
+56,1,38,"Moderate Influence Affinity","Moderate Influence Affinity","Mittlere Affinität – Einfluss","威光アフィニティー (中級)","중위 영향력 친화력","Afinidade de Influência Moderada","Moderate Influence Affinity","Afinidad de influencia moderada","พลังประสาน Influence ชั้นกลาง","中階影響親和",13,29516,1900,29730,17985,17569,"","",6,12,11,16,12,0,0
+57,1,39,"Moderate Vigour Affinity","Moderate Vigour Affinity","Mittlere Affinität – Kraft","活力アフィニティー (中級)","중위 원기 친화력","Afinidade de Vigor Moderada","Moderate Vigour Affinity","Afinidad de vigor moderada","พลังประสาน Vigour ชั้นกลาง","中階活力親和",13,29516,1900,29517,17985,20301,"","",6,12,60,16,60,0,0
+58,1,40,"Moderate Morale Affinity","Moderate Morale Affinity","Mittlere Affinität – Moral","士気アフィニティー (中級)","중위 사기 친화력","Afinidade de Moral Moderada","Moderate Morale Affinity","Afinidad de moral moderada","พลังประสาน Morale ชั้นกลาง","中階士氣親和",13,29516,1900,29518,17985,29731,"","",6,12,50,16,50,0,0
+59,1,41,"Moderate Enhancement Affinity","Moderate Enhancement Affinity","Mittlere Affinität – Verstärkung","増強アフィニティー (中級)","중위 향상 친화력","Afinidade de Melhoria Moderada","Moderate Enhancement Affinity","Afinidad de mejora moderada","พลังประสาน Enhancement ชั้นกลาง","中階強化親和",14,2520,1219,70,1219,1236,"","",14,1,4,2,1,0,0
+60,1,42,"Moderate Bastion Affinity","Moderate Bastion Affinity","Mittlere Affinität – Bastion","要塞アフィニティー (中級)","중위 보루 친화력","Afinidade de Bastião Moderada","Moderate Bastion Affinity","Afinidad de bastión moderada","พลังประสาน Bastion ชั้นกลาง","中階堡壘親和",14,2504,18711,70,480,29757,"","",15,25,4,1,30,0,0
+61,1,43,"Moderate Berserk Affinity","Moderate Berserk Affinity","Mittlere Affinität – Tobsucht","狂戦士アフィニティー (中級)","중위 광폭 친화력","Afinidade de Loucura Furiosa Moderada","Moderate Berserk Affinity","Afinidad de berserker moderada","พลังประสาน Berserk ชั้นกลาง","中階狂暴親和",14,18917,18906,18918,6916,29515,"","",5,2,6,3,6,0,0
+62,1,44,"Moderate Flow Affinity","Moderate Flow Affinity","Mittlere Affinität – Fluss","流転アフィニティー (中級)","중위 흐름 친화력","Afinidade de Fluxo Moderada","Moderate Flow Affinity","Afinidad de flujo moderada","พลังประสาน Flow ชั้นกลาง","中階流動親和",14,20495,20042,70,29816,29810,"","",-20,20,4,4,1,0,0
+63,1,45,"Moderate Boast Affinity","Moderate Boast Affinity","Mittlere Affinität – Prahlerei","豪語アフィニティー (中級)","중위 호령 친화력","Afinidade de Ostentação Moderada","Moderate Boast Affinity","Afinidad de jactancia moderada","พลังประสาน Boast ชั้นกลาง","中階誇耀親和",14,11057,11061,13225,10078,29525,"","",20,12,1,20,8,0,0
+64,1,46,"Moderate Monument Affinity","Moderate Monument Affinity","Mittlere Affinität – Monument","石碑アフィニティー (中級)","중위 기념물 친화력","Afinidade de Monumento Moderada","Moderate Monument Affinity","Afinidad de monumentos moderada","พลังประสาน Monument ชั้นกลาง","中階豐碑親和",14,22639,1813,28407,29520,4490,"","",12,6,6,12,1,0,0
+65,1,47,"Moderate Siege Affinity","Moderate Siege Affinity","Mittlere Affinität – Belagerung","攻城アフィニティー (中級)","중위 포위 친화력","Afinidade de Cerco Moderada","Moderate Siege Affinity","Afinidad de asedio moderada","พลังประสาน Siege ชั้นกลาง","中階攻城親和",15,8533,214,10478,18797,29760,"","",12,4,20,12,30,0,0
+66,1,48,"Moderate Slinger Affinity","Moderate Slinger Affinity","Mittlere Affinität – Schleuderer","投射アフィニティー (中級)","중위 팔매질 친화력","Afinidade de Fundeiro Moderada","Moderate Slinger Affinity","Afinidad del lanzador moderada","พลังประสาน Slinger ชั้นกลาง","中階投擲親和",15,18798,214,18799,25,7995,"","",15,4,15,12,1,0,0
+67,1,49,"Moderate Idolatry Affinity","Moderate Idolatry Affinity","Mittlere Affinität – Götzen","偶像崇拝アフィニティー (中級)","중위 우상 숭배 친화력","Afinidade de Idolatria Moderada","Moderate Idolatry Affinity","Afinidad de idolatría moderada","พลังประสาน Idolatry ชั้นกลาง","中階偶像親和",15,26054,1812,29519,29521,23681,"","",12,6,6,12,1,0,0
+68,1,50,"Moderate Principle Affinity","Moderate Principle Affinity","Mittlere Affinität – Grundsatz","真理アフィニティー (中級)","중위 원칙 친화력","Afinidade de Princípio Moderada","Moderate Principle Affinity","Afinidad de principios moderada","พลังประสาน Principle ชั้นกลาง","中階原則親和",15,18792,23443,23439,23440,23438,"","",12,12,20,12,20,0,0
+69,1,51,"Moderate Dispersion Affinity","Moderate Dispersion Affinity","Mittlere Affinität – Zerstreuung","拡散アフィニティー (中級)","중위 분산 친화력","Afinidade de Dispersão Moderada","Moderate Dispersion Affinity","Afinidad de dispersión moderada","พลังประสาน Dispersion ชั้นกลาง","中階消散親和",16,139,942,3413,9687,29529,"","",15,1,-30,16,5,0,0
+70,1,52,"Moderate Insulation Affinity","Moderate Insulation Affinity","Mittlere Affinität – Isolierung","断熱アフィニティー (中級)","중위 단열 친화력","Afinidade de Isolamento Moderada","Moderate Insulation Affinity","Afinidad de aislamiento moderada","พลังประสาน Insulation ชั้นกลาง","中階絕緣親和",16,141,943,2512,9687,29530,"","",15,1,-30,16,5,0,0
+71,1,53,"Moderate Conduction Affinity","Moderate Conduction Affinity","Mittlere Affinität – Leitung","伝道アフィニティー (中級)","중위 전도 친화력","Afinidade de Condução Moderada","Moderate Conduction Affinity","Afinidad de conducción moderada","พลังประสาน Conduction ชั้นกลาง","中階傳導親和",16,143,944,3414,9687,29531,"","",15,1,-30,16,5,0,0
+72,1,54,"Moderate Order Affinity","Moderate Order Affinity","Mittlere Affinität – Befehl","秩序アフィニティー (中級)","중위 질서 친화력","Afinidade de Ordem Moderada","Moderate Order Affinity","Afinidad de orden moderada","พลังประสาน Order ชั้นกลาง","中階秩序親和",16,145,945,16504,9687,25115,"","",13,1,-30,16,5,0,0
+73,1,55,"Moderate Virulence Affinity","Moderate Virulence Affinity","Mittlere Affinität – Virulenz","猛毒アフィニティー (中級)","중위 병독성 친화력","Afinidade de Virulência Moderada","Moderate Virulence Affinity","Afinidad de virulencia moderada","พลังประสาน Virulence ชั้นกลาง","中階劇毒親和",17,3222,3219,9358,15597,18429,"","",20,12,8,-12,1,0,0
+74,1,56,"Moderate Anemia Affinity","Moderate Anemia Affinity","Mittlere Affinität – Blutarmut","貧血アフィニティー (中級)","중위 빈혈 친화력","Afinidade de Anemia Moderada","Moderate Anemia Affinity","Afinidad de anemia moderada","พลังประสาน Anemia ชั้นกลาง","中階貧血親和",17,8420,5061,9356,15597,19054,"","",8,12,8,-12,20,0,0
+75,1,57,"Moderate Bewitchment Affinity","Moderate Bewitchment Affinity","Mittlere Affinität – Verzauberung","呪術アフィニティー (中級)","중위 마술 친화력","Afinidade de Bruxaria Moderada","Moderate Bewitchment Affinity","Afinidad de embrujo moderada","พลังประสาน Bewitchment ชั้นกลาง","中階巫幻親和",18,22618,850,29929,1373,746,"","",12,12,-5,12,1,0,0
+76,1,58,"Moderate Ruination Affinity","Moderate Ruination Affinity","Mittlere Affinität – Untergang","破滅アフィニティー (中級)","중위 파멸 친화력","Afinidade de Ruína Moderada","Moderate Ruination Affinity","Afinidad de perdición moderada","พลังประสาน Ruination ชั้นกลาง","中階毀滅親和",18,19088,850,29729,1373,29728,"","",-15,12,-20,12,1,0,0
+77,1,59,"Moderate Liturgy Affinity","Moderate Liturgy Affinity","Mittlere Affinität – Liturgie","典礼アフィニティー (中級)","중위 기도문 친화력","Afinidade de Liturgia Moderada","Moderate Liturgy Affinity","Afinidad de liturgia moderada","พลังประสาน Liturgy ชั้นกลาง","中階禮儀親和",18,22618,2040,29725,1373,29931,"","",12,12,1,12,1,0,0
+78,2,1,"Greater Molten Affinity","Greater Molten Affinity","Größere Affinität – Geschmolzen","溶融アフィニティー (上級)","상위 용암 친화력","Afinidade Ígnea Maior","Greater Molten Affinity","Afinidad fundida superior","พลังประสาน Molten ชั้นสูง","高階熔火親和",0,139,3413,942,17449,22679,30040,9802,20,-33,1,10,1,4,1
+79,2,2,"Greater Glacial Affinity","Greater Glacial Affinity","Größere Affinität – Glazial","氷河アフィニティー (上級)","상위 빙하 친화력","Afinidade Glacial Maior","Greater Glacial Affinity","Afinidad glacial superior","พลังประสาน Glacial ชั้นสูง","高階冰川親和",1,141,204,943,17450,29735,1075,9803,20,33,1,10,1,12,1
+80,2,3,"Greater Fulmination Affinity","Greater Fulmination Affinity","Größere Affinität – Wutausbruch","雷撃アフィニティー (上級)","상위 뇌전 친화력","Afinidade de Fulminação Maior","Greater Fulmination Affinity","Afinidad de fulminación superior","พลังประสาน Fulmination ชั้นสูง","高階雷鳴親和",2,143,3414,944,17451,29737,29749,9804,20,-33,1,10,1,1,1
+81,2,4,"Greater Entropy Affinity","Greater Entropy Affinity","Größere Affinität – Entropie","崩壊アフィニティー (上級)","상위 엔트로피 친화력","Afinidade de Entropia Maior","Greater Entropy Affinity","Afinidad de entropía superior","พลังประสาน Entropy ชั้นสูง","高階熵滅親和",3,10986,145,945,17452,27470,29811,9805,11,17,1,11,37,1,1
+82,2,5,"Greater Impact Affinity","Greater Impact Affinity","Größere Affinität – Einschlag","衝撃アフィニティー (上級)","상위 충격 친화력","Afinidade de Impacto Maior","Greater Impact Affinity","Afinidad de impacto superior","พลังประสาน Impact ชั้นสูง","高階衝擊親和",4,13628,17239,26,17448,17112,3309,9806,-50,40,20,10,20,30,1
+83,2,6,"Greater Leadership Affinity","Greater Leadership Affinity","Größere Affinität – Führung","統率アフィニティー (上級)","상위 통솔력 친화력","Afinidade de Liderança Maior","Greater Leadership Affinity","Afinidad de liderazgo superior","พลังประสาน Leadership ชั้นสูง","高階領導親和",5,2060,154,477,17762,29764,22390,23435,20,16,18,12,1,6,1
+84,2,7,"Greater Vitae Affinity","Greater Vitae Affinity","Größere Affinität – Laufbahn","生命アフィニティー (上級)","상위 활력 친화력","Afinidade de Vida Maior","Greater Vitae Affinity","Afinidad vital superior","พลังประสาน Vitae ชั้นสูง","高階生命親和",6,117,8818,440,20821,118,16447,29915,60,12,60,3,6,2,100
+85,2,8,"Greater Anima Affinity","Greater Anima Affinity","Größere Affinität – Seele","霊魂アフィニティー (上級)","상위 아니무스 친화력","Afinidade de Alma Maior","Greater Anima Affinity","Afinidad de ánima superior","พลังประสาน Anima ชั้นสูง","高階靈魂親和",7,121,1066,1891,29754,122,2710,29917,60,20,12,3,6,20,100
+86,2,9,"Greater Resilience Affinity","Greater Resilience Affinity","Größere Affinität – Belastbarkeit","強靭アフィニティー (上級)","상위 탄력성 친화력","Afinidade de Resiliência Maior","Greater Resilience Affinity","Afinidad de resiliencia menor","พลังประสาน Resilience ชั้นสูง","高階韌性親和",8,16573,110,716,18110,29528,18524,29812,20,200,1,300,20,50,6
+87,2,10,"Greater Elusion Affinity","Greater Elusion Affinity","Größere Affinität – Entkommen","回避アフィニティー (上級)","상위 도피 친화력","Afinidade de Evasão Maior","Greater Elusion Affinity","Afinidad elusiva superior","พลังประสาน Elusion ชั้นสูง","高階閃避親和",9,13670,113,23299,17278,29924,14115,30039,30,200,10,2,5,50,400
+88,2,11,"Greater Aegis Affinity","Greater Aegis Affinity","Größere Affinität – Obhut","防護アフィニティー (上級)","상위 비호 친화력","Afinidade de Égide Maior","Greater Aegis Affinity","Afinidad de égida superior","พลังประสาน Aegis ชั้นสูง","高階神盾親和",10,19678,128,133,134,30038,7593,30037,15,100,20,16,-300,70,3
+89,2,12,"Greater Menace Affinity","Greater Menace Affinity","Größere Affinität – Bedrohung","脅威アフィニティー (上級)","상위 위협 친화력","Afinidade de Ameaça Maior","Greater Menace Affinity","Afinidad de amenaza superior","พลังประสาน Menace ชั้นสูง","高階威脅親和",11,97,543,84,95,29527,557,2010,25,12,20,12,333,200,1
+90,2,13,"Greater Agility Affinity","Greater Agility Affinity","Größere Affinität – Agilität","俊敏アフィニティー (上級)","상위 날렵함 친화력","Afinidade de Agilidade Maior","Greater Agility Affinity","Afinidad de agilidad superior","พลังประสาน Agility ชั้นสูง","高階敏捷親和",12,18031,5888,172,11932,716,19625,29809,-15,20,4,-10,1,6,1
+91,2,14,"Greater Influence Affinity","Greater Influence Affinity","Größere Affinität – Einfluss","威光アフィニティー (上級)","상위 영향력 친화력","Afinidade de Influência Maior","Greater Influence Affinity","Afinidad de influencia superior","พลังประสาน Influence ชั้นสูง","高階影響親和",13,29732,17985,29733,29516,29734,1900,22605,-50,20,50,8,2,16,1
+92,2,15,"Greater Assault Affinity","Greater Assault Affinity","Größere Affinität – Angriff","攻撃アフィニティー (上級)","상위 습격 친화력","Afinidade de Ataque Maior","Greater Assault Affinity","Afinidad de asalto superior","พลังประสาน Assault ชั้นสูง","高階突襲親和",14,2520,22639,84,4652,29920,29758,22604,16,16,20,12,1,1,1
+93,2,16,"Greater Arcana Affinity","Greater Arcana Affinity","Größere Affinität – Arkanes","秘術アフィニティー (上級)","상위 비전 친화력","Afinidade Arcana Maior","Greater Arcana Affinity","Afinidad arcana superior","พลังประสาน Arcana ชั้นสูง","高階奧術親和",15,25,26054,214,213,23360,30034,9368,16,16,8,16,4,7000,1
+94,2,17,"Greater Defiance Affinity","Greater Defiance Affinity","Größere Affinität – Trotz","抵抗アフィニティー (上級)","상위 반항 친화력","Afinidade de Desafio Maior","Greater Defiance Affinity","Afinidad de desafío superior","พลังประสาน Defiance ชั้นสูง","高階不屈親和",16,136,9687,946,15597,16505,11892,7839,12,20,1,-30,1,33,5
+95,2,18,"Greater Wasting Affinity","Greater Wasting Affinity","Größere Affinität – Verwüstung","衰弱アフィニティー (上級)","상위 피폐 친화력","Afinidade de Assolamento Maior","Greater Wasting Affinity","Afinidad de desgaste menor","พลังประสาน Wasting ชั้นสูง","高階凋零親和",17,15597,9691,18759,19025,29746,29916,29747,-18,10,12,20,33,1,33
+96,2,19,"Greater Bewitchment Affinity","Greater Bewitchment Affinity","Größere Affinität – Verzauberung","呪術アフィニティー (上級)","상위 마술 친화력","Afinidade de Bruxaria Maior","Greater Bewitchment Affinity","Afinidad de embrujo superior","พลังประสาน Bewitchment ชั้นสูง","高階巫幻親和",18,22618,1265,1373,29930,2040,29726,16118,15,-35,12,1,18,2,1

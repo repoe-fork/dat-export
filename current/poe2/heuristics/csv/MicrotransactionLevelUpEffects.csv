@@ -1,28 +1,28 @@
 "rownum","Id","Animation","EffectPack","Stat","MiscObject","string_72","Script","string_88","SoundEffect"
-0,"MTXBlackStarRing",6876,"",15032,"","","","",1
-1,"MTXFieryLevelUp",6838,"",14941,"","","","",""
-2,"MTXDeshretsBlessingLevelUp","",900,19562,"","","","",""
-3,"MTXValkyrieWingsLevelUp","",1006,20965,"","","","",1
-4,"MTXFlyingParadeTwilightLevelUp","","",21361,"","","Delay( 1.0, { DoRandom(\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy1.ao' );\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy2.ao' );\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy3.ao' );\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy4.ao' );\r\n\t\t\t} );\r\n} );\t\t\t\r\nPlayEffectAttached( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/fx/ao/fireworks.ao' );","",""
-5,"MTXBloodyLevelUp",10057,"",23001,"","","AddEffectPack( 'MicrotransactionBloodyLevelup' );","",""
-6,"MTXGildedLevelUp",10058,"",23002,"","","Delay( 0.9, { \r\n\t\t\t\tAddEffectPack( 'MicrotransactionGildedLevelUp' );\r\n\t\t\t} );","",""
-7,"MTXCrystalLevelUp",10059,"",23003,"","","Delay( 0.5, { \r\n\t\t\t\tRemoveEffectPack( 'Metadata/Effects/Microtransactions/char_level_up/MidasTouch/crystal/epk/crystal_lvlup.epk' ); \r\n\t\t\t\tAddEffectPack( 'Metadata/Effects/Microtransactions/char_level_up/MidasTouch/crystal/epk/crystal_lvlup.epk' ); \r\n\t\t\t} );","",""
-8,"MTXMagicNatureLevelUp","","",23881,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/MagicNature/magicnature_lvlup.ao');","",""
-9,"MTXVerminSwarmLevelUp","",1294,24031,"","","","",""
-10,"MTXTimeFreezeLevelUp",10440,1295,24050,"","","","",""
-11,"MTXPhoenixRebirthLevelUp","",1302,24131,"","","DetachAllOfType( 'Metadata/Effects/Microtransactions/char_level_up/Phoenix/PhoenixWings.ao' );\r\nAddAttached( 'Metadata/Effects/Microtransactions/char_level_up/Phoenix/PhoenixWings.ao', aux_Back_attachment );","",1
-12,"MTXGhostLevelUp",10479,1312,24182,"","","","",1
-13,"MTXOracleDruidLevelUp","",1328,24298,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/OracleDruid/ao/oracle_druid_lvl_up.ao' );","",1
-14,"MTXBloodHowlLevelUp","","",24299,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/blood_howl/blood_howl_lvlup.ao' );","",1
-15,"MTXVerisiumLevelUp","",1470,25848,1143,"","","",1
-16,"MTXSacredTreeLevelUp","","",26101,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/SpiritWalker/spiritwalker_lvl_up.ao' );","",1
-17,"MTXChronoLevelUp","",1543,26838,"","","Delay( 1.4, { PlayTextAudio( ZarokhBoss_Godvoice_Sekhema_Random, 'Metadata/Monsters/MarakethSanctumTrial/Boss/ApparitionBoss/ApparitionBoss' ); } );","",1
-18,"MTXKaruiAncestralLevelUp","",1563,26927,"","","","",1
-19,"MTXWaterLevelUp","","",26928,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/Ocean/ocean_levelup.ao' );","",1
-20,"MTXKingintheMistsLevelUp","",1588,27277,"","","Delay( 1.6, { PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/KingInTheMists/kinginthemist_levelup.ao' ); } );","",1
-21,"MTXEdictoftheSpearLevelUp","",1658,27956,"","","","",1
-22,"MTXGothicLevelUp","",1660,27966,"","","Delay( 2.0, { PlayEffectAttached( 'Metadata/Effects/Microtransactions/char_level_up/GothicActOne/levelUp_Burst.ao', 1, <root> ); } );\r\nPlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/GothicActOne/gothicLevelUp.ao' );","",1
-23,"MTXSpiderLevelUp","",1676,28314,"","","AddNamedTask( 'SpiderLevelUpEffect' );","",1
-24,"MTXGladiatorLevelUp","","",28379,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/Gladiator/gladiator_lvlup.ao' ); if( !GetStat( is_shapeshifted ) ) { AddEffectPack( 'MTXGladiatorLevelUp' ); }","",1
-25,"MTXNightfowlLevelUp",11966,"",28421,"","","","",1
-26,"MTXEdictofCorruptionLevelUp",12225,1737,29114,"","","","",""
+0,"MTXBlackStarRing",6876,"",15033,"","","","",1
+1,"MTXFieryLevelUp",6838,"",14942,"","","","",""
+2,"MTXDeshretsBlessingLevelUp","",900,19564,"","","","",""
+3,"MTXValkyrieWingsLevelUp","",1006,20967,"","","","",1
+4,"MTXFlyingParadeTwilightLevelUp","","",21364,"","","Delay( 1.0, { DoRandom(\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy1.ao' );\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy2.ao' );\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy3.ao' );\r\n\t\t\t},\r\n\t\t\t{\r\n\t\t\t\tlocal parade = PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/TwilightOrderHarpy4.ao' );\r\n\t\t\t} );\r\n} );\t\t\t\r\nPlayEffectAttached( 'Metadata/Effects/Microtransactions/char_level_up/FlyingParade/fx/ao/fireworks.ao' );","",""
+5,"MTXBloodyLevelUp",10063,"",23002,"","","AddEffectPack( 'MicrotransactionBloodyLevelup' );","",""
+6,"MTXGildedLevelUp",10064,"",23003,"","","Delay( 0.9, { \r\n\t\t\t\tAddEffectPack( 'MicrotransactionGildedLevelUp' );\r\n\t\t\t} );","",""
+7,"MTXCrystalLevelUp",10065,"",23004,"","","Delay( 0.5, { \r\n\t\t\t\tRemoveEffectPack( 'Metadata/Effects/Microtransactions/char_level_up/MidasTouch/crystal/epk/crystal_lvlup.epk' ); \r\n\t\t\t\tAddEffectPack( 'Metadata/Effects/Microtransactions/char_level_up/MidasTouch/crystal/epk/crystal_lvlup.epk' ); \r\n\t\t\t} );","",""
+8,"MTXMagicNatureLevelUp","","",23882,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/MagicNature/magicnature_lvlup.ao');","",""
+9,"MTXVerminSwarmLevelUp","",1295,24032,"","","","",""
+10,"MTXTimeFreezeLevelUp",10446,1296,24051,"","","","",""
+11,"MTXPhoenixRebirthLevelUp","",1303,24132,"","","DetachAllOfType( 'Metadata/Effects/Microtransactions/char_level_up/Phoenix/PhoenixWings.ao' );\r\nAddAttached( 'Metadata/Effects/Microtransactions/char_level_up/Phoenix/PhoenixWings.ao', aux_Back_attachment );","",1
+12,"MTXGhostLevelUp",10485,1313,24183,"","","","",1
+13,"MTXOracleDruidLevelUp","",1329,24301,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/OracleDruid/ao/oracle_druid_lvl_up.ao' );","",1
+14,"MTXBloodHowlLevelUp","","",24302,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/blood_howl/blood_howl_lvlup.ao' );","",1
+15,"MTXVerisiumLevelUp","",1471,25852,1151,"","","",1
+16,"MTXSacredTreeLevelUp","","",26105,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/SpiritWalker/spiritwalker_lvl_up.ao' );","",1
+17,"MTXChronoLevelUp","",1544,26842,"","","Delay( 1.4, { PlayTextAudio( ZarokhBoss_Godvoice_Sekhema_Random, 'Metadata/Monsters/MarakethSanctumTrial/Boss/ApparitionBoss/ApparitionBoss' ); } );","",1
+18,"MTXKaruiAncestralLevelUp","",1564,26931,"","","","",1
+19,"MTXWaterLevelUp","","",26932,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/Ocean/ocean_levelup.ao' );","",1
+20,"MTXKingintheMistsLevelUp","",1589,27281,"","","Delay( 1.6, { PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/KingInTheMists/kinginthemist_levelup.ao' ); } );","",1
+21,"MTXEdictoftheSpearLevelUp","",1659,27960,"","","","",1
+22,"MTXGothicLevelUp","",1661,27970,"","","Delay( 2.0, { PlayEffectAttached( 'Metadata/Effects/Microtransactions/char_level_up/GothicActOne/levelUp_Burst.ao', 1, <root> ); } );\r\nPlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/GothicActOne/gothicLevelUp.ao' );","",1
+23,"MTXSpiderLevelUp","",1677,28318,"","","AddNamedTask( 'SpiderLevelUpEffect' );","",1
+24,"MTXGladiatorLevelUp","","",28383,"","","PlayEffect( 'Metadata/Effects/Microtransactions/char_level_up/Gladiator/gladiator_lvlup.ao' ); if( !GetStat( is_shapeshifted ) ) { AddEffectPack( 'MTXGladiatorLevelUp' ); }","",1
+25,"MTXNightfowlLevelUp",11976,"",28425,"","","","",1
+26,"MTXEdictofCorruptionLevelUp",12236,1738,29119,"","","","",""

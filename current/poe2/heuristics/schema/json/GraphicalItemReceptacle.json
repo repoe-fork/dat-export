@@ -15,7 +15,7 @@
     "name": "BackgroundArt",
     "offset": 8,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,
@@ -81,7 +81,7 @@
     "name": "",
     "offset": 50,
     "unknownArray": false,
-    "unique": true,
+    "unique": false,
     "interval": false,
     "type": {
       "array": false,

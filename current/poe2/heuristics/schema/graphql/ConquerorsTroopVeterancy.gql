@@ -2,4 +2,5 @@
 type ConquerorsTroopVeterancy {
   Id: string @unique
   _: string
+  _: string @unique @localized
 }

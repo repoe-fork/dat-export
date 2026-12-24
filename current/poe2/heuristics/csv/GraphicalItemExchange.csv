@@ -1,7 +1,8 @@
-"rownum","Id","BackgroundArt","Red","Green","Blue","i32_28","i32_32","i32_36","ButtonLabel","rid_56","i32_72"
-0,"BereksTaming","Art/2DArt/UIImages/InGame/TamingUI/BereksTamingBG",251,34,46,361,192,57,715,"",58
-1,"UniqueExchange2","Art/2DArt/UIImages/InGame/UniqueExchange/2/BG",251,34,144,414,192,58,715,"",58
-2,"UniqueExchange3","Art/2DArt/UIImages/InGame/UniqueExchange/3/BG",251,34,144,394,192,58,715,"",0
-3,"UniqueExchange4","Art/2DArt/UIImages/InGame/UniqueExchange/4/BG",251,34,162,700,194,58,715,"",58
-4,"UniqueExchange5","Art/2DArt/UIImages/InGame/UniqueExchange/5/BG",251,34,171,485,196,58,715,"",58
-5,"UniqueExchange6","Art/2DArt/UIImages/InGame/UniqueExchange/6/BG",251,34,210,773,196,58,715,"",58
+"rownum","Id","BackgroundArt","Red","Green","Blue","i32_28","i32_32","i32_36","ButtonLabel","rid_56","i32_72","rid_76"
+0,"BereksTaming","Art/2DArt/UIImages/InGame/TamingUI/BereksTamingBG",251,34,46,361,192,57,715,"",58,""
+1,"UniqueExchange2","Art/2DArt/UIImages/InGame/UniqueExchange/2/BG",251,34,144,414,192,58,715,"",58,""
+2,"UniqueExchange3","Art/2DArt/UIImages/InGame/UniqueExchange/3/BG",251,34,144,394,192,58,715,"",0,""
+3,"UniqueExchange4","Art/2DArt/UIImages/InGame/UniqueExchange/4/BG",251,34,162,700,194,58,715,"",58,""
+4,"UniqueExchange5","Art/2DArt/UIImages/InGame/UniqueExchange/5/BG",251,34,171,485,196,58,715,"",58,""
+5,"UniqueExchange6","Art/2DArt/UIImages/InGame/UniqueExchange/6/BG",251,34,210,583,196,58,715,"",58,1449
+6,"UniqueExchange7","Art/2DArt/UIImages/InGame/UniqueExchange/5/BG",251,34,171,485,196,58,715,"",58,""

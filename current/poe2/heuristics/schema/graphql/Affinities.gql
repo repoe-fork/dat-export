@@ -2,7 +2,7 @@
 type Affinities {
   AffinityTier: AffinityTiers
   Key: i32
-  Id: string @unique
+  Id: string @localized
   AffinityType: AffinityTypes
   Stat1: Stats
   Stat2: Stats

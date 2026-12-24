@@ -190,3 +190,8 @@
 188,"BeastBabyOwl","Audio/Sound Effects/MonsterSounds/4.0/Part1/Act6/G6_1/BeastBabyOwl/Vocal/AggroSG",[],0,0.3,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
 189,"BeastCorruptedTadPole","Aggro/Sound Effects/MonsterSounds/4.0/Part1/Act6/G6_6_1/BeastCorruptedTadPole/Vocal/AggroSG",[],0,0.2,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
 190,"RootedGuy01","Audio/Sound Effects/MonsterSounds/4.0/Part1/Act5/G5_8_1/RootedGuy01/Vocals/VocalsRework/BlightStalker_AggroSG",[],0,0.4,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
+191,"VampireSpearwoman","Audio/Sound Effects/MonsterSounds/4.0/League/Conquerors/Vampire/VampireSpearwoman/Vocals/AggroSG",[],0,0.5,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
+192,"VampireStigmata_Axe","Audio/Sound Effects/MonsterSounds/4.0/League/Conquerors/Vampire/VampireStigmata_Axe/Vocals/Axe/AggroSG",[],0,0.5,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
+193,"VampireCleric","Audio/Sound Effects/MonsterSounds/4.0/League/Conquerors/Vampire/Cleric/Vocals/AggroSG",[],0,0.35,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
+194,"VampireSoldier","Audio/Sound Effects/MonsterSounds/4.0/League/Conquerors/Vampire/Zealot/Vocals/Soldier/AggroSG",[],0,0.5,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"
+195,"VampireOfficer","Audio/Sound Effects/MonsterSounds/4.0/League/Conquerors/Vampire/Officer/Officer/AggroSG",[],0,0.5,"Audio/Dialogue/4.0/Monsters/AreaMonsterDialogue"

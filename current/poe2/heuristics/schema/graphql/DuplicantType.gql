@@ -4,13 +4,24 @@ type DuplicantType {
   _: bool
   _: bool
   _: bool
-  _: bool
-  Stat1: Stats
-  _: bool
-  _: i16
   _: rid
-  Stat2: Stats
-  Stats: [Stats]
-  _: [_]
-  Stat3: Stats
+  _: bool
+  _: bool
+  _: bool
+  _: bool
+  _: i32 # All rows empty
+  _: i32 # All rows empty
+  _: i32 # All rows empty
+  _: rid @unique
+  _: i32
+  _: i32 # All rows empty
+  _: i32 @unique
+  _: i32 # All rows empty
+  _: i32
+  _: i32 # All rows empty
+  _: i32
+  _: i32 # All rows empty
+  _: u16 # All rows empty
+  _: bool
+  _: rid
 }
